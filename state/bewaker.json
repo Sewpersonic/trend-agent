@@ -1,5 +1,5 @@
 {
- "tijd": "2026-11-30T19:00:30+00:00",
+ "tijd": "2026-11-30T20:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,9 +7,9 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 290.33,
-   "koers_yahoo": 290.33,
-   "afstand_pct": 0.0326
+   "koers_t212": 290.46,
+   "koers_yahoo": 290.465,
+   "afstand_pct": 0.0331
   },
   {
    "ticker": "OR.PA",
@@ -34,9 +34,9 @@
    "t212": "BRK_B_US_EQ",
    "stop": 553.1729,
    "actie": "boven de stop-loss",
-   "koers_t212": 576.6,
-   "koers_yahoo": 576.605,
-   "afstand_pct": 0.0424
+   "koers_t212": 576.85,
+   "koers_yahoo": 576.856,
+   "afstand_pct": 0.0428
   },
   {
    "ticker": "AI.PA",
@@ -352,5 +352,5 @@
    ]
   }
  ],
- "rondes_vandaag": 43
+ "rondes_vandaag": 47
 }
