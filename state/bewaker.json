@@ -1,5 +1,5 @@
 {
- "tijd": "2026-11-30T20:00:30+00:00",
+ "tijd": "2026-12-01T08:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,61 +7,58 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 290.46,
-   "koers_yahoo": 290.465,
-   "afstand_pct": 0.0331
+   "koers_t212": 291.27,
+   "koers_yahoo": 290.94,
+   "afstand_pct": 0.036
   },
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 433.9714,
-   "actie": "boven de stop-loss",
-   "koers_t212": 446.1,
-   "koers_yahoo": 444.95,
-   "afstand_pct": 0.0279
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 447.54,
+   "koers_yahoo": null
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 164.4229,
    "actie": "boven de stop-loss",
-   "koers_t212": 173.0,
-   "koers_yahoo": 173.0,
-   "afstand_pct": 0.0522
+   "koers_t212": 172.48,
+   "koers_yahoo": 172.91,
+   "afstand_pct": 0.0516
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
    "stop": 553.1729,
    "actie": "boven de stop-loss",
-   "koers_t212": 576.85,
-   "koers_yahoo": 576.856,
-   "afstand_pct": 0.0428
+   "koers_t212": 575.48,
+   "koers_yahoo": 574.01,
+   "afstand_pct": 0.0403
   },
   {
    "ticker": "AI.PA",
    "t212": "AIp_EQ",
    "stop": 184.6621,
-   "actie": "boven de stop-loss",
-   "koers_t212": 192.28,
-   "koers_yahoo": 192.08,
-   "afstand_pct": 0.0413
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 192.22,
+   "koers_yahoo": null
   },
   {
    "ticker": "PHIA.AS",
    "t212": "PHIAa_EQ",
    "stop": 26.14,
-   "actie": "boven de stop-loss",
-   "koers_t212": 27.09,
-   "koers_yahoo": 27.05,
-   "afstand_pct": 0.0363
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 27.14,
+   "koers_yahoo": null
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: OR.PA (+2.8%)."
+  "Alles boven de stop-loss. Dichtst bij: ABBV (+3.6%)."
  ],
- "twelve_vandaag": 1,
+ "twelve_vandaag": 0,
  "geschiedenis": [
   {
    "tijd": "2026-11-02T20:30:30+00:00",
@@ -352,5 +349,5 @@
    ]
   }
  ],
- "rondes_vandaag": 47
+ "rondes_vandaag": 1
 }
