@@ -1,10 +1,10 @@
 {
  "trend": {
-  "day": "2026-11-27",
-  "status": "GESTOPT",
+  "day": "2026-11-30",
+  "status": "OK",
   "versie": "trend-1.1-eaf4f8",
   "waarschuwingen": [
-   "Kill switch staat aan (3 verliestrades op rij). Geen aankopen; stop-losses blijven actief."
+   "Noodrem (3 verliestrades op rij) na 5 handelsdagen vanzelf weer uit (regel die jij zelf hebt aangezet)."
   ],
   "gevraagd": 129,
   "ok": 129,
@@ -24,10 +24,10 @@
    "verzoeken_tweede_bron": 69,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-11-28T04:02:57+00:00"
+  "vastgelegd_utc": "2026-12-01T10:59:58+00:00"
  },
  "investeerder": {
-  "day": "2026-11-27",
+  "day": "2026-11-30",
   "status": "OK",
   "versie": "investeerder-1.0-64ce27",
   "waarschuwingen": [],
@@ -49,10 +49,10 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-11-28T04:03:20+00:00"
+  "vastgelegd_utc": "2026-12-01T11:00:25+00:00"
  },
  "rustig": {
-  "day": "2026-11-27",
+  "day": "2026-11-30",
   "status": "OK",
   "versie": "rustig-1.0-d93fef",
   "waarschuwingen": [],
@@ -74,6 +74,6 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-11-28T04:03:39+00:00"
+  "vastgelegd_utc": "2026-12-01T11:00:44+00:00"
  }
 }

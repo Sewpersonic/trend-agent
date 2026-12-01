@@ -1,52 +1,52 @@
-# Rustige investeerder 2026-11-27
+# Rustige investeerder 2026-11-30
 
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 **Status:** OK  
-**Waarde:** €10,180.04  
+**Waarde:** €10,309.01  
 **Marktregime:** stijgend-hoog  
 **Strategieversie:** rustig-1.0-d93fef  
 **Koersbronnen:** 69 bevestigd door 2 bronnen, 64 uit 1 bron, 0 afwijkend; wisselkoers bevestigd  
-**Sinds start:** +1.80%  
+**Sinds start:** +3.09%  
 
 ## Verdeling
 
 | Instrument | Aandeel |
 | --- | --- |
 | iShares MSCI World (IWDA.AS) | 60.8% |
-| iShares Euro-staatsobligaties 1-3 jaar (IBGS.AS) | 19.7% |
-| Xetra-Gold (fysiek goud) (4GLD.DE) | 10.1% |
-| Bayer (BAYN.DE) | 4.8% |
-| CrowdStrike (CRWD) | 4.6% |
+| iShares Euro-staatsobligaties 1-3 jaar (IBGS.AS) | 19.4% |
+| Xetra-Gold (fysiek goud) (4GLD.DE) | 10.0% |
+| CrowdStrike (CRWD) | 5.0% |
+| Bayer (BAYN.DE) | 4.7% |
 | Kas | 0.0% |
 
 ## Analyse van vandaag
 
 **Wat de bot zag**
 
-- **Markt (IWDA.AS):** koers 127,00, 3,3% boven het 200-daags gemiddelde (122,93); de afgelopen maand -3,4%. Trend: **stijgend**.
+- **Markt (IWDA.AS):** koers 128,65, 4,6% boven het 200-daags gemiddelde (123,02); de afgelopen maand -0,8%. Trend: **stijgend**.
 - **Beweeglijkheid:** 27% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
-- **Breedte:** 77 van de 129 instrumenten staan boven hun 200-daags gemiddelde (60%; EU 37 van 60, US 40 van 69).
-- **Sterkste momentum nu (12 maanden, zonder laatste maand):** Palo Alto Networks +112%, Texas Instruments +95%.
+- **Breedte:** 75 van de 129 instrumenten staan boven hun 200-daags gemiddelde (58%; EU 36 van 60, US 39 van 69).
+- **Sterkste momentum nu (12 maanden, zonder laatste maand):** CrowdStrike +108%, Texas Instruments +92%.
 
 **Wat de bot eruit haalt**
 
 - De markt stijgt: de kern (wereld-ETF) doet zijn werk, de sterkste aandelen lopen mee.
 - De markt beweegt meer dan normaal: grotere schommelingen in de waarde zijn te verwachten; de spreiding over 60% wereld-ETF dempt dat.
-- Uit de top gevallen: BAYN.DE, CRWD. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2026-12) vervangen door PANW, TXN.
+- Uit de top gevallen: BAYN.DE. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2026-12) vervangen door TXN.
 
 ## Verlies en winst per belegging
 
 | Instrument | Waarde | Ingelegd | Resultaat |
 | --- | --- | --- | --- |
-| CRWD | €472,04 | €500,00 | -€27,96 (-5,6%) |
-| BAYN.DE | €488,37 | €500,00 | -€11,63 (-2,3%) |
-| IBGS.AS | €2.001,86 | €2.000,00 | €1,86 (+0,1%) |
-| 4GLD.DE | €1.025,83 | €1.000,00 | €25,83 (+2,6%) |
-| IWDA.AS | €6.191,95 | €6.000,00 | €191,95 (+3,2%) |
+| BAYN.DE | €487,26 | €500,00 | -€12,74 (-2,5%) |
+| IBGS.AS | €2.002,28 | €2.000,00 | €2,28 (+0,1%) |
+| CRWD | €513,55 | €500,00 | €13,55 (+2,7%) |
+| 4GLD.DE | €1.033,52 | €1.000,00 | €33,52 (+3,4%) |
+| IWDA.AS | €6.272,40 | €6.000,00 | €272,40 (+4,5%) |
 
-Totaal op de beleggingen: €180,05 (inclusief aankoopkosten).
-Daling vanaf de hoogste waarde ooit: +0,00% (top €10.180,04). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
+Totaal op de beleggingen: €309,01 (inclusief aankoopkosten).
+Daling vanaf de hoogste waarde ooit: +0,00% (top €10.309,01). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
 
 ## Vandaag gedaan
 
@@ -58,8 +58,8 @@ Daling vanaf de hoogste waarde ooit: +0,00% (top €10.180,04). De investeerder 
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 6 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -1,38% |
+| Oefentijd | ⏳ | 7 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -1,43% |
 | Daling niet veel dieper dan de ETF | ✅ | bot -2,91%, ETF -3,33% |
 
 <details><summary>Zo analyseert de investeerder (klik om te openen)</summary>

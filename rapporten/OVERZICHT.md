@@ -1,4 +1,4 @@
-# Dagoverzicht 2026-11-27
+# Dagoverzicht 2026-11-30
 
 _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
@@ -6,12 +6,13 @@ _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
 | Bot | Waarde | Vandaag | Sinds start | Tegenover wereld-ETF |
 | --- | --- | --- | --- | --- |
-| Investeerder | €8.905,95 | €99,27 (+1,13%) | -10,94% | -6,84% (ETF -3,98% sinds 2026-10-13) |
-| Trend-agent | €9.914,47 | €23,54 (+0,24%) | -0,86% | +2,98% (ETF -3,98% sinds 2026-10-13) |
+| Investeerder | €9.003,77 | €97,82 (+1,10%) | -9,96% | -7,10% (ETF -2,73% sinds 2026-10-13) |
+| Trend-agent | €9.903,61 | €-10,86 (-0,11%) | -0,96% | +1,62% (ETF -2,73% sinds 2026-10-13) |
 
 ## Vandaag gedaan
 
-- Niets gekocht of verkocht.
+- Trend-agent kocht KO voor €1.317,72 (trend OK: 3m +8.8%, 1m +3.4%, volume x1.16)
+- Trend-agent kocht BAYN.DE voor €736,49 (trend OK: 3m +6.9%, 1m +4.0%, volume x1.26)
 
 ## Wat de bots uit de analyse halen
 
@@ -19,26 +20,28 @@ _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
 - De markt stijgt: de kern (wereld-ETF) doet zijn werk, de sterkste aandelen lopen mee.
 - De markt beweegt meer dan normaal: grotere schommelingen in de waarde zijn te verwachten; de spreiding over 60% wereld-ETF dempt dat.
-- Uit de top gevallen: AMD, MU. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2026-12) vervangen door PANW, CRWD, TXN, XOM, DSFIR.AS.
+- Uit de top gevallen: AMD, MU. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2026-12) vervangen door CRWD, PANW, TXN, BAYN.DE, XOM.
 - BTC-USD, ETH-USD staat onder het 200-daags gemiddelde: bij de volgende herverdeling gaat dat deel naar kas.
 
 **Trend-agent**
 
 - De markt stijgt, maar gedragen door een minderheid van de aandelen: kwetsbaarder dan het lijkt.
 - De markt beweegt meer dan normaal: stops worden sneller geraakt. Het risico per trade blijft gelijk, dus de posities worden vanzelf kleiner.
-- Sterk zonder ver weggelopen te zijn: BRK-B.
-- Er waren trends, maar geen enkele paste binnen de risicoregels (zie Kansen voor de reden per ticker).
+- Sterk zonder ver weggelopen te zijn: PHIA.AS.
+- Gekocht vandaag: KO, BAYN.DE.
 
 ## Verlies en risico
 
-- Trend-agent ABBV: €12,43 (+0,3%), +3,8% boven de stop; raakt hij de stop, dan €8,12 verlies.
-- Trend-agent OR.PA: -€4,95 (-0,5%), +2,3% boven de stop; raakt hij de stop, dan €25,90 verlies.
-- Trend-agent PG: €70,32 (+3,3%), +5,1% boven de stop; raakt hij de stop, dan €7,80 winst vastgezet.
-- Trend-agent BRK-B: €9,57 (+1,0%), +5,0% boven de stop; raakt hij de stop, dan €41,77 verlies.
-- Trend-agent AI.PA: €16,04 (+1,1%), +3,9% boven de stop; raakt hij de stop, dan €43,02 verlies.
-- Trend-agent PHIA.AS: €22,28 (+2,4%), +5,2% boven de stop; raakt hij de stop, dan €25,97 verlies.
-- Trend-agent remmen: -1,7% vanaf de top (grens -10%), 3 van 3 verliestrades op rij.
-- Investeerder: -€856,23 op de beleggingen; grootste verlies IWDA.AS -€208,20 (-3,6%).
+- Trend-agent ABBV: €13,22 (+0,1%), +3,5% boven de stop; raakt hij de stop, dan €5,98 verlies.
+- Trend-agent OR.PA: -€0,65 (-0,1%), +2,8% boven de stop; raakt hij de stop, dan €25,50 verlies.
+- Trend-agent PG: €76,30 (+3,3%), +5,0% boven de stop; raakt hij de stop, dan €15,44 winst vastgezet.
+- Trend-agent BRK-B: €1,78 (-0,1%), +3,5% boven de stop; raakt hij de stop, dan €35,20 verlies.
+- Trend-agent AI.PA: €18,92 (+1,2%), +3,8% boven de stop; raakt hij de stop, dan €38,98 verlies.
+- Trend-agent PHIA.AS: €8,28 (+0,9%), +3,5% boven de stop; raakt hij de stop, dan €25,14 verlies.
+- Trend-agent KO: -€0,66 (-0,1%), +3,8% boven de stop; raakt hij de stop, dan €49,71 verlies.
+- Trend-agent BAYN.DE: -€0,37 (-0,1%), +6,8% boven de stop; raakt hij de stop, dan €48,36 verlies.
+- Trend-agent remmen: -0,1% vanaf de top (grens -10%), 0 van 3 verliestrades op rij.
+- Investeerder: -€758,41 op de beleggingen; grootste verlies MU -€172,28 (-28,7%).
 
 ## Beste kansen volgens de trend-agent
 
@@ -46,34 +49,36 @@ _Wat de oefenbot met nepgeld zou doen; geen advies. Uitleg per ticker in het tre
 
 | Ticker | Instapmoment | Plan van de bot | Max verlies | Status |
 | --- | --- | --- | --- | --- |
-| Costco (COST) | neutraal | 1 x rond 1098.36 USD, stop 1063.46 | €33,81 | niet gekocht: de kill switch staat aan |
-| Sanofi (SAN.PA) | opgelopen | 8 x rond 97.39 EUR, stop 91.68 | €47,69 | niet gekocht: de kill switch staat aan |
-| Philips (PHIA.AS) | neutraal | 55 x rond 27.50 EUR, stop 26.60 | €51,50 | al in bezit |
-| Berkshire Hathaway (BRK-B) | gunstig | 2 x rond 581.08 USD, stop 562.67 | €35,56 | al in bezit |
-| Disney (DIS) | neutraal | 8 x rond 127.30 USD, stop 120.72 | €50,04 | niet gekocht: de kill switch staat aan |
+| Sanofi (SAN.PA) | opgelopen | 8 x rond 98.00 EUR, stop 92.02 | €49,81 | niet gekocht: RSI 78 boven de grens 75 |
+| Iberdrola (IBE.MC) | neutraal | 75 x rond 23.52 EUR, stop 22.86 | €51,29 | niet gekocht: alle 8 plekken zijn bezet |
+| Disney (DIS) | neutraal | 8 x rond 128.65 USD, stop 122.14 | €49,73 | niet gekocht: alle 8 plekken zijn bezet |
+| Costco (COST) | neutraal | 1 x rond 1080.27 USD, stop 1045.72 | €33,62 | niet gekocht: alle 8 plekken zijn bezet |
+| Philips (PHIA.AS) | gunstig | 55 x rond 27.10 EUR, stop 26.22 | €50,64 | al in bezit |
 
 ## Wat de grafieken laten zien
 
-- 6 van de 11 grafieken staan in een stijgende trend, 0 in een dalende, 5 zonder duidelijke richting.
-- Sterkste van de laatste maand: Philips (+13,2%); zwakste: Micron (-34,2%).
-- Afgelopen week: 9 van de 11 gestegen, gemiddeld +0,1%.
-- Op of vlak bij hun hoogste punt van 3 maanden: AbbVie, Air Liquide, Procter & Gamble, Philips.
-- Op of vlak bij hun laagste punt van 3 maanden: AMD, iShares MSCI World, Micron.
+- 8 van de 13 grafieken staan in een stijgende trend, 0 in een dalende, 5 zonder duidelijke richting.
+- Sterkste van de laatste maand: Philips (+11,8%); zwakste: Micron (-26,1%).
+- Afgelopen week: 9 van de 13 gestegen, gemiddeld +1,9%.
+- Op of vlak bij hun hoogste punt van 3 maanden: AbbVie, Air Liquide, Procter & Gamble.
+- Op of vlak bij hun laagste punt van 3 maanden: AMD, Micron.
 - Dit beschrijft wat er gebeurd is; het voorspelt niet wat de koersen morgen doen.
 
 | Aandeel | Trend | Week | Maand | 3 maanden | Opvallend |
 | --- | --- | --- | --- | --- | --- |
-| AbbVie (ABBV) | stijgend | +2,9% | +2,1% | +13,8% | nieuwe 3-maands top |
-| Air Liquide (AI.PA) | stijgend | +2,3% | +8,2% | +13,2% | vlak bij de 3-maands top · 5 dagen op rij gestegen |
-| Berkshire Hathaway (BRK-B) | stijgend | +1,5% | +7,5% | +15,3% | 4 dagen op rij gestegen |
-| L'Oreal (OR.PA) | stijgend | +2,1% | +4,6% | +15,4% | is de laatste 2 weken rustiger dan daarvoor |
-| Procter & Gamble (PG) | stijgend | +3,0% | +9,2% | +21,6% | nieuwe 3-maands top · 50-daags gemiddelde zakte door het 200-daagse op 24 sep · 50-daags gemiddelde kruiste omhoog door het 200-daagse op 16 okt |
-| Philips (PHIA.AS) | stijgend | +4,2% | +13,2% | +20,0% | vlak bij de 3-maands top · 50-daags gemiddelde zakte door het 200-daagse op 9 sep · 50-daags gemiddelde kruiste omhoog door het 200-daagse op 17 nov |
-| AMD (AMD) | zijwaarts | -13,2% | -26,6% | -10,9% | nieuwe 3-maands bodem |
-| Bitcoin (BTC-USD) | zijwaarts | +0,7% | -20,3% | -28,3% | – |
-| Ethereum (ETH-USD) | zijwaarts | +0,3% | -24,5% | -37,1% | – |
-| iShares MSCI World (IWDA.AS) | zijwaarts | +3,5% | -3,4% | +0,2% | nieuwe 3-maands bodem · beweegt de laatste 2 weken veel meer dan daarvoor · 8 van de laatste 10 dagen rood |
-| Micron (MU) | zijwaarts | -6,3% | -34,2% | -30,8% | nieuwe 3-maands bodem · beweegt de laatste 2 weken veel meer dan daarvoor |
+| AbbVie (ABBV) | stijgend | +1,7% | +0,1% | +14,6% | nieuwe 3-maands top · 3 dagen op rij gedaald · veel handel op de laatste dag (2,0x normaal) |
+| Air Liquide (AI.PA) | stijgend | +2,5% | +6,3% | +11,0% | vlak bij de 3-maands top · 6 dagen op rij gestegen |
+| Bayer (BAYN.DE) | stijgend | -0,8% | +4,0% | +7,6% | veel handel op de laatste dag (2,1x normaal) · 8 van de laatste 10 dagen rood |
+| Berkshire Hathaway (BRK-B) | stijgend | +0,7% | +5,9% | +13,7% | – |
+| Coca-Cola (KO) | stijgend | -1,1% | +3,4% | +7,6% | 3 dagen op rij gedaald |
+| L'Oreal (OR.PA) | stijgend | +1,8% | +2,1% | +17,6% | is de laatste 2 weken rustiger dan daarvoor · veel handel op de laatste dag (2,1x normaal) |
+| Procter & Gamble (PG) | stijgend | +2,1% | +7,7% | +21,1% | nieuwe 3-maands top · 50-daags gemiddelde zakte door het 200-daagse op 24 sep · 50-daags gemiddelde kruiste omhoog door het 200-daagse op 16 okt |
+| Philips (PHIA.AS) | stijgend | +1,8% | +11,8% | +17,5% | 50-daags gemiddelde zakte door het 200-daagse op 9 sep · 50-daags gemiddelde kruiste omhoog door het 200-daagse op 17 nov · veel handel op de laatste dag (1,9x normaal) |
+| AMD (AMD) | zijwaarts | +0,8% | -24,5% | -8,1% | nieuwe 3-maands bodem |
+| Bitcoin (BTC-USD) | zijwaarts | -1,4% | -20,8% | -29,5% | – |
+| Ethereum (ETH-USD) | zijwaarts | -1,6% | -22,0% | -38,1% | is de laatste 2 weken rustiger dan daarvoor |
+| iShares MSCI World (IWDA.AS) | zijwaarts | +1,5% | -0,8% | +1,6% | 3 dagen op rij gestegen · beweegt de laatste 2 weken veel meer dan daarvoor |
+| Micron (MU) | zijwaarts | +16,1% | -26,1% | -26,0% | nieuwe 3-maands bodem · beweegt de laatste 2 weken veel meer dan daarvoor |
 
 ## Klaar voor echt geld?
 
@@ -83,16 +88,16 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 34 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -6,84% |
+| Oefentijd | ⏳ | 35 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -7,10% |
 | Daling niet veel dieper dan de ETF | ❌ | bot -13,37%, ETF -7,30% |
 
 **Trend-agent:** Nog niet klaar: de bot is nog bezig met bewijzen. Blijven oefenen.
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 35 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe +2,98% |
+| Oefentijd | ⏳ | 36 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe +1,62% |
 | Grootste daling onder 5% | ✅ | grootste daling tot nu toe -2,97% |
 | Genoeg afgesloten trades | ⏳ | 10 van 20 |
 
@@ -100,14 +105,14 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 
 - Investeerder: status **OK**, 131 van 131 koersen opgehaald, marktregime stijgend-hoog.
 - Koersbronnen: 69 bevestigd door twee bronnen, 62 uit één bron, 0 afwijkend. Wisselkoers: bevestigd.
-- Trend-agent: status **GESTOPT**, 129 van 129 koersen opgehaald, marktregime stijgend-hoog.
+- Trend-agent: status **OK**, 129 van 129 koersen opgehaald, marktregime stijgend-hoog.
 - Koersbronnen: 69 bevestigd door twee bronnen, 60 uit één bron, 0 afwijkend. Wisselkoers: bevestigd.
-- Kill switch staat aan (3 verliestrades op rij). Geen aankopen; stop-losses blijven actief.
+- Noodrem (3 verliestrades op rij) na 5 handelsdagen vanzelf weer uit (regel die jij zelf hebt aangezet).
 
-_GitHub startte deze ronde 6 uur later dan gepland. De koersen zijn die van de slotkoers van deze handelsdag; de vertraging verandert daar niets aan._
+_GitHub startte deze ronde 13 uur later dan gepland. De koersen zijn die van de slotkoers van deze handelsdag; de vertraging verandert daar niets aan._
 
 ## Details
 
-- Investeerder: [2026-11-27-investeerder.md](2026-11-27-investeerder.md)
-- Trend-agent: [2026-11-27.md](2026-11-27.md)
+- Investeerder: [2026-11-30-investeerder.md](2026-11-30-investeerder.md)
+- Trend-agent: [2026-11-30.md](2026-11-30.md)
 - Excel: `investeerder.xlsx` en `trend-agent.xlsx` (met tabblad Grafieken)
