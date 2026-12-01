@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-01T10:00:30+00:00",
+ "tijd": "2026-12-01T11:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,25 +7,25 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 291.27,
+   "koers_t212": 291.26,
    "koers_yahoo": 290.94,
-   "afstand_pct": 0.036
+   "afstand_pct": 0.0359
   },
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 433.9714,
    "actie": "boven de stop-loss",
-   "koers_t212": 445.51,
-   "koers_yahoo": 445.6,
-   "afstand_pct": 0.0268
+   "koers_t212": 445.33,
+   "koers_yahoo": 445.25,
+   "afstand_pct": 0.0262
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 164.4229,
    "actie": "boven de stop-loss",
-   "koers_t212": 172.41,
+   "koers_t212": 172.69,
    "koers_yahoo": 172.91,
    "afstand_pct": 0.0516
   },
@@ -34,32 +34,32 @@
    "t212": "BRK_B_US_EQ",
    "stop": 553.1729,
    "actie": "boven de stop-loss",
-   "koers_t212": 575.05,
+   "koers_t212": 573.49,
    "koers_yahoo": 574.01,
-   "afstand_pct": 0.0395
+   "afstand_pct": 0.0377
   },
   {
    "ticker": "AI.PA",
    "t212": "AIp_EQ",
    "stop": 184.6621,
    "actie": "boven de stop-loss",
-   "koers_t212": 192.71,
-   "koers_yahoo": 192.64,
-   "afstand_pct": 0.0436
+   "koers_t212": 192.05,
+   "koers_yahoo": 192.08,
+   "afstand_pct": 0.0402
   },
   {
    "ticker": "PHIA.AS",
    "t212": "PHIAa_EQ",
    "stop": 26.14,
    "actie": "boven de stop-loss",
-   "koers_t212": 27.01,
-   "koers_yahoo": 26.99,
-   "afstand_pct": 0.0333
+   "koers_t212": 26.92,
+   "koers_yahoo": 26.98,
+   "afstand_pct": 0.0321
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: OR.PA (+2.7%)."
+  "Alles boven de stop-loss. Dichtst bij: OR.PA (+2.6%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -352,5 +352,5 @@
    ]
   }
  ],
- "rondes_vandaag": 9
+ "rondes_vandaag": 13
 }
