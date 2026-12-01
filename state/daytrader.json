@@ -942,23 +942,12 @@
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-01T20:46:30+00:00",
-  "ny": "2026-12-01 15:46",
-  "status": "ok",
-  "log": [
-   "Dag klaar: 0 trades, resultaat +0.00 dollar."
-  ]
+  "tijd": "2026-12-01T21:26:38+00:00",
+  "ny": "2026-12-01 16:26",
+  "status": "klaar voor vandaag",
+  "log": []
  },
  "rondes": [
-  {
-   "tijd": "2026-11-27T18:31:30+00:00",
-   "ny": "2026-11-27 13:31",
-   "status": "alleen verkopen (kill switch aan)",
-   "log": [
-    "Koersen niet vers (laatste blok 12:45): niets kopen deze ronde.",
-    "Niets gekocht: de bot mag nu alleen verkopen."
-   ]
-  },
   {
    "tijd": "2026-11-27T18:46:30+00:00",
    "ny": "2026-11-27 13:46",
@@ -1435,6 +1424,12 @@
    "log": [
     "Dag klaar: 0 trades, resultaat +0.00 dollar."
    ]
+  },
+  {
+   "tijd": "2026-12-01T21:26:38+00:00",
+   "ny": "2026-12-01 16:26",
+   "status": "klaar voor vandaag",
+   "log": []
   }
  ],
  "dagcontext": {
