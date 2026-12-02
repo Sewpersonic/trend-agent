@@ -904,7 +904,7 @@
   "begin": 9809.2,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-02T10:00:00",
+  "prev": "2026-12-02T10:15:00",
   "traded": [],
   "notities": [],
   "trades": [],
@@ -942,23 +942,14 @@
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-02T15:01:30+00:00",
-  "ny": "2026-12-02 10:01",
+  "tijd": "2026-12-02T15:16:30+00:00",
+  "ny": "2026-12-02 10:16",
   "status": "ok",
   "log": [
-   "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: te weinig volume (0.6x normaal) (8x); te weinig volume (0.7x normaal) (6x); nog geen uitbraak (3x)."
+   "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: te weinig volume (0.6x normaal) (8x); te weinig volume (0.7x normaal) (6x); nog geen uitbraak (4x)."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-11-27T19:01:30+00:00",
-   "ny": "2026-11-27 14:01",
-   "status": "alleen verkopen (kill switch aan)",
-   "log": [
-    "Koersen niet vers (laatste blok 12:45): niets kopen deze ronde.",
-    "Niets gekocht: de bot mag nu alleen verkopen."
-   ]
-  },
   {
    "tijd": "2026-11-27T19:16:30+00:00",
    "ny": "2026-11-27 14:16",
@@ -1430,6 +1421,14 @@
    "status": "ok",
    "log": [
     "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: te weinig volume (0.6x normaal) (8x); te weinig volume (0.7x normaal) (6x); nog geen uitbraak (3x)."
+   ]
+  },
+  {
+   "tijd": "2026-12-02T15:16:30+00:00",
+   "ny": "2026-12-02 10:16",
+   "status": "ok",
+   "log": [
+    "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: te weinig volume (0.6x normaal) (8x); te weinig volume (0.7x normaal) (6x); nog geen uitbraak (4x)."
    ]
   }
  ],
