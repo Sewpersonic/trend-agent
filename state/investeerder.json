@@ -1,18 +1,20 @@
 {
- "cash_eur": 1847.3683950723757,
+ "cash_eur": 975.5568452370975,
  "qty": {
-  "IWDA.AS": 43.35915923061833,
-  "MU": 0.6766545098768852,
+  "IWDA.AS": 42.17396163135126,
   "AMD": 1.1262088930042935,
-  "ETH-USD": 0.2246946782715325,
-  "BTC-USD": 0.0067399020005290975
+  "XOM": 3.6577604451521766,
+  "TXN": 2.010032366088607,
+  "PANW": 1.4914594588936885,
+  "CRWD": 2.5452184611288273
  },
  "cost_eur": {
-  "IWDA.AS": 5714.812372897223,
-  "MU": 600.0,
+  "IWDA.AS": 5558.601274139649,
   "AMD": 600.0,
-  "ETH-USD": 500.0,
-  "BTC-USD": 500.0
+  "XOM": 548.2193504127841,
+  "TXN": 548.2193504127841,
+  "PANW": 548.2193504127841,
+  "CRWD": 548.2193504127841
  },
  "trades": [
   {
@@ -266,6 +268,174 @@
    },
    "r_multiple": null,
    "hold_days": null
+  },
+  {
+   "day": "2026-12-01",
+   "ticker": "MU",
+   "side": "SELL",
+   "qty": 0.676655,
+   "price": 674.472,
+   "fx": 1.0,
+   "value_eur": 456.38,
+   "costs_eur": 1.0,
+   "reason": "niet meer gekozen",
+   "pnl_eur": -144.62,
+   "strategy": "investeerder",
+   "version": "investeerder-1.0-64ce27",
+   "regime": "stijgend-hoog",
+   "context": {
+    "momentum_12m": 2.7455,
+    "soort": "STOCK"
+   },
+   "r_multiple": null,
+   "hold_days": null
+  },
+  {
+   "day": "2026-12-01",
+   "ticker": "BTC-USD",
+   "side": "SELL",
+   "qty": 0.00674,
+   "price": 54967.4488,
+   "fx": 1.0,
+   "value_eur": 370.48,
+   "costs_eur": 1.0,
+   "reason": "niet meer gekozen",
+   "pnl_eur": -130.52,
+   "strategy": "investeerder",
+   "version": "investeerder-1.0-64ce27",
+   "regime": "stijgend-hoog",
+   "context": {
+    "momentum_12m": 0.0454,
+    "soort": "CRYPTO"
+   },
+   "r_multiple": null,
+   "hold_days": null
+  },
+  {
+   "day": "2026-12-01",
+   "ticker": "ETH-USD",
+   "side": "SELL",
+   "qty": 0.224695,
+   "price": 1531.9424,
+   "fx": 1.0,
+   "value_eur": 344.22,
+   "costs_eur": 1.0,
+   "reason": "niet meer gekozen",
+   "pnl_eur": -156.78,
+   "strategy": "investeerder",
+   "version": "investeerder-1.0-64ce27",
+   "regime": "stijgend-hoog",
+   "context": {
+    "momentum_12m": -0.049,
+    "soort": "CRYPTO"
+   },
+   "r_multiple": null,
+   "hold_days": null
+  },
+  {
+   "day": "2026-12-01",
+   "ticker": "IWDA.AS",
+   "side": "SELL",
+   "qty": 1.185198,
+   "price": 129.925,
+   "fx": 1.0,
+   "value_eur": 153.99,
+   "costs_eur": 1.0,
+   "reason": "terug naar doelgewicht",
+   "pnl_eur": -3.22,
+   "strategy": "investeerder",
+   "version": "investeerder-1.0-64ce27",
+   "regime": "stijgend-hoog",
+   "context": {
+    "momentum_12m": 0.1704,
+    "soort": "ETF"
+   },
+   "r_multiple": null,
+   "hold_days": null
+  },
+  {
+   "day": "2026-12-01",
+   "ticker": "XOM",
+   "side": "BUY",
+   "qty": 3.65776,
+   "price": 149.605,
+   "fx": 1.0,
+   "value_eur": 547.22,
+   "costs_eur": 1.0,
+   "reason": "doelgewicht 6%",
+   "pnl_eur": null,
+   "strategy": "investeerder",
+   "version": "investeerder-1.0-64ce27",
+   "regime": "stijgend-hoog",
+   "context": {
+    "momentum_12m": 0.6477,
+    "soort": "STOCK"
+   },
+   "r_multiple": null,
+   "hold_days": null
+  },
+  {
+   "day": "2026-12-01",
+   "ticker": "TXN",
+   "side": "BUY",
+   "qty": 2.010032,
+   "price": 272.244,
+   "fx": 1.0,
+   "value_eur": 547.22,
+   "costs_eur": 1.0,
+   "reason": "doelgewicht 6%",
+   "pnl_eur": null,
+   "strategy": "investeerder",
+   "version": "investeerder-1.0-64ce27",
+   "regime": "stijgend-hoog",
+   "context": {
+    "momentum_12m": 0.8268,
+    "soort": "STOCK"
+   },
+   "r_multiple": null,
+   "hold_days": null
+  },
+  {
+   "day": "2026-12-01",
+   "ticker": "PANW",
+   "side": "BUY",
+   "qty": 1.491459,
+   "price": 366.9019,
+   "fx": 1.0,
+   "value_eur": 547.22,
+   "costs_eur": 1.0,
+   "reason": "doelgewicht 6%",
+   "pnl_eur": null,
+   "strategy": "investeerder",
+   "version": "investeerder-1.0-64ce27",
+   "regime": "stijgend-hoog",
+   "context": {
+    "momentum_12m": 0.9243,
+    "soort": "STOCK"
+   },
+   "r_multiple": null,
+   "hold_days": null
+  },
+  {
+   "day": "2026-12-01",
+   "ticker": "CRWD",
+   "side": "BUY",
+   "qty": 2.545218,
+   "price": 214.999,
+   "fx": 1.0,
+   "value_eur": 547.22,
+   "costs_eur": 1.0,
+   "reason": "doelgewicht 6%",
+   "pnl_eur": null,
+   "strategy": "investeerder",
+   "version": "investeerder-1.0-64ce27",
+   "regime": "stijgend-hoog",
+   "context": {
+    "momentum_12m": 0.9674,
+    "soort": "STOCK"
+   },
+   "r_multiple": null,
+   "hold_days": null
   }
  ],
  "equity_history": [
@@ -447,7 +617,12 @@
    "day": "2026-11-30",
    "equity": 9003.77,
    "bench": 128.65
+  },
+  {
+   "day": "2026-12-01",
+   "equity": 9127.23,
+   "bench": 129.99
   }
  ],
- "last_rebalance": "2026-11-02"
+ "last_rebalance": "2026-12-01"
 }

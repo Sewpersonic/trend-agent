@@ -1,18 +1,18 @@
 {
- "cash_eur": 0.0,
+ "cash_eur": 92.24746322168744,
  "qty": {
-  "IWDA.AS": 48.755513904902664,
+  "IWDA.AS": 47.90824721126486,
   "IBGS.AS": 14.277554413626836,
   "4GLD.DE": 9.621321655135526,
-  "BAYN.DE": 9.267012774353846,
-  "CRWD": 2.3845695483064078
+  "CRWD": 2.3845695483064078,
+  "AMD": 1.2103970544120424
  },
  "cost_eur": {
-  "IWDA.AS": 6000.0,
+  "IWDA.AS": 5895.732815538723,
   "IBGS.AS": 2000.0,
   "4GLD.DE": 1000.0,
-  "BAYN.DE": 500.0,
-  "CRWD": 500.0
+  "CRWD": 500.0,
+  "AMD": 518.9661098466817
  },
  "trades": [
   {
@@ -119,6 +119,69 @@
    },
    "r_multiple": null,
    "hold_days": null
+  },
+  {
+   "day": "2026-12-01",
+   "ticker": "BAYN.DE",
+   "side": "SELL",
+   "qty": 9.267013,
+   "price": 54.2928,
+   "fx": 1.0,
+   "value_eur": 503.13,
+   "costs_eur": 1.0,
+   "reason": "niet meer gekozen",
+   "pnl_eur": 2.13,
+   "strategy": "rustig",
+   "version": "rustig-1.0-d93fef",
+   "regime": "stijgend-hoog",
+   "context": {
+    "momentum_12m": 0.4689,
+    "soort": "STOCK"
+   },
+   "r_multiple": null,
+   "hold_days": null
+  },
+  {
+   "day": "2026-12-01",
+   "ticker": "IWDA.AS",
+   "side": "SELL",
+   "qty": 0.847267,
+   "price": 129.925,
+   "fx": 1.0,
+   "value_eur": 110.08,
+   "costs_eur": 1.0,
+   "reason": "terug naar doelgewicht",
+   "pnl_eur": 4.81,
+   "strategy": "rustig",
+   "version": "rustig-1.0-d93fef",
+   "regime": "stijgend-hoog",
+   "context": {
+    "momentum_12m": 0.1704,
+    "soort": "ETF"
+   },
+   "r_multiple": null,
+   "hold_days": null
+  },
+  {
+   "day": "2026-12-01",
+   "ticker": "AMD",
+   "side": "BUY",
+   "qty": 1.210397,
+   "price": 427.9307,
+   "fx": 1.0,
+   "value_eur": 517.97,
+   "costs_eur": 1.0,
+   "reason": "doelgewicht 5%",
+   "pnl_eur": null,
+   "strategy": "rustig",
+   "version": "rustig-1.0-d93fef",
+   "regime": "stijgend-hoog",
+   "context": {
+    "momentum_12m": 1.3206,
+    "soort": "STOCK"
+   },
+   "r_multiple": null,
+   "hold_days": null
   }
  ],
  "equity_history": [
@@ -160,7 +223,12 @@
    "day": "2026-11-30",
    "equity": 10309.01,
    "bench": 128.65
+  },
+  {
+   "day": "2026-12-01",
+   "equity": 10375.76,
+   "bench": 129.99
   }
  ],
- "last_rebalance": "2026-11-20"
+ "last_rebalance": "2026-12-01"
 }
