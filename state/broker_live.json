@@ -1,5 +1,5 @@
 {
- "tijd": "2026-11-30T20:09:30+00:00",
+ "tijd": "2026-12-02T04:18:39+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -7,9 +7,11 @@
  "managed": [
   "ABBV_US_EQ",
   "AIp_EQ",
+  "BAYNd_EQ",
   "BRK_B_US_EQ",
   "CVX_US_EQ",
   "DB1d_EQ",
+  "KO_US_EQ",
   "MA_US_EQ",
   "MSFT_US_EQ",
   "ORp_EQ",
@@ -22,17 +24,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4971.2,
+  "totalValue": 4961.54,
   "cash": {
-   "availableToTrade": 1849.06,
+   "availableToTrade": 812.0,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3122.14,
-   "totalCost": 3061.77,
+   "currentValue": 4149.54,
+   "totalCost": 4097.84,
    "realizedProfitLoss": -73.63,
-   "unrealizedProfitLoss": 60.37
+   "unrealizedProfitLoss": 51.7
   }
  },
  "posities": [
@@ -47,14 +49,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 576.72,
+   "currentPrice": 568.28,
    "averagePricePaid": 571.25,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 519.37,
-    "currentValue": 529.65,
-    "unrealizedProfitLoss": 10.28,
-    "fxImpact": 5.26
+    "currentValue": 523.36,
+    "unrealizedProfitLoss": 3.99,
+    "fxImpact": 6.73
    }
   },
   {
@@ -68,14 +70,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 290.65,
+   "currentPrice": 286.07,
    "averagePricePaid": 293.84,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 263.19,
-    "currentValue": 266.93,
-    "unrealizedProfitLoss": 3.74,
-    "fxImpact": 6.67
+    "currentValue": 263.46,
+    "unrealizedProfitLoss": 0.27,
+    "fxImpact": 7.43
    }
   },
   {
@@ -89,13 +91,34 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 446.1,
+   "currentPrice": 449.65,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 446.1,
-    "unrealizedProfitLoss": -1.9,
+    "currentValue": 449.65,
+    "unrealizedProfitLoss": 1.65,
+    "fxImpact": null
+   }
+  },
+  {
+   "instrument": {
+    "ticker": "BAYNd_EQ",
+    "name": "Bayer",
+    "isin": "DE000BAY0017",
+    "currency": "EUR"
+   },
+   "createdAt": "2026-12-01T13:00:05.619+02:00",
+   "quantity": 7.0,
+   "quantityAvailableForTrading": 7.0,
+   "quantityInPies": 0,
+   "currentPrice": 54.32,
+   "averagePricePaid": 54.16,
+   "walletImpact": {
+    "currency": "EUR",
+    "totalCost": 379.12,
+    "currentValue": 380.24,
+    "unrealizedProfitLoss": 1.12,
     "fxImpact": null
    }
   },
@@ -110,14 +133,14 @@
    "quantity": 4.0,
    "quantityAvailableForTrading": 4.0,
    "quantityInPies": 0,
-   "currentPrice": 173.2,
+   "currentPrice": 172.5,
    "averagePricePaid": 169.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 602.83,
-    "currentValue": 636.26,
-    "unrealizedProfitLoss": 33.43,
-    "fxImpact": 18.0
+    "currentValue": 635.46,
+    "unrealizedProfitLoss": 32.63,
+    "fxImpact": 19.74
    }
   },
   {
@@ -131,13 +154,13 @@
    "quantity": 4.0,
    "quantityAvailableForTrading": 4.0,
    "quantityInPies": 0,
-   "currentPrice": 192.28,
+   "currentPrice": 192.04,
    "averagePricePaid": 190.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 762.0,
-    "currentValue": 769.12,
-    "unrealizedProfitLoss": 7.12,
+    "currentValue": 768.16,
+    "unrealizedProfitLoss": 6.16,
     "fxImpact": null
    }
   },
@@ -152,14 +175,35 @@
    "quantity": 17.5,
    "quantityAvailableForTrading": 17.5,
    "quantityInPies": 0,
-   "currentPrice": 27.09,
+   "currentPrice": 27.18,
    "averagePricePaid": 26.65028571,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 466.38,
-    "currentValue": 474.08,
-    "unrealizedProfitLoss": 7.7,
+    "currentValue": 475.65,
+    "unrealizedProfitLoss": 9.27,
     "fxImpact": null
+   }
+  },
+  {
+   "instrument": {
+    "ticker": "KO_US_EQ",
+    "name": "Coca-Cola",
+    "isin": "US1912161007",
+    "currency": "USD"
+   },
+   "createdAt": "2026-12-01T16:30:04.312+02:00",
+   "quantity": 7.5,
+   "quantityAvailableForTrading": 7.5,
+   "quantityInPies": 0,
+   "currentPrice": 94.62,
+   "averagePricePaid": 95.4,
+   "walletImpact": {
+    "currency": "EUR",
+    "totalCost": 656.95,
+    "currentValue": 653.56,
+    "unrealizedProfitLoss": -3.39,
+    "fxImpact": 2.0
    }
   }
  ],
@@ -171,7 +215,9 @@
   "PG": "PG_US_EQ",
   "BRK-B": "BRK_B_US_EQ",
   "AI.PA": "AIp_EQ",
-  "PHIA.AS": "PHIAa_EQ"
+  "PHIA.AS": "PHIAa_EQ",
+  "KO": "KO_US_EQ",
+  "BAYN.DE": "BAYNd_EQ"
  },
  "handmatig": {},
  "plan": []
