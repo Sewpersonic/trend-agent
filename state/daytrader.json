@@ -912,7 +912,7 @@
   "begin": 9809.2,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-03T12:30:00",
+  "prev": "2026-12-03T12:45:00",
   "traded": [
    "NVDA"
   ],
@@ -1001,26 +1001,18 @@
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 50% van de gevallen goed af (gemiddeld −0,00 R; alle uitbraken samen −0,02 R)."
    },
    "t_in": "11:00",
-   "koers": 150.94000244140625
+   "koers": 151.41000366210938
   }
  ],
  "laatste_ronde": {
-  "tijd": "2026-12-03T17:31:30+00:00",
-  "ny": "2026-12-03 12:31",
+  "tijd": "2026-12-03T17:46:30+00:00",
+  "ny": "2026-12-03 12:46",
   "status": "ok",
   "log": [
    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-01T15:16:30+00:00",
-   "ny": "2026-12-01 10:16",
-   "status": "ok",
-   "log": [
-    "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: markt staat onder de opening (27x)."
-   ]
-  },
   {
    "tijd": "2026-12-01T15:31:30+00:00",
    "ny": "2026-12-01 10:31",
@@ -1484,6 +1476,14 @@
   {
    "tijd": "2026-12-03T17:31:30+00:00",
    "ny": "2026-12-03 12:31",
+   "status": "ok",
+   "log": [
+    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-03T17:46:30+00:00",
+   "ny": "2026-12-03 12:46",
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
