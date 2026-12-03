@@ -1,6 +1,6 @@
 {
  "start": 10000.0,
- "equity": 9809.2,
+ "equity": 9759.57,
  "dagen": [
   {
    "dag": "2026-10-16",
@@ -264,6 +264,14 @@
    "eind": 9809.2,
    "resultaat": 0.0,
    "trades": 0,
+   "daglimiet": false
+  },
+  {
+   "dag": "2026-12-03",
+   "begin": 9809.2,
+   "eind": 9759.57,
+   "resultaat": -49.63,
+   "trades": 1,
    "daglimiet": false
   }
  ],
@@ -905,14 +913,42 @@
     "indicatie": "gemiddeld",
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 51% van de gevallen goed af (gemiddeld −0,09 R; alle uitbraken samen −0,05 R)."
    }
+  },
+  {
+   "dag": "2026-12-03",
+   "ticker": "NVDA",
+   "qty": 16,
+   "instap": 151.3857,
+   "uitstap": 148.2838,
+   "t_in": "11:00",
+   "t_uit": "14:50",
+   "reden": "stop-loss",
+   "resultaat": -49.63,
+   "r": -1.024,
+   "ctx": {
+    "tijd": "11:00",
+    "rvol": 1.52,
+    "or_breedte": 0.0231,
+    "boven_range": 0.0092,
+    "markt_vandaag": 0.005,
+    "dag_tot_nu": 0.0329,
+    "gap": -0.0369,
+    "dagtrend": "dalend",
+    "plek": "midden in het bereik",
+    "terugval": false,
+    "boven_sma50": false,
+    "markt_dagtrend": "zijwaarts",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 50% van de gevallen goed af (gemiddeld −0,00 R; alle uitbraken samen −0,02 R)."
+   }
   }
  ],
  "vandaag": {
   "dag": "2026-12-03",
   "begin": 9809.2,
   "realized": -49.6302723344088,
-  "klaar": false,
-  "prev": "2026-12-03T15:30:00",
+  "klaar": true,
+  "prev": "2026-12-03T15:45:00",
   "traded": [
    "NVDA"
   ],
@@ -981,22 +1017,14 @@
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-03T20:31:30+00:00",
-  "ny": "2026-12-03 15:31",
+  "tijd": "2026-12-03T20:46:30+00:00",
+  "ny": "2026-12-03 15:46",
   "status": "ok",
   "log": [
-   "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   "Dag klaar: 1 trades, resultaat -49.63 dollar."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-01T18:16:30+00:00",
-   "ny": "2026-12-01 13:16",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-01T18:31:30+00:00",
    "ny": "2026-12-01 13:31",
@@ -1464,6 +1492,14 @@
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-03T20:46:30+00:00",
+   "ny": "2026-12-03 15:46",
+   "status": "ok",
+   "log": [
+    "Dag klaar: 1 trades, resultaat -49.63 dollar."
    ]
   }
  ],
