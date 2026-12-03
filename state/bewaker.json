@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-03T11:00:30+00:00",
+ "tijd": "2026-12-03T12:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,7 +7,7 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 285.85,
+   "koers_t212": 285.6,
    "koers_yahoo": 286.2,
    "afstand_pct": 0.0179
   },
@@ -16,16 +16,16 @@
    "t212": "ORp_EQ",
    "stop": 434.175,
    "actie": "boven de stop-loss",
-   "koers_t212": 459.89,
-   "koers_yahoo": 459.8,
-   "afstand_pct": 0.0592
+   "koers_t212": 460.36,
+   "koers_yahoo": 460.8,
+   "afstand_pct": 0.0613
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 164.9071,
    "actie": "boven de stop-loss",
-   "koers_t212": 174.33,
+   "koers_t212": 174.32,
    "koers_yahoo": 174.36,
    "afstand_pct": 0.0573
   },
@@ -34,7 +34,7 @@
    "t212": "BRK_B_US_EQ",
    "stop": 556.2714,
    "actie": "boven de stop-loss",
-   "koers_t212": 574.48,
+   "koers_t212": 573.22,
    "koers_yahoo": 576.38,
    "afstand_pct": 0.0361
   },
@@ -43,25 +43,25 @@
    "t212": "AIp_EQ",
    "stop": 185.1679,
    "actie": "boven de stop-loss",
-   "koers_t212": 194.9,
-   "koers_yahoo": 194.92,
-   "afstand_pct": 0.0527
+   "koers_t212": 195.01,
+   "koers_yahoo": 194.98,
+   "afstand_pct": 0.0532
   },
   {
    "ticker": "PHIA.AS",
    "t212": "PHIAa_EQ",
    "stop": 26.1786,
    "actie": "boven de stop-loss",
-   "koers_t212": 27.5,
-   "koers_yahoo": 27.54,
-   "afstand_pct": 0.052
+   "koers_t212": 27.53,
+   "koers_yahoo": 27.53,
+   "afstand_pct": 0.0516
   },
   {
    "ticker": "KO",
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 94.48,
+   "koers_t212": 94.3,
    "koers_yahoo": 94.59,
    "afstand_pct": 0.0233
   },
@@ -70,9 +70,9 @@
    "t212": "BAYNd_EQ",
    "stop": 49.2234,
    "actie": "boven de stop-loss",
-   "koers_t212": 54.47,
-   "koers_yahoo": 54.46,
-   "afstand_pct": 0.1066
+   "koers_t212": 54.48,
+   "koers_yahoo": 54.42,
+   "afstand_pct": 0.1068
   }
  ],
  "verkocht": [],
@@ -370,5 +370,5 @@
    ]
   }
  ],
- "rondes_vandaag": 11
+ "rondes_vandaag": 15
 }
