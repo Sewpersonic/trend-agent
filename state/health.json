@@ -16,13 +16,13 @@
     "bevestigd": 69,
     "1 bron": 60
    },
-   "wisselkoers": "bevestigd",
+   "wisselkoers": "1 bron (yahoo)",
    "tweede_bron": "actief",
    "fout_tweede_bron": "",
    "verzoeken_tweede_bron": 69,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-03T21:41:17+00:00"
+  "vastgelegd_utc": "2026-12-04T11:11:42+00:00"
  },
  "investeerder": {
   "day": "2026-12-03",
@@ -47,7 +47,7 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-03T21:41:50+00:00"
+  "vastgelegd_utc": "2026-12-04T11:12:10+00:00"
  },
  "rustig": {
   "day": "2026-12-03",
@@ -72,6 +72,6 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-03T21:42:14+00:00"
+  "vastgelegd_utc": "2026-12-04T11:12:31+00:00"
  }
 }

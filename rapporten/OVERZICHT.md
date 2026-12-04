@@ -6,8 +6,8 @@ _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
 | Bot | Waarde | Vandaag | Sinds start | Tegenover wereld-ETF |
 | --- | --- | --- | --- | --- |
-| Investeerder | €9.376,01 | €248,78 (+2,73%) | -6,24% | -5,10% (ETF -1,01% sinds 2026-10-13) |
-| Trend-agent | €10.011,92 | €87,85 (+0,89%) | +0,12% | +0,98% (ETF -1,01% sinds 2026-10-13) |
+| Investeerder | €9.382,24 | €255,01 (+2,79%) | -6,18% | -5,04% (ETF -1,01% sinds 2026-10-13) |
+| Trend-agent | €10.021,46 | €97,39 (+0,98%) | +0,21% | +1,08% (ETF -1,01% sinds 2026-10-13) |
 
 ## Vandaag gedaan
 
@@ -30,16 +30,16 @@ _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
 ## Verlies en risico
 
-- Trend-agent ABBV: €8,24 (-1,8%), +1,6% boven de stop; raakt hij de stop, dan €0,98 verlies.
+- Trend-agent ABBV: €9,43 (-1,8%), +1,6% boven de stop; raakt hij de stop, dan €0,20 winst vastgezet.
 - Trend-agent OR.PA: €21,55 (+2,4%), +4,6% boven de stop; raakt hij de stop, dan €19,50 verlies.
-- Trend-agent PG: €104,81 (+4,6%), +4,9% boven de stop; raakt hij de stop, dan €43,06 winst vastgezet.
-- Trend-agent BRK-B: €12,63 (-0,1%), +3,2% boven de stop; raakt hij de stop, dan €21,40 verlies.
+- Trend-agent PG: €107,75 (+4,6%), +4,9% boven de stop; raakt hij de stop, dan €45,87 winst vastgezet.
+- Trend-agent BRK-B: €15,04 (-0,1%), +3,2% boven de stop; raakt hij de stop, dan €19,06 verlies.
 - Trend-agent AI.PA: €37,96 (+2,5%), +3,9% boven de stop; raakt hij de stop, dan €21,62 verlies.
 - Trend-agent PHIA.AS: €15,28 (+1,6%), +4,0% boven de stop; raakt hij de stop, dan €22,14 verlies.
-- Trend-agent KO: -€2,96 (-1,2%), +2,6% boven de stop; raakt hij de stop, dan €37,37 verlies.
+- Trend-agent KO: €0,03 (-1,2%), +2,6% boven de stop; raakt hij de stop, dan €34,46 verlies.
 - Trend-agent BAYN.DE: €27,63 (+3,8%), +10,4% boven de stop; raakt hij de stop, dan €45,13 verlies.
 - Trend-agent remmen: +0,0% vanaf de top (grens -10%), 0 van 3 verliestrades op rij.
-- Investeerder: €48,98 op de beleggingen; grootste verlies AMD -€89,59 (-14,9%).
+- Investeerder: €55,20 op de beleggingen; grootste verlies AMD -€88,49 (-14,8%).
 
 ## Beste kansen volgens de trend-agent
 
@@ -48,9 +48,9 @@ _Wat de oefenbot met nepgeld zou doen; geen advies. Uitleg per ticker in het tre
 | Ticker | Instapmoment | Plan van de bot | Max verlies | Status |
 | --- | --- | --- | --- | --- |
 | Sanofi (SAN.PA) | opgelopen | 7 x rond 100.49 EUR, stop 93.97 | €47,65 | niet gekocht: RSI 79 boven de grens 75 |
-| Costco (COST) | neutraal | 1 x rond 1095.81 USD, stop 1061.25 | €33,94 | niet gekocht: alle 8 plekken zijn bezet |
+| Costco (COST) | neutraal | 1 x rond 1095.81 USD, stop 1061.25 | €34,01 | niet gekocht: alle 8 plekken zijn bezet |
 | Iberdrola (IBE.MC) | neutraal | 76 x rond 23.72 EUR, stop 23.07 | €51,51 | niet gekocht: alle 8 plekken zijn bezet |
-| Disney (DIS) | neutraal | 8 x rond 130.01 USD, stop 123.25 | €52,05 | niet gekocht: alle 8 plekken zijn bezet |
+| Disney (DIS) | neutraal | 7 x rond 130.01 USD, stop 123.25 | €45,89 | niet gekocht: alle 8 plekken zijn bezet |
 | Heineken (HEIA.AS) | neutraal | 19 x rond 86.60 EUR, stop 84.09 | €49,72 | niet gekocht: alle 8 plekken zijn bezet |
 
 ## Wat de grafieken laten zien
@@ -74,9 +74,9 @@ _Wat de oefenbot met nepgeld zou doen; geen advies. Uitleg per ticker in het tre
 | Procter & Gamble (PG) | stijgend | +1,1% | +8,1% | +19,4% | nieuwe 3-maands top · 50-daags gemiddelde zakte door het 200-daagse op 24 sep · 50-daags gemiddelde kruiste omhoog door het 200-daagse op 16 okt · is de laatste 2 weken rustiger dan daarvoor |
 | Philips (PHIA.AS) | stijgend | +0,5% | -0,3% | +22,1% | 50-daags gemiddelde kruiste omhoog door het 200-daagse op 17 nov |
 | AMD (AMD) | zijwaarts | +20,8% | +1,4% | +7,3% | – |
-| CrowdStrike (CRWD) | stijgend | +29,8% | +11,0% | +33,5% | net boven het 50-daags gemiddelde gestegen · grote beweging op de laatste dag (+13,5%) · beweegt de laatste 2 weken veel meer dan daarvoor |
+| CrowdStrike (CRWD) | stijgend | +29,8% | +11,0% | +33,5% | net boven het 50-daags gemiddelde gestegen · grote beweging op de laatste dag (+13,5%) · beweegt de laatste 2 weken veel meer dan daarvoor · veel handel op de laatste dag (1,9x normaal) |
 | iShares MSCI World (IWDA.AS) | stijgend | +4,1% | +0,3% | +2,7% | vlak bij de 3-maands top · net boven het 50-daags gemiddelde gestegen · 6 dagen op rij gestegen · beweegt de laatste 2 weken veel meer dan daarvoor |
-| Palo Alto Networks (PANW) | stijgend | +29,7% | +31,9% | +40,6% | nieuwe 3-maands top · grote beweging op de laatste dag (+14,2%) · veel handel op de laatste dag (2,3x normaal) · 8 van de laatste 10 dagen groen |
+| Palo Alto Networks (PANW) | stijgend | +29,7% | +31,9% | +40,6% | nieuwe 3-maands top · grote beweging op de laatste dag (+14,2%) · veel handel op de laatste dag (2,4x normaal) · 8 van de laatste 10 dagen groen |
 | Texas Instruments (TXN) | stijgend | +9,0% | -5,7% | +16,2% | net boven het 50-daags gemiddelde gestegen · net onder het 50-daags gemiddelde gezakt · net boven het 50-daags gemiddelde gestegen · beweegt de laatste 2 weken veel meer dan daarvoor |
 | ExxonMobil (XOM) | zijwaarts | +2,1% | -8,5% | -1,1% | is de laatste 2 weken rustiger dan daarvoor |
 
@@ -89,7 +89,7 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 | Eis | Stand | Nu |
 | --- | --- | --- |
 | Oefentijd | ⏳ | 37 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -5,10% |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -5,04% |
 | Daling niet veel dieper dan de ETF | ❌ | bot -13,37%, ETF -7,30% |
 
 **Trend-agent:** Nog niet klaar: de bot is nog bezig met bewijzen. Blijven oefenen.
@@ -97,7 +97,7 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 | Eis | Stand | Nu |
 | --- | --- | --- |
 | Oefentijd | ⏳ | 38 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe +0,98% |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe +1,08% |
 | Grootste daling onder 5% | ✅ | grootste daling tot nu toe -2,97% |
 | Genoeg afgesloten trades | ⏳ | 10 van 20 |
 
@@ -106,7 +106,9 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 - Investeerder: status **OK**, 131 van 131 koersen opgehaald, marktregime stijgend-hoog.
 - Koersbronnen: 69 bevestigd door twee bronnen, 62 uit één bron, 0 afwijkend. Wisselkoers: bevestigd.
 - Trend-agent: status **OK**, 129 van 129 koersen opgehaald, marktregime stijgend-hoog.
-- Koersbronnen: 69 bevestigd door twee bronnen, 60 uit één bron, 0 afwijkend. Wisselkoers: bevestigd.
+- Koersbronnen: 69 bevestigd door twee bronnen, 60 uit één bron, 0 afwijkend. Wisselkoers: 1 bron (yahoo).
+
+_GitHub startte deze ronde 13 uur later dan gepland. De koersen zijn die van de slotkoers van deze handelsdag; de vertraging verandert daar niets aan._
 
 ## Details
 

@@ -3,11 +3,11 @@
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 **Status:** OK  
-**Waarde:** €10,586.17  
+**Waarde:** €10,588.65  
 **Marktregime:** stijgend-hoog  
 **Strategieversie:** rustig-1.0-d93fef  
 **Koersbronnen:** 69 bevestigd door 2 bronnen, 64 uit 1 bron, 0 afwijkend; wisselkoers bevestigd  
-**Sinds start:** +5.86%  
+**Sinds start:** +5.89%  
 
 ## Verdeling
 
@@ -40,13 +40,13 @@ _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 | Instrument | Waarde | Ingelegd | Resultaat |
 | --- | --- | --- | --- |
 | IBGS.AS | €2.002,28 | €2.000,00 | €2,28 (+0,1%) |
-| AMD | €548,56 | €518,97 | €29,59 (+5,7%) |
+| AMD | €549,75 | €518,97 | €30,78 (+5,9%) |
 | 4GLD.DE | €1.071,91 | €1.000,00 | €71,91 (+7,2%) |
-| CRWD | €598,54 | €500,00 | €98,54 (+19,7%) |
+| CRWD | €599,83 | €500,00 | €99,83 (+20,0%) |
 | IWDA.AS | €6.272,63 | €5.895,73 | €376,89 (+6,4%) |
 
-Totaal op de beleggingen: €579,21 (inclusief aankoopkosten).
-Daling vanaf de hoogste waarde ooit: +0,00% (top €10.586,17). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
+Totaal op de beleggingen: €581,69 (inclusief aankoopkosten).
+Daling vanaf de hoogste waarde ooit: +0,00% (top €10.588,65). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
 
 ## Vandaag gedaan
 
@@ -59,7 +59,7 @@ Daling vanaf de hoogste waarde ooit: +0,00% (top €10.586,17). De investeerder 
 | Eis | Stand | Nu |
 | --- | --- | --- |
 | Oefentijd | ⏳ | 9 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -0,51% |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -0,49% |
 | Daling niet veel dieper dan de ETF | ✅ | bot -2,91%, ETF -3,33% |
 
 <details><summary>Zo analyseert de investeerder (klik om te openen)</summary>

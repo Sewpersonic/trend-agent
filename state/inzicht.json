@@ -9,10 +9,10 @@
     "instap": 290.9354,
     "koers": 285.6,
     "stop": 281.155,
-    "resultaat_eur": 8.24,
+    "resultaat_eur": 9.43,
     "resultaat_pct": -0.0183,
     "afstand_stop_pct": 0.0158,
-    "bij_stop_eur": -0.98
+    "bij_stop_eur": 0.2
    },
    {
     "ticker": "OR.PA",
@@ -33,10 +33,10 @@
     "instap": 167.4037,
     "koers": 175.15,
     "stop": 166.9332,
-    "resultaat_eur": 104.81,
+    "resultaat_eur": 107.75,
     "resultaat_pct": 0.0463,
     "afstand_stop_pct": 0.0492,
-    "bij_stop_eur": 43.06
+    "bij_stop_eur": 45.87
    },
    {
     "ticker": "BRK-B",
@@ -45,10 +45,10 @@
     "instap": 574.9073,
     "koers": 574.46,
     "stop": 556.5929,
-    "resultaat_eur": 12.63,
+    "resultaat_eur": 15.04,
     "resultaat_pct": -0.0008,
     "afstand_stop_pct": 0.0321,
-    "bij_stop_eur": -21.4
+    "bij_stop_eur": -19.06
    },
    {
     "ticker": "AI.PA",
@@ -81,10 +81,10 @@
     "instap": 95.988,
     "koers": 94.85,
     "stop": 92.4394,
-    "resultaat_eur": -2.96,
+    "resultaat_eur": 0.03,
     "resultaat_pct": -0.0119,
     "afstand_stop_pct": 0.0261,
-    "bij_stop_eur": -37.37
+    "bij_stop_eur": -34.46
    },
    {
     "ticker": "BAYN.DE",
@@ -100,11 +100,11 @@
    }
   ],
   "remmen": {
-   "waarde": 10011.92,
-   "top": 10011.92,
+   "waarde": 10021.46,
+   "top": 10021.46,
    "daling_vanaf_top": 0.0,
    "grens_daling": 0.1,
-   "vandaag": 0.0089,
+   "vandaag": 0.0098,
    "grens_dag": 0.02,
    "verlies_op_rij": 0,
    "grens_op_rij": 3
@@ -127,7 +127,7 @@
      "inzet_eur": 703.43,
      "max_verlies_eur": 47.65,
      "stop_pct": -0.0649,
-     "budget_eur": 50.06
+     "budget_eur": 50.11
     },
     "ctx": {
      "rsi14": 79.2,
@@ -154,10 +154,10 @@
      "valuta": "USD",
      "doel_2r": 1164.9257,
      "aantal": 1,
-     "inzet_eur": 1012.64,
-     "max_verlies_eur": 33.94,
+     "inzet_eur": 1014.94,
+     "max_verlies_eur": 34.01,
      "stop_pct": -0.0315,
-     "budget_eur": 50.06
+     "budget_eur": 50.11
     },
     "ctx": {
      "rsi14": 67.3,
@@ -187,7 +187,7 @@
      "inzet_eur": 1802.86,
      "max_verlies_eur": 51.51,
      "stop_pct": -0.0275,
-     "budget_eur": 50.06
+     "budget_eur": 50.11
     },
     "ctx": {
      "rsi14": 69.0,
@@ -203,7 +203,7 @@
    {
     "ticker": "DIS",
     "naam": "Disney",
-    "score": 0.144,
+    "score": 0.145,
     "uitleg": "Disney steeg +21,3% in 3 maanden en +13,8% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,2x het normale volume; beweegt gemiddeld 2,6% per dag",
     "moment": "neutraal",
     "moment_uitleg": "de koers staat +5,8% van het 20-daags gemiddelde, RSI 71",
@@ -212,12 +212,12 @@
      "instap": 130.015,
      "stop": 123.245,
      "valuta": "USD",
-     "doel_2r": 143.5548,
-     "aantal": 8,
-     "inzet_eur": 961.17,
-     "max_verlies_eur": 52.05,
+     "doel_2r": 143.555,
+     "aantal": 7,
+     "inzet_eur": 842.94,
+     "max_verlies_eur": 45.89,
      "stop_pct": -0.0521,
-     "budget_eur": 50.06
+     "budget_eur": 50.11
     },
     "ctx": {
      "rsi14": 71.0,
@@ -247,7 +247,7 @@
      "inzet_eur": 1645.46,
      "max_verlies_eur": 49.72,
      "stop_pct": -0.029,
-     "budget_eur": 50.06
+     "budget_eur": 50.11
     },
     "ctx": {
      "rsi14": 71.0,
@@ -284,7 +284,7 @@
     [
      "Minstens zo goed als de wereld-ETF",
      "bezig",
-     "verschil tot nu toe +0,98%"
+     "verschil tot nu toe +1,08%"
     ],
     [
      "Grootste daling onder 5%",
@@ -347,10 +347,10 @@
   "posities": [
    {
     "ticker": "AMD",
-    "waarde_eur": 510.41,
+    "waarde_eur": 511.51,
     "kosten_eur": 600.0,
-    "resultaat_eur": -89.59,
-    "resultaat_pct": -0.1493
+    "resultaat_eur": -88.49,
+    "resultaat_pct": -0.1475
    },
    {
     "ticker": "IWDA.AS",
@@ -361,36 +361,36 @@
    },
    {
     "ticker": "XOM",
-    "waarde_eur": 545.45,
+    "waarde_eur": 546.63,
     "kosten_eur": 548.22,
-    "resultaat_eur": -2.77,
-    "resultaat_pct": -0.005
+    "resultaat_eur": -1.59,
+    "resultaat_pct": -0.0029
    },
    {
     "ticker": "TXN",
-    "waarde_eur": 547.27,
+    "waarde_eur": 548.45,
     "kosten_eur": 548.22,
-    "resultaat_eur": -0.95,
-    "resultaat_pct": -0.0017
+    "resultaat_eur": 0.23,
+    "resultaat_pct": 0.0004
    },
    {
     "ticker": "PANW",
-    "waarde_eur": 636.63,
+    "waarde_eur": 638.01,
     "kosten_eur": 548.22,
-    "resultaat_eur": 88.41,
-    "resultaat_pct": 0.1613
+    "resultaat_eur": 89.79,
+    "resultaat_pct": 0.1638
    },
    {
     "ticker": "CRWD",
-    "waarde_eur": 638.86,
+    "waarde_eur": 640.24,
     "kosten_eur": 548.22,
-    "resultaat_eur": 90.64,
-    "resultaat_pct": 0.1653
+    "resultaat_eur": 92.02,
+    "resultaat_pct": 0.1679
    }
   ],
   "daling": {
    "top": 10000.0,
-   "daling_vanaf_top": -0.0624
+   "daling_vanaf_top": -0.0618
   },
   "conclusies": [
    "De markt stijgt: de kern (wereld-ETF) doet zijn werk, de sterkste aandelen lopen mee.",
@@ -403,8 +403,8 @@
    "- **Beweeglijkheid:** 25% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.",
    "- **Breedte:** 80 van de 129 instrumenten staan boven hun 200-daags gemiddelde (62%; EU 40 van 60, US 40 van 69).",
    "- **Sterkste momentum nu (12 maanden, zonder laatste maand):** AMD +125%, CrowdStrike +89%, Palo Alto Networks +84%, Texas Instruments +82%, DSM-Firmenich +66%.",
-   "- **BTC-USD:** 24,7% onder het 200-daags gemiddelde (blijft in kas).",
-   "- **ETH-USD:** 21,9% onder het 200-daags gemiddelde (blijft in kas)."
+   "- **BTC-USD:** 25,9% onder het 200-daags gemiddelde (blijft in kas).",
+   "- **ETH-USD:** 22,9% onder het 200-daags gemiddelde (blijft in kas)."
   ],
   "klaar": {
    "eisen": [
@@ -416,7 +416,7 @@
     [
      "Minstens zo goed als de wereld-ETF",
      "bezig",
-     "verschil tot nu toe -5,10%"
+     "verschil tot nu toe -5,04%"
     ],
     [
      "Daling niet veel dieper dan de ETF",
@@ -492,11 +492,11 @@
    "crypto": {
     "BTC-USD": {
      "boven_sma200": false,
-     "afstand": -0.2473
+     "afstand": -0.2588
     },
     "ETH-USD": {
      "boven_sma200": false,
-     "afstand": -0.2186
+     "afstand": -0.2288
     }
    }
   },
@@ -514,10 +514,10 @@
    },
    {
     "ticker": "AMD",
-    "waarde_eur": 548.56,
+    "waarde_eur": 549.75,
     "kosten_eur": 518.97,
-    "resultaat_eur": 29.59,
-    "resultaat_pct": 0.057
+    "resultaat_eur": 30.78,
+    "resultaat_pct": 0.0593
    },
    {
     "ticker": "4GLD.DE",
@@ -528,10 +528,10 @@
    },
    {
     "ticker": "CRWD",
-    "waarde_eur": 598.54,
+    "waarde_eur": 599.83,
     "kosten_eur": 500.0,
-    "resultaat_eur": 98.54,
-    "resultaat_pct": 0.1971
+    "resultaat_eur": 99.83,
+    "resultaat_pct": 0.1997
    },
    {
     "ticker": "IWDA.AS",
@@ -542,7 +542,7 @@
    }
   ],
   "daling": {
-   "top": 10586.17,
+   "top": 10588.65,
    "daling_vanaf_top": 0.0
   },
   "conclusies": [
@@ -566,7 +566,7 @@
     [
      "Minstens zo goed als de wereld-ETF",
      "bezig",
-     "verschil tot nu toe -0,51%"
+     "verschil tot nu toe -0,49%"
     ],
     [
      "Daling niet veel dieper dan de ETF",

@@ -3,12 +3,12 @@
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies; resultaten uit het verleden zeggen niets over de toekomst._
 
 **Status:** OK  
-**Waarde:** €10,011.92  
+**Waarde:** €10,021.46  
 **Kas:** €1,621.79  
 **Marktregime:** stijgend-hoog  
 **Strategieversie:** trend-1.1-eaf4f8  
-**Koersbronnen:** 69 bevestigd door 2 bronnen, 60 uit 1 bron, 0 afwijkend; wisselkoers bevestigd  
-**Sinds start:** +0.12%  
+**Koersbronnen:** 69 bevestigd door 2 bronnen, 60 uit 1 bron, 0 afwijkend; wisselkoers 1 bron (yahoo)  
+**Sinds start:** +0.21%  
 
 ## Analyse van vandaag
 
@@ -29,32 +29,27 @@ _Oefenportefeuille met nepgeld. Geen beleggingsadvies; resultaten uit het verled
 
 ## Vandaag gedaan
 
-- OR.PA: stop omhoog van 434.17 naar 437.18
-- PG: stop omhoog van 164.91 naar 166.93
-- BRK-B: stop omhoog van 556.27 naar 556.59
-- AI.PA: stop omhoog van 185.17 naar 187.34
-- PHIA.AS: stop omhoog van 26.18 naar 26.25
-- BAYN.DE: stop omhoog van 49.22 naar 49.45
+- Niets
 
 ## Verlies en risico
 
 | Ticker | Instap | Koers nu | Resultaat | Stop | Afstand tot stop | Als de stop geraakt wordt |
 | --- | --- | --- | --- | --- | --- | --- |
-| ABBV | 290.94 USD | 285.60 | €8,24 (-1,8%) | 281.15 | +1,6% | -€0,98 verlies |
+| ABBV | 290.94 USD | 285.60 | €9,43 (-1,8%) | 281.15 | +1,6% | €0,20 winst vastgezet |
 | OR.PA | 446.42 EUR | 457.20 | €21,55 (+2,4%) | 437.18 | +4,6% | -€19,50 verlies |
-| PG | 167.40 USD | 175.15 | €104,81 (+4,6%) | 166.93 | +4,9% | €43,06 winst vastgezet |
-| BRK-B | 574.91 USD | 574.46 | €12,63 (-0,1%) | 556.59 | +3,2% | -€21,40 verlies |
+| PG | 167.40 USD | 175.15 | €107,75 (+4,6%) | 166.93 | +4,9% | €45,87 winst vastgezet |
+| BRK-B | 574.91 USD | 574.46 | €15,04 (-0,1%) | 556.59 | +3,2% | -€19,06 verlies |
 | AI.PA | 189.91 EUR | 194.66 | €37,96 (+2,5%) | 187.34 | +3,9% | -€21,62 verlies |
 | PHIA.AS | 26.85 EUR | 27.29 | €15,28 (+1,6%) | 26.25 | +4,0% | -€22,14 verlies |
-| KO | 95.99 USD | 94.85 | -€2,96 (-1,2%) | 92.44 | +2,6% | -€37,37 verlies |
+| KO | 95.99 USD | 94.85 | €0,03 (-1,2%) | 92.44 | +2,6% | -€34,46 verlies |
 | BAYN.DE | 52.61 EUR | 54.58 | €27,63 (+3,8%) | 49.45 | +10,4% | -€45,13 verlies |
 
-Raken alle stops tegelijk, dan is het verlies hooguit ongeveer €168,14 (bij een koersgat 's ochtends kan het meer zijn).
+Raken alle stops tegelijk, dan is het verlies hooguit ongeveer €161,91 (bij een koersgat 's ochtends kan het meer zijn).
 
 **Remmen** (bij overschrijden gaat de kill switch aan en koopt de bot niets meer):
 
-- Daling vanaf de top: +0,00% (grens -10%; top was €10.011,92)
-- Vandaag: +0,89% (grens -2%)
+- Daling vanaf de top: +0,00% (grens -10%; top was €10.021,46)
+- Vandaag: +0,98% (grens -2%)
 - Verliestrades op rij: 0 van 3
 
 ## Kansen: wat de bot vandaag het sterkst vond
@@ -73,7 +68,7 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 - **Waarom sterk:** Costco steeg +21,9% in 3 maanden en +10,5% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD negatief (de stijging vertraagt); handel 1,1x het normale volume; beweegt gemiddeld 1,6% per dag.
 - **Instapmoment:** de koers staat +3,0% van het 20-daags gemiddelde, RSI 67.
 - **Status:** niet gekocht: alle 8 plekken zijn bezet.
-- **Plan van de bot:** koop 1 stuk rond 1095.81 USD (inzet €1.012,64), stop-loss 1061.25 USD (-3,1%). Maximaal verlies als de stop wordt geraakt: ongeveer €33,94. Ter oriëntatie: 2x het risico winst ligt bij 1164.93 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+- **Plan van de bot:** koop 1 stuk rond 1095.81 USD (inzet €1.014,94), stop-loss 1061.25 USD (-3,1%). Maximaal verlies als de stop wordt geraakt: ongeveer €34,01. Ter oriëntatie: 2x het risico winst ligt bij 1164.93 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
 
 ### 3. Iberdrola (IBE.MC): instapmoment **neutraal**
 
@@ -87,7 +82,7 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 - **Waarom sterk:** Disney steeg +21,3% in 3 maanden en +13,8% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,2x het normale volume; beweegt gemiddeld 2,6% per dag.
 - **Instapmoment:** de koers staat +5,8% van het 20-daags gemiddelde, RSI 71.
 - **Status:** niet gekocht: alle 8 plekken zijn bezet.
-- **Plan van de bot:** koop 8 stuks rond 130.01 USD (inzet €961,17), stop-loss 123.25 USD (-5,2%). Maximaal verlies als de stop wordt geraakt: ongeveer €52,05. Ter oriëntatie: 2x het risico winst ligt bij 143.55 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+- **Plan van de bot:** koop 7 stuks rond 130.01 USD (inzet €842,94), stop-loss 123.25 USD (-5,2%). Maximaal verlies als de stop wordt geraakt: ongeveer €45,89. Ter oriëntatie: 2x het risico winst ligt bij 143.56 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
 
 ### 5. Heineken (HEIA.AS): instapmoment **neutraal**
 
@@ -109,7 +104,7 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 | Eis | Stand | Nu |
 | --- | --- | --- |
 | Oefentijd | ⏳ | 38 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe +0,98% |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe +1,08% |
 | Grootste daling onder 5% | ✅ | grootste daling tot nu toe -2,97% |
 | Genoeg afgesloten trades | ⏳ | 10 van 20 |
 
@@ -151,7 +146,7 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 | 1 | SAN.PA | 0.160 | +32.7% | +19.4% |
 | 2 | COST | 0.155 | +21.9% | +10.5% |
 | 3 | IBE.MC | 0.147 | +19.6% | +4.9% |
-| 4 | DIS | 0.144 | +21.3% | +13.8% |
+| 4 | DIS | 0.145 | +21.3% | +13.8% |
 | 5 | HEIA.AS | 0.125 | +19.8% | +4.1% |
 | 6 | PG | 0.116 | +20.0% | +8.1% |
 | 7 | PANW | 0.114 | +39.2% | +31.9% |
