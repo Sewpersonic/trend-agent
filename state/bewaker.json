@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-04T14:00:30+00:00",
+ "tijd": "2026-12-04T14:14:28+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,35 +7,35 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 290.42,
+   "koers_t212": 290.7,
    "koers_yahoo": 285.58,
-   "afstand_pct": 0.033
+   "afstand_pct": 0.0339
   },
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 437.175,
    "actie": "boven de stop-loss",
-   "koers_t212": 465.67,
-   "koers_yahoo": 465.7,
-   "afstand_pct": 0.0652
+   "koers_t212": 465.59,
+   "koers_yahoo": 465.85,
+   "afstand_pct": 0.0656
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 166.9332,
    "actie": "boven de stop-loss",
-   "koers_t212": 176.91,
+   "koers_t212": 177.23,
    "koers_yahoo": 175.15,
-   "afstand_pct": 0.0598
+   "afstand_pct": 0.0617
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
    "stop": 556.5929,
    "actie": "boven de stop-loss",
-   "koers_t212": 581.68,
-   "koers_yahoo": 574.63,
+   "koers_t212": 581.7,
+   "koers_yahoo": 574.71,
    "afstand_pct": 0.0451
   },
   {
@@ -44,8 +44,8 @@
    "stop": 187.3379,
    "actie": "boven de stop-loss",
    "koers_t212": 195.65,
-   "koers_yahoo": 195.64,
-   "afstand_pct": 0.0444
+   "koers_yahoo": 195.7,
+   "afstand_pct": 0.0446
   },
   {
    "ticker": "PHIA.AS",
@@ -53,7 +53,7 @@
    "stop": 26.2493,
    "actie": "boven de stop-loss",
    "koers_t212": 27.69,
-   "koers_yahoo": 27.65,
+   "koers_yahoo": 27.69,
    "afstand_pct": 0.0549
   },
   {
@@ -61,23 +61,23 @@
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 95.59,
+   "koers_t212": 95.52,
    "koers_yahoo": 94.825,
-   "afstand_pct": 0.0341
+   "afstand_pct": 0.0333
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 49.4543,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.01,
-   "koers_yahoo": 55.1,
-   "afstand_pct": 0.1142
+   "koers_t212": 54.97,
+   "koers_yahoo": 55.02,
+   "afstand_pct": 0.1125
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: ABBV (+3.3%)."
+  "Alles boven de stop-loss. Dichtst bij: KO (+3.3%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -370,5 +370,5 @@
    ]
   }
  ],
- "rondes_vandaag": 24
+ "rondes_vandaag": 25
 }
