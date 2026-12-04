@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-04T18:00:30+00:00",
+ "tijd": "2026-12-04T19:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,9 +7,9 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 288.83,
-   "koers_yahoo": 288.88,
-   "afstand_pct": 0.0275
+   "koers_t212": 287.56,
+   "koers_yahoo": 287.56,
+   "afstand_pct": 0.0228
   },
   {
    "ticker": "OR.PA",
@@ -25,18 +25,18 @@
    "t212": "PG_US_EQ",
    "stop": 166.9332,
    "actie": "boven de stop-loss",
-   "koers_t212": 176.31,
-   "koers_yahoo": 176.29,
-   "afstand_pct": 0.0562
+   "koers_t212": 175.86,
+   "koers_yahoo": 175.86,
+   "afstand_pct": 0.0535
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
    "stop": 556.5929,
    "actie": "boven de stop-loss",
-   "koers_t212": 580.87,
-   "koers_yahoo": 580.87,
-   "afstand_pct": 0.0436
+   "koers_t212": 579.78,
+   "koers_yahoo": 579.845,
+   "afstand_pct": 0.0418
   },
   {
    "ticker": "AI.PA",
@@ -61,9 +61,9 @@
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 95.31,
-   "koers_yahoo": 95.315,
-   "afstand_pct": 0.0311
+   "koers_t212": 95.02,
+   "koers_yahoo": 95.025,
+   "afstand_pct": 0.028
   },
   {
    "ticker": "BAYN.DE",
@@ -77,7 +77,7 @@
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: ABBV (+2.8%)."
+  "Alles boven de stop-loss. Dichtst bij: ABBV (+2.3%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -370,5 +370,5 @@
    ]
   }
  ],
- "rondes_vandaag": 41
+ "rondes_vandaag": 45
 }
