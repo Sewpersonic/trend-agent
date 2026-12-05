@@ -1,7 +1,7 @@
 {
- "gemaakt": "2026-11-28T15:52:27+00:00",
+ "gemaakt": "2026-12-05T15:58:57+00:00",
  "van": "2026-08-25",
- "tot": "2026-11-26",
+ "tot": "2026-12-04",
  "aandelen": [
   "ABN.AS",
   "AD.AS",
@@ -36,147 +36,147 @@
  "varianten": {
   "basis (kopen tot 10:30)": {
    "stats": {
-    "trades": 52,
-    "dagen": 59,
-    "dagen_met_trade": 31,
-    "winst_pct": 0.442,
-    "gem_r": -0.117,
-    "rendement": -0.0066,
+    "trades": 56,
+    "dagen": 64,
+    "dagen_met_trade": 33,
+    "winst_pct": 0.446,
+    "gem_r": -0.102,
+    "rendement": -0.0057,
     "max_daling": -0.029,
-    "profit_factor": 0.93,
+    "profit_factor": 0.94,
     "redenen": {
      "stop-loss": 21,
      "winstdoel": 4,
-     "einde van de dag": 27
+     "einde van de dag": 31
     }
    },
-   "eind": 9934.39
+   "eind": 9943.36
   },
   "kopen tot 11:30": {
    "stats": {
-    "trades": 66,
-    "dagen": 59,
-    "dagen_met_trade": 36,
-    "winst_pct": 0.424,
-    "gem_r": -0.167,
-    "rendement": -0.0302,
+    "trades": 70,
+    "dagen": 64,
+    "dagen_met_trade": 38,
+    "winst_pct": 0.429,
+    "gem_r": -0.152,
+    "rendement": -0.0294,
     "max_daling": -0.0347,
-    "profit_factor": 0.73,
+    "profit_factor": 0.74,
     "redenen": {
      "stop-loss": 25,
      "winstdoel": 4,
-     "einde van de dag": 37
+     "einde van de dag": 41
     }
    },
-   "eind": 9697.68
+   "eind": 9706.15
   },
   "kopen tot 13:00": {
    "stats": {
-    "trades": 77,
-    "dagen": 59,
-    "dagen_met_trade": 40,
-    "winst_pct": 0.429,
-    "gem_r": -0.163,
-    "rendement": -0.0331,
+    "trades": 83,
+    "dagen": 64,
+    "dagen_met_trade": 43,
+    "winst_pct": 0.446,
+    "gem_r": -0.143,
+    "rendement": -0.0314,
     "max_daling": -0.036,
-    "profit_factor": 0.73,
+    "profit_factor": 0.75,
     "redenen": {
      "stop-loss": 27,
      "winstdoel": 4,
-     "einde van de dag": 46
+     "einde van de dag": 52
     }
    },
-   "eind": 9668.62
+   "eind": 9686.32
   },
   "zonder marktfilter": {
    "stats": {
-    "trades": 83,
-    "dagen": 59,
-    "dagen_met_trade": 48,
-    "winst_pct": 0.434,
-    "gem_r": -0.129,
-    "rendement": -0.0311,
-    "max_daling": -0.0405,
-    "profit_factor": 0.78,
+    "trades": 89,
+    "dagen": 64,
+    "dagen_met_trade": 52,
+    "winst_pct": 0.438,
+    "gem_r": -0.127,
+    "rendement": -0.032,
+    "max_daling": -0.0424,
+    "profit_factor": 0.77,
     "redenen": {
-     "stop-loss": 32,
+     "stop-loss": 33,
      "winstdoel": 6,
-     "einde van de dag": 45
+     "einde van de dag": 50
     }
    },
-   "eind": 9689.46
+   "eind": 9679.86
   },
   "minder streng op volume (1,0x)": {
    "stats": {
-    "trades": 60,
-    "dagen": 59,
-    "dagen_met_trade": 32,
-    "winst_pct": 0.433,
-    "gem_r": -0.092,
-    "rendement": -0.0099,
+    "trades": 64,
+    "dagen": 64,
+    "dagen_met_trade": 34,
+    "winst_pct": 0.438,
+    "gem_r": -0.08,
+    "rendement": -0.009,
     "max_daling": -0.0277,
-    "profit_factor": 0.9,
+    "profit_factor": 0.91,
     "redenen": {
      "stop-loss": 24,
      "winstdoel": 6,
-     "einde van de dag": 30
+     "einde van de dag": 34
     }
    },
-   "eind": 9901.0
+   "eind": 9909.97
   },
   "pas kopen als Amerika opengaat (15:30-16:30)": {
    "stats": {
-    "trades": 55,
-    "dagen": 59,
-    "dagen_met_trade": 32,
-    "winst_pct": 0.309,
-    "gem_r": -0.127,
-    "rendement": -0.0283,
+    "trades": 59,
+    "dagen": 64,
+    "dagen_met_trade": 34,
+    "winst_pct": 0.305,
+    "gem_r": -0.128,
+    "rendement": -0.0299,
     "max_daling": -0.0306,
     "profit_factor": 0.38,
     "redenen": {
      "stop-loss": 1,
      "winstdoel": 0,
-     "einde van de dag": 54
+     "einde van de dag": 58
     }
    },
-   "eind": 9716.63
+   "eind": 9700.67
   },
   "bredere stop-loss (0,5% onder de range, hooguit 3%)": {
    "stats": {
-    "trades": 52,
-    "dagen": 59,
-    "dagen_met_trade": 31,
-    "winst_pct": 0.519,
-    "gem_r": 0.024,
-    "rendement": 0.0093,
+    "trades": 56,
+    "dagen": 64,
+    "dagen_met_trade": 33,
+    "winst_pct": 0.518,
+    "gem_r": 0.027,
+    "rendement": 0.0102,
     "max_daling": -0.0256,
-    "profit_factor": 1.13,
+    "profit_factor": 1.14,
     "redenen": {
      "stop-loss": 9,
      "winstdoel": 2,
-     "einde van de dag": 41
+     "einde van de dag": 45
     }
    },
-   "eind": 10092.91
+   "eind": 10102.14
   },
   "alleen aandelen die ook in Amerika verhandeld worden": {
    "stats": {
-    "trades": 30,
-    "dagen": 59,
-    "dagen_met_trade": 22,
-    "winst_pct": 0.5,
-    "gem_r": 0.052,
-    "rendement": 0.0035,
+    "trades": 31,
+    "dagen": 64,
+    "dagen_met_trade": 23,
+    "winst_pct": 0.516,
+    "gem_r": 0.073,
+    "rendement": 0.0056,
     "max_daling": -0.0187,
-    "profit_factor": 1.08,
+    "profit_factor": 1.12,
     "redenen": {
      "stop-loss": 11,
      "winstdoel": 2,
-     "einde van de dag": 17
+     "einde van de dag": 18
     }
    },
-   "eind": 10035.49
+   "eind": 10056.15
   }
  }
 }

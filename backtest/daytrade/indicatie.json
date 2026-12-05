@@ -1,18 +1,18 @@
 {
- "gemaakt": "2026-11-28T15:51:19+00:00",
- "uitbraken": 112,
+ "gemaakt": "2026-12-05T15:57:38+00:00",
+ "uitbraken": 113,
  "tabel": {
   "totaal": {
-   "n": 112,
-   "winst_pct": 0.518,
-   "gem_r": -0.019
+   "n": 113,
+   "winst_pct": 0.522,
+   "gem_r": -0.001
   },
   "kenmerken": {
    "Daggrafiek van het aandeel": {
     "geen duidelijke richting": {
-     "n": 47,
-     "winst_pct": 0.574,
-     "gem_r": 0.006
+     "n": 48,
+     "winst_pct": 0.583,
+     "gem_r": 0.047
     },
     "dalende trend": {
      "n": 16,
@@ -32,9 +32,9 @@
      "gem_r": -0.045
     },
     "onderaan het bereik": {
-     "n": 19,
-     "winst_pct": 0.526,
-     "gem_r": -0.003
+     "n": 20,
+     "winst_pct": 0.55,
+     "gem_r": 0.096
     },
     "bij de 3-maands top": {
      "n": 16,
@@ -49,9 +49,9 @@
      "gem_r": 0.118
     },
     "markt zonder richting": {
-     "n": 44,
-     "winst_pct": 0.364,
-     "gem_r": -0.231
+     "n": 45,
+     "winst_pct": 0.378,
+     "gem_r": -0.182
     }
    },
    "Tijdstip van kopen (New York)": {
@@ -61,9 +61,9 @@
      "gem_r": -0.071
     },
     "11:00-11:59": {
-     "n": 36,
-     "winst_pct": 0.472,
-     "gem_r": -0.077
+     "n": 37,
+     "winst_pct": 0.486,
+     "gem_r": -0.022
     },
     "12:00-12:30": {
      "n": 11,
@@ -83,9 +83,9 @@
      "gem_r": -0.031
     },
     "meer dan 2,5x": {
-     "n": 7,
-     "winst_pct": 0.714,
-     "gem_r": 0.025
+     "n": 8,
+     "winst_pct": 0.75,
+     "gem_r": 0.269
     }
    },
    "Breedte van de openingsrange": {
@@ -100,9 +100,9 @@
      "gem_r": 0.009
     },
     "breed (>2%)": {
-     "n": 38,
-     "winst_pct": 0.526,
-     "gem_r": 0.028
+     "n": 39,
+     "winst_pct": 0.538,
+     "gem_r": 0.077
     }
    },
    "Opening t.o.v. gisteren": {
@@ -122,9 +122,9 @@
      "gem_r": -0.124
     },
     "lager geopend": {
-     "n": 35,
-     "winst_pct": 0.686,
-     "gem_r": 0.272
+     "n": 36,
+     "winst_pct": 0.694,
+     "gem_r": 0.319
     }
    },
    "Markt op het moment van kopen": {
@@ -134,9 +134,9 @@
      "gem_r": -0.045
     },
     "hoger (0,3-0,8%)": {
-     "n": 40,
-     "winst_pct": 0.525,
-     "gem_r": 0.047
+     "n": 41,
+     "winst_pct": 0.537,
+     "gem_r": 0.094
     },
     "sterk hoger (>0,8%)": {
      "n": 3,
@@ -149,7 +149,7 @@
  "toets": {
   "genoeg": true,
   "leer_dagen": 21,
-  "test_dagen": 14,
+  "test_dagen": 15,
   "vanaf": "2026-10-23",
   "per_oordeel": {
    "gemiddeld": {
@@ -158,12 +158,12 @@
     "winst_pct": 0.324
    },
    "gunstig": {
-    "n": 7,
-    "gem_r": 0.175,
-    "winst_pct": 0.571
+    "n": 8,
+    "gem_r": 0.4,
+    "winst_pct": 0.625
    }
   },
   "werkt": false
  },
- "zin": "Toets op 14 latere dagen die de indicatie nooit zag: gunstig +0,17 R (7 uitbraken), gemiddeld −0,34 R (37 uitbraken), ongunstig –. Nog geen duidelijk verschil: gebruik de indicatie voorlopig alleen als informatie."
+ "zin": "Toets op 15 latere dagen die de indicatie nooit zag: gunstig +0,40 R (8 uitbraken), gemiddeld −0,34 R (37 uitbraken), ongunstig –. Nog geen duidelijk verschil: gebruik de indicatie voorlopig alleen als informatie."
 }
