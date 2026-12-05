@@ -1,6 +1,6 @@
 {
  "trend": {
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "status": "OK",
   "versie": "trend-1.1-eaf4f8",
   "waarschuwingen": [],
@@ -16,16 +16,16 @@
     "bevestigd": 69,
     "1 bron": 60
    },
-   "wisselkoers": "1 bron (yahoo)",
+   "wisselkoers": "bevestigd",
    "tweede_bron": "actief",
    "fout_tweede_bron": "",
    "verzoeken_tweede_bron": 69,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-04T11:11:42+00:00"
+  "vastgelegd_utc": "2026-12-05T03:47:42+00:00"
  },
  "investeerder": {
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "status": "OK",
   "versie": "investeerder-1.0-64ce27",
   "waarschuwingen": [],
@@ -47,10 +47,10 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-04T11:12:10+00:00"
+  "vastgelegd_utc": "2026-12-05T03:48:13+00:00"
  },
  "rustig": {
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "status": "OK",
   "versie": "rustig-1.0-d93fef",
   "waarschuwingen": [],
@@ -72,6 +72,6 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-04T11:12:31+00:00"
+  "vastgelegd_utc": "2026-12-05T03:48:42+00:00"
  }
 }
