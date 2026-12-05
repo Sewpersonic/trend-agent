@@ -1,59 +1,59 @@
 {
- "gemaakt": "2026-11-28",
- "signalen": 2993,
- "van": "2016-09-22",
- "tot": "2026-11-16",
+ "gemaakt": "2026-12-05",
+ "signalen": 2992,
+ "van": "2016-09-29",
+ "tot": "2026-12-02",
  "tabel": {
   "totaal": {
-   "n": 2993,
+   "n": 2992,
    "winst_pct": 0.342,
-   "gem_r": 0.285
+   "gem_r": 0.283
   },
   "kenmerken": {
    "Instapmoment": {
     "gunstig": {
-     "n": 1725,
+     "n": 1724,
      "winst_pct": 0.313,
-     "gem_r": 0.287
+     "gem_r": 0.283
     },
     "neutraal": {
      "n": 1142,
-     "winst_pct": 0.379,
-     "gem_r": 0.28
+     "winst_pct": 0.378,
+     "gem_r": 0.278
     },
     "opgelopen": {
      "n": 126,
-     "winst_pct": 0.397,
-     "gem_r": 0.3
+     "winst_pct": 0.405,
+     "gem_r": 0.331
     }
    },
    "RSI bij instap": {
-    "onder 60": {
-     "n": 1518,
-     "winst_pct": 0.308,
-     "gem_r": 0.282
-    },
     "60-70": {
-     "n": 1282,
-     "winst_pct": 0.372,
-     "gem_r": 0.306
+     "n": 1287,
+     "winst_pct": 0.371,
+     "gem_r": 0.303
+    },
+    "onder 60": {
+     "n": 1512,
+     "winst_pct": 0.309,
+     "gem_r": 0.278
     },
     "70-80": {
      "n": 193,
-     "winst_pct": 0.404,
-     "gem_r": 0.171
+     "winst_pct": 0.409,
+     "gem_r": 0.191
     }
    },
    "Markttrend": {
     "onbekend": {
-     "n": 118,
-     "winst_pct": 0.254,
-     "gem_r": 0.28
+     "n": 117,
+     "winst_pct": 0.274,
+     "gem_r": 0.276
     },
     "stijgend": {
      "n": 2221,
-     "winst_pct": 0.333,
-     "gem_r": 0.232
+     "winst_pct": 0.332,
+     "gem_r": 0.23
     },
     "zijwaarts": {
      "n": 356,
@@ -68,14 +68,14 @@
    },
    "Onrust op de markt": {
     "onbekend": {
-     "n": 118,
-     "winst_pct": 0.254,
-     "gem_r": 0.28
+     "n": 117,
+     "winst_pct": 0.274,
+     "gem_r": 0.276
     },
     "laag": {
-     "n": 778,
-     "winst_pct": 0.297,
-     "gem_r": 0.13
+     "n": 776,
+     "winst_pct": 0.295,
+     "gem_r": 0.126
     },
     "normaal": {
      "n": 1513,
@@ -83,76 +83,76 @@
      "gem_r": 0.333
     },
     "hoog": {
-     "n": 584,
-     "winst_pct": 0.349,
-     "gem_r": 0.368
+     "n": 586,
+     "winst_pct": 0.348,
+     "gem_r": 0.364
     }
    },
    "Stijging 3 maanden": {
     "10-25%": {
-     "n": 817,
-     "winst_pct": 0.333,
-     "gem_r": 0.203
+     "n": 816,
+     "winst_pct": 0.335,
+     "gem_r": 0.211
     },
     "tot 10%": {
-     "n": 1974,
-     "winst_pct": 0.334,
-     "gem_r": 0.297
+     "n": 1977,
+     "winst_pct": 0.333,
+     "gem_r": 0.293
     },
     "meer dan 25%": {
-     "n": 202,
-     "winst_pct": 0.455,
-     "gem_r": 0.502
+     "n": 199,
+     "winst_pct": 0.457,
+     "gem_r": 0.48
     }
    },
    "Afstand tot 200-daags gemiddelde": {
     "10-25%": {
-     "n": 1154,
-     "winst_pct": 0.339,
-     "gem_r": 0.217
+     "n": 1156,
+     "winst_pct": 0.336,
+     "gem_r": 0.204
     },
     "tot 10%": {
-     "n": 1647,
-     "winst_pct": 0.342,
-     "gem_r": 0.335
+     "n": 1644,
+     "winst_pct": 0.344,
+     "gem_r": 0.34
     },
     "meer dan 25%": {
      "n": 192,
-     "winst_pct": 0.354,
-     "gem_r": 0.266
+     "winst_pct": 0.359,
+     "gem_r": 0.27
     }
    },
    "Beweeglijkheid aandeel": {
+    "rustig": {
+     "n": 589,
+     "winst_pct": 0.365,
+     "gem_r": 0.477
+    },
     "normaal": {
-     "n": 1926,
+     "n": 1923,
      "winst_pct": 0.331,
      "gem_r": 0.212
     },
-    "rustig": {
-     "n": 588,
-     "winst_pct": 0.366,
-     "gem_r": 0.489
-    },
     "wild": {
-     "n": 479,
-     "winst_pct": 0.355,
-     "gem_r": 0.328
+     "n": 480,
+     "winst_pct": 0.356,
+     "gem_r": 0.329
     }
    },
    "Handel t.o.v. normaal": {
     "meer": {
-     "n": 618,
+     "n": 624,
      "winst_pct": 0.337,
-     "gem_r": 0.239
+     "gem_r": 0.236
     },
     "normaal": {
-     "n": 1545,
-     "winst_pct": 0.345,
-     "gem_r": 0.319
+     "n": 1539,
+     "winst_pct": 0.346,
+     "gem_r": 0.317
     },
     "minder": {
-     "n": 830,
-     "winst_pct": 0.34,
+     "n": 829,
+     "winst_pct": 0.339,
      "gem_r": 0.255
     }
    }
@@ -161,26 +161,26 @@
  "toets": {
   "genoeg": true,
   "leer_dagen": 915,
-  "test_dagen": 611,
-  "vanaf": "2023-01-06",
+  "test_dagen": 610,
+  "vanaf": "2023-01-11",
   "per_oordeel": {
    "gemiddeld": {
-    "n": 1165,
-    "gem_r": 0.273,
-    "winst_pct": 0.332
+    "n": 1144,
+    "gem_r": 0.271,
+    "winst_pct": 0.33
    },
    "gunstig": {
-    "n": 33,
-    "gem_r": 0.466,
-    "winst_pct": 0.455
+    "n": 30,
+    "gem_r": 0.118,
+    "winst_pct": 0.333
    },
    "ongunstig": {
-    "n": 3,
-    "gem_r": -0.32,
-    "winst_pct": 0.333
+    "n": 15,
+    "gem_r": 0.003,
+    "winst_pct": 0.4
    }
   },
-  "werkt": false
+  "werkt": true
  },
- "zin": "Toets op 611 latere dagen die de indicatie nooit zag: gunstig +0,47 R (33 koopsignalen), gemiddeld +0,27 R (1165 koopsignalen), ongunstig −0,32 R (3 koopsignalen). Nog geen duidelijk verschil: gebruik de indicatie voorlopig alleen als informatie."
+ "zin": "Toets op 610 latere dagen die de indicatie nooit zag: gunstig +0,12 R (30 koopsignalen), gemiddeld +0,27 R (1144 koopsignalen), ongunstig +0,00 R (15 koopsignalen). De indicatie maakte dus echt verschil."
 }
