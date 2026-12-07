@@ -956,11 +956,39 @@
   "begin": 9759.57,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-07T10:15:00",
-  "traded": [],
+  "prev": "2026-12-07T10:30:00",
+  "traded": [
+   "MU"
+  ],
   "notities": [],
   "trades": [],
-  "open": {}
+  "open": {
+   "MU": {
+    "ticker": "MU",
+    "qty": 3,
+    "entry": 672.205930114746,
+    "stop": 658.7618115124511,
+    "target": 699.0941673193358,
+    "t_in": "2026-12-07T10:30:00",
+    "risk": 40.33235580688472,
+    "ctx": {
+     "tijd": "10:30",
+     "rvol": 1.93,
+     "or_breedte": 0.0229,
+     "boven_range": 0.0048,
+     "markt_vandaag": 0.0007,
+     "dag_tot_nu": 0.0051,
+     "gap": -0.0798,
+     "dagtrend": "zijwaarts",
+     "plek": "midden in het bereik",
+     "terugval": false,
+     "boven_sma50": false,
+     "markt_dagtrend": "zijwaarts",
+     "indicatie": "gemiddeld",
+     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 52% van de gevallen goed af (gemiddeld +0,01 R; alle uitbraken samen −0,00 R)."
+    }
+   }
+  }
  },
  "gem_vol": {
   "AAPL": 6239192.5,
@@ -991,24 +1019,43 @@
   "GLD": 2190356.0
  },
  "uitgesloten": {},
- "open_nu": [],
+ "open_nu": [
+  {
+   "ticker": "MU",
+   "qty": 3,
+   "entry": 672.205930114746,
+   "stop": 658.7618115124511,
+   "target": 699.0941673193358,
+   "risk": 40.33235580688472,
+   "ctx": {
+    "tijd": "10:30",
+    "rvol": 1.93,
+    "or_breedte": 0.0229,
+    "boven_range": 0.0048,
+    "markt_vandaag": 0.0007,
+    "dag_tot_nu": 0.0051,
+    "gap": -0.0798,
+    "dagtrend": "zijwaarts",
+    "plek": "midden in het bereik",
+    "terugval": false,
+    "boven_sma50": false,
+    "markt_dagtrend": "zijwaarts",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 52% van de gevallen goed af (gemiddeld +0,01 R; alle uitbraken samen −0,00 R)."
+   },
+   "t_in": "10:30",
+   "koers": 671.8699951171875
+  }
+ ],
  "laatste_ronde": {
-  "tijd": "2026-12-07T15:16:30+00:00",
-  "ny": "2026-12-07 10:16",
+  "tijd": "2026-12-07T15:31:30+00:00",
+  "ny": "2026-12-07 10:31",
   "status": "ok",
   "log": [
-   "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: markt staat onder de opening (27x)."
+   "10:30 MU: gekocht (3 stuks, uitbraak boven 669.21 met 1.9x volume). Indicatie: Gemiddeld: vergelijkbare uitbraken liepen in 52% van de gevallen goed af (gemiddeld +0,01 R; alle uitbraken samen −0,00 R)."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-02T19:16:30+00:00",
-   "ny": "2026-12-02 14:16",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-02T19:31:30+00:00",
    "ny": "2026-12-02 14:31",
@@ -1475,6 +1522,14 @@
    "log": [
     "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: markt staat onder de opening (27x)."
    ]
+  },
+  {
+   "tijd": "2026-12-07T15:31:30+00:00",
+   "ny": "2026-12-07 10:31",
+   "status": "ok",
+   "log": [
+    "10:30 MU: gekocht (3 stuks, uitbraak boven 669.21 met 1.9x volume). Indicatie: Gemiddeld: vergelijkbare uitbraken liepen in 52% van de gevallen goed af (gemiddeld +0,01 R; alle uitbraken samen −0,00 R)."
+   ]
   }
  ],
  "dagcontext": {
@@ -1671,6 +1726,6 @@
  "geen_context": false,
  "twelve": {
   "dag": "2026-12-07",
-  "verzoeken": 0
+  "verzoeken": 1
  }
 }
