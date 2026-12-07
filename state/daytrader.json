@@ -1,6 +1,6 @@
 {
  "start": 10000.0,
- "equity": 9759.57,
+ "equity": 9763.89,
  "dagen": [
   {
    "dag": "2026-10-16",
@@ -280,6 +280,14 @@
    "eind": 9759.57,
    "resultaat": 0.0,
    "trades": 0,
+   "daglimiet": false
+  },
+  {
+   "dag": "2026-12-07",
+   "begin": 9759.57,
+   "eind": 9763.89,
+   "resultaat": 4.32,
+   "trades": 1,
    "daglimiet": false
   }
  ],
@@ -949,28 +957,58 @@
     "indicatie": "gemiddeld",
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 50% van de gevallen goed af (gemiddeld −0,00 R; alle uitbraken samen −0,02 R)."
    }
+  },
+  {
+   "dag": "2026-12-07",
+   "ticker": "MU",
+   "qty": 3,
+   "instap": 672.2059,
+   "uitstap": 673.6455,
+   "t_in": "10:30",
+   "t_uit": "15:45",
+   "reden": "einde van de dag",
+   "resultaat": 4.32,
+   "r": 0.107,
+   "ctx": {
+    "tijd": "10:30",
+    "rvol": 1.93,
+    "or_breedte": 0.0229,
+    "boven_range": 0.0048,
+    "markt_vandaag": 0.0007,
+    "dag_tot_nu": 0.0051,
+    "gap": -0.0798,
+    "dagtrend": "zijwaarts",
+    "plek": "midden in het bereik",
+    "terugval": false,
+    "boven_sma50": false,
+    "markt_dagtrend": "zijwaarts",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 52% van de gevallen goed af (gemiddeld +0,01 R; alle uitbraken samen −0,00 R)."
+   }
   }
  ],
  "vandaag": {
   "dag": "2026-12-07",
   "begin": 9759.57,
-  "realized": 0.0,
-  "klaar": false,
-  "prev": "2026-12-07T15:30:00",
+  "realized": 4.318684661865518,
+  "klaar": true,
+  "prev": "2026-12-07T15:45:00",
   "traded": [
    "MU"
   ],
   "notities": [],
-  "trades": [],
-  "open": {
-   "MU": {
+  "trades": [
+   {
+    "dag": "2026-12-07",
     "ticker": "MU",
     "qty": 3,
-    "entry": 672.205930114746,
-    "stop": 658.7618115124511,
-    "target": 699.0941673193358,
-    "t_in": "2026-12-07T10:30:00",
-    "risk": 40.33235580688472,
+    "instap": 672.2059,
+    "uitstap": 673.6455,
+    "t_in": "10:30",
+    "t_uit": "15:45",
+    "reden": "einde van de dag",
+    "resultaat": 4.32,
+    "r": 0.107,
     "ctx": {
      "tijd": "10:30",
      "rvol": 1.93,
@@ -988,7 +1026,8 @@
      "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 52% van de gevallen goed af (gemiddeld +0,01 R; alle uitbraken samen −0,00 R)."
     }
    }
-  }
+  ],
+  "open": {}
  },
  "gem_vol": {
   "AAPL": 6239192.5,
@@ -1019,51 +1058,17 @@
   "GLD": 2190356.0
  },
  "uitgesloten": {},
- "open_nu": [
-  {
-   "ticker": "MU",
-   "qty": 3,
-   "entry": 672.205930114746,
-   "stop": 658.7618115124511,
-   "target": 699.0941673193358,
-   "risk": 40.33235580688472,
-   "ctx": {
-    "tijd": "10:30",
-    "rvol": 1.93,
-    "or_breedte": 0.0229,
-    "boven_range": 0.0048,
-    "markt_vandaag": 0.0007,
-    "dag_tot_nu": 0.0051,
-    "gap": -0.0798,
-    "dagtrend": "zijwaarts",
-    "plek": "midden in het bereik",
-    "terugval": false,
-    "boven_sma50": false,
-    "markt_dagtrend": "zijwaarts",
-    "indicatie": "gemiddeld",
-    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 52% van de gevallen goed af (gemiddeld +0,01 R; alle uitbraken samen −0,00 R)."
-   },
-   "t_in": "10:30",
-   "koers": 671.1920166015625
-  }
- ],
+ "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-07T20:31:30+00:00",
-  "ny": "2026-12-07 15:31",
+  "tijd": "2026-12-07T20:46:30+00:00",
+  "ny": "2026-12-07 15:46",
   "status": "ok",
   "log": [
-   "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   "15:45 MU: verkocht aan het einde van de dag",
+   "Dag klaar: 1 trades, resultaat +4.32 dollar."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-03T18:16:30+00:00",
-   "ny": "2026-12-03 13:16",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-03T18:31:30+00:00",
    "ny": "2026-12-03 13:31",
@@ -1531,6 +1536,15 @@
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-07T20:46:30+00:00",
+   "ny": "2026-12-07 15:46",
+   "status": "ok",
+   "log": [
+    "15:45 MU: verkocht aan het einde van de dag",
+    "Dag klaar: 1 trades, resultaat +4.32 dollar."
    ]
   }
  ],
