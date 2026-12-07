@@ -1060,23 +1060,12 @@
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-07T20:46:30+00:00",
-  "ny": "2026-12-07 15:46",
-  "status": "ok",
-  "log": [
-   "15:45 MU: verkocht aan het einde van de dag",
-   "Dag klaar: 1 trades, resultaat +4.32 dollar."
-  ]
+  "tijd": "2026-12-07T21:26:15+00:00",
+  "ny": "2026-12-07 16:26",
+  "status": "klaar voor vandaag",
+  "log": []
  },
  "rondes": [
-  {
-   "tijd": "2026-12-03T18:31:30+00:00",
-   "ny": "2026-12-03 13:31",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-03T18:46:30+00:00",
    "ny": "2026-12-03 13:46",
@@ -1546,6 +1535,12 @@
     "15:45 MU: verkocht aan het einde van de dag",
     "Dag klaar: 1 trades, resultaat +4.32 dollar."
    ]
+  },
+  {
+   "tijd": "2026-12-07T21:26:15+00:00",
+   "ny": "2026-12-07 16:26",
+   "status": "klaar voor vandaag",
+   "log": []
   }
  ],
  "dagcontext": {
