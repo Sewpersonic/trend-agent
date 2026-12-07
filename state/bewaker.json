@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-07T11:00:30+00:00",
+ "tijd": "2026-12-07T12:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,45 +7,45 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 289.16,
+   "koers_t212": 289.55,
    "koers_yahoo": 289.31,
-   "afstand_pct": 0.029
+   "afstand_pct": 0.0299
   },
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 441.7465,
    "actie": "boven de stop-loss",
-   "koers_t212": 465.24,
-   "koers_yahoo": 464.9,
-   "afstand_pct": 0.0532
+   "koers_t212": 464.72,
+   "koers_yahoo": 465.15,
+   "afstand_pct": 0.053
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 167.7564,
    "actie": "boven de stop-loss",
-   "koers_t212": 177.0,
+   "koers_t212": 177.01,
    "koers_yahoo": 175.9,
-   "afstand_pct": 0.0551
+   "afstand_pct": 0.0552
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
    "stop": 556.6343,
    "actie": "boven de stop-loss",
-   "koers_t212": 584.8,
+   "koers_t212": 585.04,
    "koers_yahoo": 581.53,
-   "afstand_pct": 0.0506
+   "afstand_pct": 0.051
   },
   {
    "ticker": "AI.PA",
    "t212": "AIp_EQ",
    "stop": 187.4421,
    "actie": "boven de stop-loss",
-   "koers_t212": 195.14,
-   "koers_yahoo": 194.86,
-   "afstand_pct": 0.0411
+   "koers_t212": 195.19,
+   "koers_yahoo": 195.18,
+   "afstand_pct": 0.0413
   },
   {
    "ticker": "PHIA.AS",
@@ -61,23 +61,23 @@
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 96.32,
+   "koers_t212": 96.35,
    "koers_yahoo": 95.7,
-   "afstand_pct": 0.042
+   "afstand_pct": 0.0423
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 49.9143,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.47,
-   "koers_yahoo": 55.52,
-   "afstand_pct": 0.1123
+   "koers_t212": 55.53,
+   "koers_yahoo": 55.5,
+   "afstand_pct": 0.1125
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: ABBV (+2.9%)."
+  "Alles boven de stop-loss. Dichtst bij: ABBV (+3.0%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -370,5 +370,5 @@
    ]
   }
  ],
- "rondes_vandaag": 12
+ "rondes_vandaag": 16
 }
