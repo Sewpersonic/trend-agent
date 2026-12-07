@@ -956,7 +956,7 @@
   "begin": 9759.57,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-07T15:15:00",
+  "prev": "2026-12-07T15:30:00",
   "traded": [
    "MU"
   ],
@@ -1044,26 +1044,18 @@
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 52% van de gevallen goed af (gemiddeld +0,01 R; alle uitbraken samen −0,00 R)."
    },
    "t_in": "10:30",
-   "koers": 672.0449829101562
+   "koers": 671.1920166015625
   }
  ],
  "laatste_ronde": {
-  "tijd": "2026-12-07T20:16:30+00:00",
-  "ny": "2026-12-07 15:16",
+  "tijd": "2026-12-07T20:31:30+00:00",
+  "ny": "2026-12-07 15:31",
   "status": "ok",
   "log": [
    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-03T18:01:30+00:00",
-   "ny": "2026-12-03 13:01",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-03T18:16:30+00:00",
    "ny": "2026-12-03 13:16",
@@ -1528,6 +1520,14 @@
   {
    "tijd": "2026-12-07T20:16:30+00:00",
    "ny": "2026-12-07 15:16",
+   "status": "ok",
+   "log": [
+    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-07T20:31:30+00:00",
+   "ny": "2026-12-07 15:31",
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
