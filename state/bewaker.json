@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-07T16:00:30+00:00",
+ "tijd": "2026-12-07T17:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,77 +7,77 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 290.79,
-   "koers_yahoo": 290.795,
-   "afstand_pct": 0.0343
+   "koers_t212": 290.41,
+   "koers_yahoo": 290.41,
+   "afstand_pct": 0.0329
   },
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 441.7465,
    "actie": "boven de stop-loss",
-   "koers_t212": 466.21,
-   "koers_yahoo": 466.6,
-   "afstand_pct": 0.0563
+   "koers_t212": 464.5,
+   "koers_yahoo": 465.45,
+   "afstand_pct": 0.0537
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 167.7564,
    "actie": "boven de stop-loss",
-   "koers_t212": 177.05,
-   "koers_yahoo": 177.05,
-   "afstand_pct": 0.0554
+   "koers_t212": 176.76,
+   "koers_yahoo": 176.76,
+   "afstand_pct": 0.0537
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
    "stop": 556.6343,
    "actie": "boven de stop-loss",
-   "koers_t212": 576.73,
-   "koers_yahoo": 576.73,
-   "afstand_pct": 0.0361
+   "koers_t212": 575.96,
+   "koers_yahoo": 575.9611,
+   "afstand_pct": 0.0347
   },
   {
    "ticker": "AI.PA",
    "t212": "AIp_EQ",
    "stop": 187.4421,
    "actie": "boven de stop-loss",
-   "koers_t212": 195.14,
-   "koers_yahoo": 195.46,
-   "afstand_pct": 0.0428
+   "koers_t212": 195.0,
+   "koers_yahoo": 194.82,
+   "afstand_pct": 0.0403
   },
   {
    "ticker": "PHIA.AS",
    "t212": "PHIAa_EQ",
    "stop": 26.4329,
    "actie": "boven de stop-loss",
-   "koers_t212": 28.03,
-   "koers_yahoo": 27.98,
-   "afstand_pct": 0.0604
+   "koers_t212": 27.9,
+   "koers_yahoo": 27.92,
+   "afstand_pct": 0.0563
   },
   {
    "ticker": "KO",
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 96.25,
-   "koers_yahoo": 96.245,
-   "afstand_pct": 0.0412
+   "koers_t212": 96.19,
+   "koers_yahoo": 96.195,
+   "afstand_pct": 0.0406
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 49.9143,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.33,
-   "koers_yahoo": 55.34,
-   "afstand_pct": 0.1087
+   "koers_t212": 54.82,
+   "koers_yahoo": 55.1,
+   "afstand_pct": 0.1039
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: ABBV (+3.4%)."
+  "Alles boven de stop-loss. Dichtst bij: ABBV (+3.3%)."
  ],
  "twelve_vandaag": 1,
  "geschiedenis": [
@@ -370,5 +370,5 @@
    ]
   }
  ],
- "rondes_vandaag": 30
+ "rondes_vandaag": 34
 }
