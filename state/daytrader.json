@@ -289,6 +289,14 @@
    "resultaat": 4.32,
    "trades": 1,
    "daglimiet": false
+  },
+  {
+   "dag": "2026-12-08",
+   "begin": 9763.89,
+   "eind": 9763.89,
+   "resultaat": 0.0,
+   "trades": 0,
+   "daglimiet": false
   }
  ],
  "trades": [
@@ -991,8 +999,8 @@
   "dag": "2026-12-08",
   "begin": 9763.89,
   "realized": 0.0,
-  "klaar": false,
-  "prev": "2026-12-08T15:30:00",
+  "klaar": true,
+  "prev": "2026-12-08T15:45:00",
   "traded": [],
   "notities": [],
   "trades": [],
@@ -1030,22 +1038,14 @@
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-08T20:31:30+00:00",
-  "ny": "2026-12-08 15:31",
+  "tijd": "2026-12-08T20:46:30+00:00",
+  "ny": "2026-12-08 15:46",
   "status": "ok",
   "log": [
-   "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   "Dag klaar: 0 trades, resultaat +0.00 dollar."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-04T18:16:30+00:00",
-   "ny": "2026-12-04 13:16",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-04T18:31:30+00:00",
    "ny": "2026-12-04 13:31",
@@ -1513,6 +1513,14 @@
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-08T20:46:30+00:00",
+   "ny": "2026-12-08 15:46",
+   "status": "ok",
+   "log": [
+    "Dag klaar: 0 trades, resultaat +0.00 dollar."
    ]
   }
  ],
