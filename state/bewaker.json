@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-08T11:00:30+00:00",
+ "tijd": "2026-12-08T12:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,8 +7,10 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 289.28,
-   "koers_yahoo": 289.45,
+   "koers_t212": 289.3,
+   "koers_yahoo": null,
+   "koers_twelve": 289.45,
+   "scheidsrechter": "Trading 212 en Twelve Data eens",
    "afstand_pct": 0.0295
   },
   {
@@ -16,16 +18,16 @@
    "t212": "ORp_EQ",
    "stop": 444.0322,
    "actie": "boven de stop-loss",
-   "koers_t212": 464.09,
-   "koers_yahoo": 464.1,
-   "afstand_pct": 0.0452
+   "koers_t212": 464.17,
+   "koers_yahoo": 463.8,
+   "afstand_pct": 0.0454
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 169.0257,
    "actie": "boven de stop-loss",
-   "koers_t212": 175.99,
+   "koers_t212": 176.13,
    "koers_yahoo": 176.77,
    "afstand_pct": 0.0458
   },
@@ -34,25 +36,25 @@
    "t212": "BRK_B_US_EQ",
    "stop": 556.6343,
    "actie": "boven de stop-loss",
-   "koers_t212": 576.0,
+   "koers_t212": 577.0,
    "koers_yahoo": 576.38,
-   "afstand_pct": 0.0355
+   "afstand_pct": 0.0366
   },
   {
    "ticker": "AI.PA",
    "t212": "AIp_EQ",
    "stop": 187.4421,
    "actie": "boven de stop-loss",
-   "koers_t212": 194.63,
-   "koers_yahoo": 194.68,
-   "afstand_pct": 0.0386
+   "koers_t212": 194.59,
+   "koers_yahoo": 194.54,
+   "afstand_pct": 0.0381
   },
   {
    "ticker": "PHIA.AS",
    "t212": "PHIAa_EQ",
    "stop": 26.6107,
    "actie": "boven de stop-loss",
-   "koers_t212": 27.11,
+   "koers_t212": 27.13,
    "koers_yahoo": 27.18,
    "afstand_pct": 0.0214
   },
@@ -61,25 +63,25 @@
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 96.4,
+   "koers_t212": 95.95,
    "koers_yahoo": 96.35,
-   "afstand_pct": 0.0428
+   "afstand_pct": 0.0423
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 50.09,
    "actie": "boven de stop-loss",
-   "koers_t212": 54.07,
-   "koers_yahoo": 54.28,
-   "afstand_pct": 0.0836
+   "koers_t212": 54.14,
+   "koers_yahoo": 54.14,
+   "afstand_pct": 0.0809
   }
  ],
  "verkocht": [],
  "log": [
   "Alles boven de stop-loss. Dichtst bij: PHIA.AS (+2.1%)."
  ],
- "twelve_vandaag": 0,
+ "twelve_vandaag": 1,
  "geschiedenis": [
   {
    "tijd": "2026-11-02T20:30:30+00:00",
@@ -370,5 +372,5 @@
    ]
   }
  ],
- "rondes_vandaag": 13
+ "rondes_vandaag": 17
 }
