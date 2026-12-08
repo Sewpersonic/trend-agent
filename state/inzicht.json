@@ -1,65 +1,65 @@
 {
  "trend": {
-  "dag": "2026-12-04",
+  "dag": "2026-12-07",
   "posities": [
    {
     "ticker": "ABBV",
     "aantal": 2,
     "valuta": "USD",
     "instap": 290.9354,
-    "koers": 289.55,
+    "koers": 289.37,
     "stop": 281.155,
-    "resultaat_eur": 15.94,
-    "resultaat_pct": -0.0048,
-    "afstand_stop_pct": 0.0299,
-    "bij_stop_eur": -0.59
+    "resultaat_eur": 12.83,
+    "resultaat_pct": -0.0054,
+    "afstand_stop_pct": 0.0292,
+    "bij_stop_eur": -3.29
    },
    {
     "ticker": "OR.PA",
     "aantal": 2,
     "valuta": "EUR",
     "instap": 446.4231,
-    "koers": 462.95,
-    "stop": 441.7465,
-    "resultaat_eur": 33.05,
-    "resultaat_pct": 0.037,
-    "afstand_stop_pct": 0.048,
-    "bij_stop_eur": -10.35
+    "koers": 465.45,
+    "stop": 444.0322,
+    "resultaat_eur": 38.05,
+    "resultaat_pct": 0.0426,
+    "afstand_stop_pct": 0.0482,
+    "bij_stop_eur": -5.78
    },
    {
     "ticker": "PG",
     "aantal": 8,
     "valuta": "USD",
     "instap": 167.4037,
-    "koers": 175.88,
-    "stop": 167.7564,
-    "resultaat_eur": 111.19,
-    "resultaat_pct": 0.0506,
-    "afstand_stop_pct": 0.0484,
-    "bij_stop_eur": 50.09
+    "koers": 176.77,
+    "stop": 169.0257,
+    "resultaat_eur": 110.99,
+    "resultaat_pct": 0.056,
+    "afstand_stop_pct": 0.0458,
+    "bij_stop_eur": 52.99
    },
    {
     "ticker": "BRK-B",
     "aantal": 2,
     "valuta": "USD",
     "instap": 574.9073,
-    "koers": 581.95,
+    "koers": 576.28,
     "stop": 556.6343,
-    "resultaat_eur": 27.28,
-    "resultaat_pct": 0.0123,
-    "afstand_stop_pct": 0.0455,
-    "bij_stop_eur": -20.54
+    "resultaat_eur": 11.26,
+    "resultaat_pct": 0.0024,
+    "afstand_stop_pct": 0.0353,
+    "bij_stop_eur": -25.88
    },
    {
     "ticker": "AI.PA",
     "aantal": 8,
     "valuta": "EUR",
     "instap": 189.9149,
-    "koers": 194.76,
+    "koers": 194.82,
     "stop": 187.4421,
-    "resultaat_eur": 38.76,
-    "resultaat_pct": 0.0255,
-    "afstand_stop_pct": 0.039,
+    "resultaat_eur": 39.24,
+    "resultaat_pct": 0.0258,
+    "afstand_stop_pct": 0.0394,
     "bij_stop_eur": -20.78
    },
    {
@@ -67,163 +67,73 @@
     "aantal": 35,
     "valuta": "EUR",
     "instap": 26.8534,
-    "koers": 27.74,
-    "stop": 26.4329,
-    "resultaat_eur": 31.03,
-    "resultaat_pct": 0.033,
-    "afstand_stop_pct": 0.0495,
-    "bij_stop_eur": -15.72
+    "koers": 27.92,
+    "stop": 26.6107,
+    "resultaat_eur": 37.33,
+    "resultaat_pct": 0.0397,
+    "afstand_stop_pct": 0.0492,
+    "bij_stop_eur": -9.49
    },
    {
     "ticker": "KO",
     "aantal": 15,
     "valuta": "USD",
     "instap": 95.988,
-    "koers": 95.72,
+    "koers": 96.34,
     "stop": 92.4394,
-    "resultaat_eur": 10.1,
-    "resultaat_pct": -0.0028,
-    "afstand_stop_pct": 0.0355,
-    "bij_stop_eur": -36.4
+    "resultaat_eur": 11.77,
+    "resultaat_pct": 0.0037,
+    "afstand_stop_pct": 0.0422,
+    "bij_stop_eur": -43.06
    },
    {
     "ticker": "BAYN.DE",
     "aantal": 14,
     "valuta": "EUR",
     "instap": 52.6063,
-    "koers": 55.04,
-    "stop": 49.9143,
-    "resultaat_eur": 34.07,
-    "resultaat_pct": 0.0463,
-    "afstand_stop_pct": 0.1027,
-    "bij_stop_eur": -38.69
+    "koers": 55.1,
+    "stop": 50.09,
+    "resultaat_eur": 34.91,
+    "resultaat_pct": 0.0474,
+    "afstand_stop_pct": 0.1,
+    "bij_stop_eur": -36.23
    }
   ],
   "remmen": {
-   "waarde": 10088.21,
+   "waarde": 10083.17,
    "top": 10088.21,
-   "daling_vanaf_top": 0.0,
+   "daling_vanaf_top": -0.0005,
    "grens_daling": 0.1,
-   "vandaag": 0.0067,
+   "vandaag": -0.0005,
    "grens_dag": 0.02,
    "verlies_op_rij": 0,
    "grens_op_rij": 3
   },
   "kansen": [
    {
-    "ticker": "SAN.PA",
-    "naam": "Sanofi",
-    "score": 0.157,
-    "uitleg": "Sanofi steeg +33,5% in 3 maanden en +18,0% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,2x het normale volume; beweegt gemiddeld 3,3% per dag",
-    "moment": "opgelopen",
-    "moment_uitleg": "de koers staat +7,7% van het 20-daags gemiddelde (2,3x de normale dagbeweging) en RSI is 76; na zo'n sprint volgt vaak eerst een terugval",
-    "status": "niet gekocht: RSI 76 boven de grens 75",
-    "plan": {
-     "instap": 99.7899,
-     "stop": 93.1184,
-     "valuta": "EUR",
-     "doel_2r": 113.1327,
-     "aantal": 7,
-     "inzet_eur": 698.53,
-     "max_verlies_eur": 48.7,
-     "stop_pct": -0.0669,
-     "budget_eur": 50.44
-    },
-    "ctx": {
-     "rsi14": 76.3,
-     "afstand_sma200_pct": 29.6,
-     "atr_pct": 3.34,
-     "rend_3m": 0.3352,
-     "volume_rel": 1.2,
-     "moment": "opgelopen",
-     "trend_regime": "stijgend",
-     "beweeglijkheid_regime": "hoog"
-    }
-   },
-   {
-    "ticker": "COST",
-    "naam": "Costco",
-    "score": 0.157,
-    "uitleg": "Costco steeg +24,2% in 3 maanden en +8,6% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD negatief (de stijging vertraagt); handel 1,1x het normale volume; beweegt gemiddeld 1,6% per dag",
-    "moment": "neutraal",
-    "moment_uitleg": "de koers staat +3,6% van het 20-daags gemiddelde, RSI 70",
-    "status": "niet gekocht: alle 8 plekken zijn bezet",
-    "plan": {
-     "instap": 1105.5926,
-     "stop": 1070.1232,
-     "valuta": "USD",
-     "doel_2r": 1176.5313,
-     "aantal": 1,
-     "inzet_eur": 1022.45,
-     "max_verlies_eur": 34.8,
-     "stop_pct": -0.0321,
-     "budget_eur": 50.44
-    },
-    "ctx": {
-     "rsi14": 69.5,
-     "afstand_sma200_pct": 15.68,
-     "atr_pct": 1.6,
-     "rend_3m": 0.2425,
-     "volume_rel": 1.05,
-     "moment": "neutraal",
-     "trend_regime": "stijgend",
-     "beweeglijkheid_regime": "hoog"
-    }
-   },
-   {
-    "ticker": "IBE.MC",
-    "naam": "Iberdrola",
-    "score": 0.148,
-    "uitleg": "Iberdrola steeg +19,9% in 3 maanden en +4,7% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 0,9x het normale volume; beweegt gemiddeld 1,3% per dag",
-    "moment": "neutraal",
-    "moment_uitleg": "de koers staat +3,3% van het 20-daags gemiddelde, RSI 71",
-    "status": "niet gekocht: alle 8 plekken zijn bezet",
-    "plan": {
-     "instap": 23.8519,
-     "stop": 23.2333,
-     "valuta": "EUR",
-     "doel_2r": 25.0891,
-     "aantal": 81,
-     "inzet_eur": 1932.01,
-     "max_verlies_eur": 52.1,
-     "stop_pct": -0.0259,
-     "budget_eur": 50.44
-    },
-    "ctx": {
-     "rsi14": 70.6,
-     "afstand_sma200_pct": 16.28,
-     "atr_pct": 1.3,
-     "rend_3m": 0.1992,
-     "volume_rel": 0.94,
-     "moment": "neutraal",
-     "trend_regime": "stijgend",
-     "beweeglijkheid_regime": "hoog"
-    }
-   },
-   {
     "ticker": "DIS",
     "naam": "Disney",
-    "score": 0.142,
-    "uitleg": "Disney steeg +23,5% in 3 maanden en +9,3% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,2x het normale volume; beweegt gemiddeld 2,6% per dag",
+    "score": 0.164,
+    "uitleg": "Disney steeg +26,5% in 3 maanden en +13,4% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,2x het normale volume; beweegt gemiddeld 2,6% per dag",
     "moment": "neutraal",
-    "moment_uitleg": "de koers staat +5,3% van het 20-daags gemiddelde, RSI 71",
+    "moment_uitleg": "de koers staat +6,9% van het 20-daags gemiddelde, RSI 75",
     "status": "niet gekocht: alle 8 plekken zijn bezet",
     "plan": {
-     "instap": 130.095,
-     "stop": 123.2479,
+     "instap": 133.0065,
+     "stop": 125.9836,
      "valuta": "USD",
-     "doel_2r": 143.7893,
+     "doel_2r": 147.0522,
      "aantal": 7,
-     "inzet_eur": 842.18,
-     "max_verlies_eur": 46.33,
-     "stop_pct": -0.0526,
-     "budget_eur": 50.44
+     "inzet_eur": 856.56,
+     "max_verlies_eur": 47.23,
+     "stop_pct": -0.0528,
+     "budget_eur": 50.42
     },
     "ctx": {
-     "rsi14": 71.1,
-     "afstand_sma200_pct": 24.24,
-     "atr_pct": 2.63,
-     "rend_3m": 0.2347,
+     "rsi14": 74.7,
+     "afstand_sma200_pct": 26.85,
+     "atr_pct": 2.64,
+     "rend_3m": 0.2654,
      "volume_rel": 1.23,
      "moment": "neutraal",
      "trend_regime": "stijgend",
@@ -233,28 +143,118 @@
    {
     "ticker": "HEIA.AS",
     "naam": "Heineken",
-    "score": 0.123,
-    "uitleg": "Heineken steeg +19,5% in 3 maanden en +4,1% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD negatief (de stijging vertraagt); handel 1,0x het normale volume; beweegt gemiddeld 1,5% per dag",
-    "moment": "neutraal",
-    "moment_uitleg": "de koers staat +3,9% van het 20-daags gemiddelde, RSI 74",
-    "status": "niet gekocht: alle 8 plekken zijn bezet",
+    "score": 0.157,
+    "uitleg": "Heineken steeg +23,3% in 3 maanden en +5,3% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,0x het normale volume; beweegt gemiddeld 1,5% per dag",
+    "moment": "opgelopen",
+    "moment_uitleg": "de koers staat +4,1% van het 20-daags gemiddelde (2,8x de normale dagbeweging) en RSI is 75; na zo'n sprint volgt vaak eerst een terugval",
+    "status": "niet gekocht: RSI 75 boven de grens 75",
     "plan": {
-     "instap": 87.5437,
-     "stop": 84.9095,
+     "instap": 88.084,
+     "stop": 85.4469,
      "valuta": "EUR",
-     "doel_2r": 92.8123,
+     "doel_2r": 93.3583,
      "aantal": 19,
-     "inzet_eur": 1663.33,
-     "max_verlies_eur": 52.05,
-     "stop_pct": -0.0301,
-     "budget_eur": 50.44
+     "inzet_eur": 1673.6,
+     "max_verlies_eur": 52.11,
+     "stop_pct": -0.0299,
+     "budget_eur": 50.42
     },
     "ctx": {
-     "rsi14": 73.8,
-     "afstand_sma200_pct": 20.3,
-     "atr_pct": 1.51,
-     "rend_3m": 0.195,
+     "rsi14": 75.3,
+     "afstand_sma200_pct": 20.95,
+     "atr_pct": 1.5,
+     "rend_3m": 0.2331,
      "volume_rel": 0.98,
+     "moment": "opgelopen",
+     "trend_regime": "stijgend",
+     "beweeglijkheid_regime": "hoog"
+    }
+   },
+   {
+    "ticker": "SAN.PA",
+    "naam": "Sanofi",
+    "score": 0.156,
+    "uitleg": "Sanofi steeg +33,4% in 3 maanden en +18,2% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,2x het normale volume; beweegt gemiddeld 3,3% per dag",
+    "moment": "neutraal",
+    "moment_uitleg": "de koers staat +6,2% van het 20-daags gemiddelde, RSI 73",
+    "status": "niet gekocht: alle 8 plekken zijn bezet",
+    "plan": {
+     "instap": 99.0695,
+     "stop": 92.5509,
+     "valuta": "EUR",
+     "doel_2r": 112.1067,
+     "aantal": 7,
+     "inzet_eur": 693.49,
+     "max_verlies_eur": 47.63,
+     "stop_pct": -0.0658,
+     "budget_eur": 50.42
+    },
+    "ctx": {
+     "rsi14": 73.4,
+     "afstand_sma200_pct": 28.48,
+     "atr_pct": 3.29,
+     "rend_3m": 0.3338,
+     "volume_rel": 1.19,
+     "moment": "neutraal",
+     "trend_regime": "stijgend",
+     "beweeglijkheid_regime": "hoog"
+    }
+   },
+   {
+    "ticker": "IBE.MC",
+    "naam": "Iberdrola",
+    "score": 0.154,
+    "uitleg": "Iberdrola steeg +20,2% in 3 maanden en +5,7% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 0,9x het normale volume; beweegt gemiddeld 1,3% per dag",
+    "moment": "neutraal",
+    "moment_uitleg": "de koers staat +3,4% van het 20-daags gemiddelde, RSI 72",
+    "status": "niet gekocht: alle 8 plekken zijn bezet",
+    "plan": {
+     "instap": 23.952,
+     "stop": 23.3377,
+     "valuta": "EUR",
+     "doel_2r": 25.1805,
+     "aantal": 82,
+     "inzet_eur": 1964.06,
+     "max_verlies_eur": 52.37,
+     "stop_pct": -0.0256,
+     "budget_eur": 50.42
+    },
+    "ctx": {
+     "rsi14": 71.8,
+     "afstand_sma200_pct": 16.66,
+     "atr_pct": 1.28,
+     "rend_3m": 0.2015,
+     "volume_rel": 0.94,
+     "moment": "neutraal",
+     "trend_regime": "stijgend",
+     "beweeglijkheid_regime": "hoog"
+    }
+   },
+   {
+    "ticker": "COST",
+    "naam": "Costco",
+    "score": 0.145,
+    "uitleg": "Costco steeg +24,1% in 3 maanden en +5,8% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD negatief (de stijging vertraagt); handel 1,0x het normale volume; beweegt gemiddeld 1,7% per dag",
+    "moment": "neutraal",
+    "moment_uitleg": "de koers staat +2,5% van het 20-daags gemiddelde, RSI 66",
+    "status": "niet gekocht: alle 8 plekken zijn bezet",
+    "plan": {
+     "instap": 1097.2783,
+     "stop": 1060.156,
+     "valuta": "USD",
+     "doel_2r": 1171.5231,
+     "aantal": 1,
+     "inzet_eur": 1009.5,
+     "max_verlies_eur": 36.15,
+     "stop_pct": -0.0338,
+     "budget_eur": 50.42
+    },
+    "ctx": {
+     "rsi14": 65.5,
+     "afstand_sma200_pct": 14.72,
+     "atr_pct": 1.69,
+     "rend_3m": 0.2406,
+     "volume_rel": 1.04,
      "moment": "neutraal",
      "trend_regime": "stijgend",
      "beweeglijkheid_regime": "hoog"
@@ -262,29 +262,29 @@
    }
   ],
   "conclusies": [
-   "De markt stijgt breed: goede omstandigheden voor trendvolgen.",
+   "De markt stijgt, maar gedragen door een minderheid van de aandelen: kwetsbaarder dan het lijkt.",
    "De markt beweegt meer dan normaal: stops worden sneller geraakt. Het risico per trade blijft gelijk, dus de posities worden vanzelf kleiner.",
    "Alle plekken zijn bezet, dus de bot koopt niets bij, hoe sterk een trend ook is."
   ],
   "zag": [
-   "- **Markt (IWDA.AS):** koers 129,75, 5,2% boven het 200-daags gemiddelde (123,36); de afgelopen maand +1,8%. Trend: **stijgend**.",
+   "- **Markt (IWDA.AS):** koers 127,74, 3,5% boven het 200-daags gemiddelde (123,43); de afgelopen maand +0,3%. Trend: **stijgend**.",
    "- **Beweeglijkheid:** 26% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.",
-   "- **Breedte:** 78 van de 129 instrumenten staan boven hun 200-daags gemiddelde (60%; EU 40 van 60, US 38 van 69).",
+   "- **Breedte:** 77 van de 129 instrumenten staan boven hun 200-daags gemiddelde (60%; EU 40 van 60, US 37 van 69).",
    "- **Bekeken:** 129 instrumenten.",
-   "- **Afgevallen** (een instrument kan op meer regels afvallen): geen stijgende trend (koers niet boven 50- en 200-daags gemiddelde): 81; niet gestegen over 1 of 3 maanden: 91; te weinig handel: 2; verdachte dagsprong: 1.",
-   "- **Door de zeef:** 26. Koopbare trends: **26**."
+   "- **Afgevallen** (een instrument kan op meer regels afvallen): geen stijgende trend (koers niet boven 50- en 200-daags gemiddelde): 83; niet gestegen over 1 of 3 maanden: 77; te weinig handel: 2; verdachte dagsprong: 1.",
+   "- **Door de zeef:** 37. Koopbare trends: **37**."
   ],
   "klaar": {
    "eisen": [
     [
      "Oefentijd",
      "bezig",
-     "39 van 63 handelsdagen (ongeveer 3 maanden)"
+     "40 van 63 handelsdagen (ongeveer 3 maanden)"
     ],
     [
      "Minstens zo goed als de wereld-ETF",
      "bezig",
-     "verschil tot nu toe +2,63%"
+     "verschil tot nu toe +4,10%"
     ],
     [
      "Grootste daling onder 5%",
@@ -304,16 +304,16 @@
    "trend": "stijgend",
    "beweeglijkheid": "hoog",
    "bron": "IWDA.AS",
-   "koers": 129.75,
-   "sma50": 129.43,
-   "sma200": 123.36,
-   "afstand_sma200": 0.0518,
-   "maand": 0.0179,
-   "vol_nu": 0.256,
+   "koers": 127.74,
+   "sma50": 129.41,
+   "sma200": 123.43,
+   "afstand_sma200": 0.0349,
+   "maand": 0.0032,
+   "vol_nu": 0.26,
    "vol_mediaan": 0.1,
    "breedte": {
     "totaal": [
-     78,
+     77,
      129
     ],
     "EU": [
@@ -321,7 +321,7 @@
      60
     ],
     "US": [
-     38,
+     37,
      69
     ]
    }
@@ -329,94 +329,94 @@
   "zeef": {
    "bekeken": 129,
    "afgevallen": {
-    "geen stijgende trend (koers niet boven 50- en 200-daags gemiddelde)": 81,
-    "niet gestegen over 1 of 3 maanden": 91,
+    "geen stijgende trend (koers niet boven 50- en 200-daags gemiddelde)": 83,
+    "niet gestegen over 1 of 3 maanden": 77,
     "te weinig handel": 2,
     "verdachte dagsprong": 1
    },
-   "door_zeef": 26,
+   "door_zeef": 37,
    "verdacht": 0,
-   "kandidaten": 26
+   "kandidaten": 37
   },
   "vrije_plekken": 0,
   "gekocht": [],
   "verkocht": []
  },
  "investeerder": {
-  "dag": "2026-12-04",
+  "dag": "2026-12-07",
   "posities": [
    {
-    "ticker": "AMD",
-    "waarde_eur": 469.87,
-    "kosten_eur": 600.0,
-    "resultaat_eur": -130.13,
-    "resultaat_pct": -0.2169
+    "ticker": "IWDA.AS",
+    "waarde_eur": 5387.3,
+    "kosten_eur": 5558.6,
+    "resultaat_eur": -171.3,
+    "resultaat_pct": -0.0308
    },
    {
-    "ticker": "IWDA.AS",
-    "waarde_eur": 5472.07,
-    "kosten_eur": 5558.6,
-    "resultaat_eur": -86.53,
-    "resultaat_pct": -0.0156
+    "ticker": "AMD",
+    "waarde_eur": 444.32,
+    "kosten_eur": 600.0,
+    "resultaat_eur": -155.68,
+    "resultaat_pct": -0.2595
    },
    {
     "ticker": "TXN",
-    "waarde_eur": 524.56,
+    "waarde_eur": 507.43,
     "kosten_eur": 548.22,
-    "resultaat_eur": -23.66,
-    "resultaat_pct": -0.0432
+    "resultaat_eur": -40.79,
+    "resultaat_pct": -0.0744
    },
    {
     "ticker": "XOM",
-    "waarde_eur": 549.01,
+    "waarde_eur": 545.84,
     "kosten_eur": 548.22,
-    "resultaat_eur": 0.79,
-    "resultaat_pct": 0.0014
+    "resultaat_eur": -2.38,
+    "resultaat_pct": -0.0043
    },
    {
     "ticker": "CRWD",
-    "waarde_eur": 629.2,
+    "waarde_eur": 574.98,
     "kosten_eur": 548.22,
-    "resultaat_eur": 80.98,
-    "resultaat_pct": 0.1477
+    "resultaat_eur": 26.76,
+    "resultaat_pct": 0.0488
    },
    {
     "ticker": "PANW",
-    "waarde_eur": 643.6,
+    "waarde_eur": 624.72,
     "kosten_eur": 548.22,
-    "resultaat_eur": 95.38,
-    "resultaat_pct": 0.174
+    "resultaat_eur": 76.5,
+    "resultaat_pct": 0.1395
    }
   ],
   "daling": {
    "top": 10000.0,
-   "daling_vanaf_top": -0.0736
+   "daling_vanaf_top": -0.094
   },
   "conclusies": [
    "De markt stijgt: de kern (wereld-ETF) doet zijn werk, de sterkste aandelen lopen mee.",
    "De markt beweegt meer dan normaal: grotere schommelingen in de waarde zijn te verwachten; de spreiding over 60% wereld-ETF dempt dat.",
-   "Uit de top gevallen: XOM. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2027-01) vervangen door DSFIR.AS.",
+   "Uit de top gevallen: AMD, XOM. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2027-01) vervangen door DSFIR.AS, BAYN.DE.",
    "BTC-USD, ETH-USD staat onder het 200-daags gemiddelde: bij de volgende herverdeling gaat dat deel naar kas."
   ],
   "zag": [
-   "- **Markt (IWDA.AS):** koers 129,75, 5,2% boven het 200-daags gemiddelde (123,36); de afgelopen maand +1,8%. Trend: **stijgend**.",
+   "- **Markt (IWDA.AS):** koers 127,74, 3,5% boven het 200-daags gemiddelde (123,43); de afgelopen maand +0,3%. Trend: **stijgend**.",
    "- **Beweeglijkheid:** 26% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.",
-   "- **Breedte:** 78 van de 129 instrumenten staan boven hun 200-daags gemiddelde (60%; EU 40 van 60, US 38 van 69).",
-   "- **Sterkste momentum nu (12 maanden, zonder laatste maand):** AMD +125%, CrowdStrike +84%, Palo Alto Networks +80%, Texas Instruments +74%, DSM-Firmenich +73%.",
-   "- **BTC-USD:** 25,9% onder het 200-daags gemiddelde (blijft in kas).",
-   "- **ETH-USD:** 22,9% onder het 200-daags gemiddelde (blijft in kas)."
+   "- **Breedte:** 77 van de 129 instrumenten staan boven hun 200-daags gemiddelde (60%; EU 40 van 60, US 37 van 69).",
+   "- **Sterkste momentum nu (12 maanden, zonder laatste maand):** CrowdStrike +69%, DSM-Firmenich +68%, Palo Alto Networks +61%, Bayer +60%, Texas Instruments +58%.",
+   "- **BTC-USD:** 32,8% onder het 200-daags gemiddelde (blijft in kas).",
+   "- **ETH-USD:** 30,5% onder het 200-daags gemiddelde (blijft in kas)."
   ],
   "klaar": {
    "eisen": [
     [
      "Oefentijd",
      "bezig",
-     "38 van 63 handelsdagen (ongeveer 3 maanden)"
+     "39 van 63 handelsdagen (ongeveer 3 maanden)"
     ],
     [
      "Minstens zo goed als de wereld-ETF",
      "bezig",
-     "verschil tot nu toe -5,33%"
+     "verschil tot nu toe -5,85%"
     ],
     [
      "Daling niet veel dieper dan de ETF",
@@ -431,16 +431,16 @@
    "trend": "stijgend",
    "beweeglijkheid": "hoog",
    "bron": "IWDA.AS",
-   "koers": 129.75,
-   "sma50": 129.43,
-   "sma200": 123.36,
-   "afstand_sma200": 0.0518,
-   "maand": 0.0179,
-   "vol_nu": 0.256,
+   "koers": 127.74,
+   "sma50": 129.41,
+   "sma200": 123.43,
+   "afstand_sma200": 0.0349,
+   "maand": 0.0032,
+   "vol_nu": 0.26,
    "vol_mediaan": 0.1,
    "breedte": {
     "totaal": [
-     78,
+     77,
      129
     ],
     "EU": [
@@ -448,7 +448,7 @@
      60
     ],
     "US": [
-     38,
+     37,
      69
     ]
    }
@@ -456,24 +456,24 @@
   "beeld": {
    "keuze_nu": [
     {
-     "ticker": "AMD",
-     "momentum": 1.2462
-    },
-    {
      "ticker": "CRWD",
-     "momentum": 0.8391
-    },
-    {
-     "ticker": "PANW",
-     "momentum": 0.7974
-    },
-    {
-     "ticker": "TXN",
-     "momentum": 0.743
+     "momentum": 0.6932
     },
     {
      "ticker": "DSFIR.AS",
-     "momentum": 0.7289
+     "momentum": 0.675
+    },
+    {
+     "ticker": "PANW",
+     "momentum": 0.6081
+    },
+    {
+     "ticker": "BAYN.DE",
+     "momentum": 0.5985
+    },
+    {
+     "ticker": "TXN",
+     "momentum": 0.5779
     }
    ],
    "satelliet_bezit": [
@@ -484,89 +484,91 @@
     "XOM"
    ],
    "uit_top": [
+    "AMD",
     "XOM"
    ],
    "nieuw_in_top": [
-    "DSFIR.AS"
+    "DSFIR.AS",
+    "BAYN.DE"
    ],
    "crypto": {
     "BTC-USD": {
      "boven_sma200": false,
-     "afstand": -0.2588
+     "afstand": -0.3281
     },
     "ETH-USD": {
      "boven_sma200": false,
-     "afstand": -0.2288
+     "afstand": -0.3048
     }
    }
   },
   "volgende_herverdeling": "2027-01-01"
  },
  "rustig": {
-  "dag": "2026-12-04",
+  "dag": "2026-12-07",
   "posities": [
    {
     "ticker": "AMD",
-    "waarde_eur": 504.99,
+    "waarde_eur": 477.53,
     "kosten_eur": 518.97,
-    "resultaat_eur": -13.97,
-    "resultaat_pct": -0.0269
+    "resultaat_eur": -41.44,
+    "resultaat_pct": -0.0798
    },
    {
     "ticker": "IBGS.AS",
-    "waarde_eur": 2004.43,
+    "waarde_eur": 2005.14,
     "kosten_eur": 2000.0,
-    "resultaat_eur": 4.43,
-    "resultaat_pct": 0.0022
-   },
-   {
-    "ticker": "4GLD.DE",
-    "waarde_eur": 1072.01,
-    "kosten_eur": 1000.0,
-    "resultaat_eur": 72.01,
-    "resultaat_pct": 0.072
+    "resultaat_eur": 5.14,
+    "resultaat_pct": 0.0026
    },
    {
     "ticker": "CRWD",
-    "waarde_eur": 589.49,
+    "waarde_eur": 538.69,
     "kosten_eur": 500.0,
-    "resultaat_eur": 89.49,
-    "resultaat_pct": 0.179
+    "resultaat_eur": 38.69,
+    "resultaat_pct": 0.0774
+   },
+   {
+    "ticker": "4GLD.DE",
+    "waarde_eur": 1070.28,
+    "kosten_eur": 1000.0,
+    "resultaat_eur": 70.28,
+    "resultaat_pct": 0.0703
    },
    {
     "ticker": "IWDA.AS",
-    "waarde_eur": 6216.1,
+    "waarde_eur": 6119.8,
     "kosten_eur": 5895.73,
-    "resultaat_eur": 320.36,
-    "resultaat_pct": 0.0543
+    "resultaat_eur": 224.07,
+    "resultaat_pct": 0.038
    }
   ],
   "daling": {
    "top": 10588.65,
-   "daling_vanaf_top": -0.0103
+   "daling_vanaf_top": -0.0269
   },
   "conclusies": [
    "De markt stijgt: de kern (wereld-ETF) doet zijn werk, de sterkste aandelen lopen mee.",
    "De markt beweegt meer dan normaal: grotere schommelingen in de waarde zijn te verwachten; de spreiding over 60% wereld-ETF dempt dat.",
-   "Alle satellietposities horen nog bij de sterkste 5: de keuze van deze maand houdt stand."
+   "Uit de top gevallen: AMD. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2027-01) vervangen door DSFIR.AS."
   ],
   "zag": [
-   "- **Markt (IWDA.AS):** koers 129,75, 5,2% boven het 200-daags gemiddelde (123,36); de afgelopen maand +1,8%. Trend: **stijgend**.",
+   "- **Markt (IWDA.AS):** koers 127,74, 3,5% boven het 200-daags gemiddelde (123,43); de afgelopen maand +0,3%. Trend: **stijgend**.",
    "- **Beweeglijkheid:** 26% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.",
-   "- **Breedte:** 78 van de 129 instrumenten staan boven hun 200-daags gemiddelde (60%; EU 40 van 60, US 38 van 69).",
-   "- **Sterkste momentum nu (12 maanden, zonder laatste maand):** AMD +125%, CrowdStrike +84%."
+   "- **Breedte:** 77 van de 129 instrumenten staan boven hun 200-daags gemiddelde (60%; EU 40 van 60, US 37 van 69).",
+   "- **Sterkste momentum nu (12 maanden, zonder laatste maand):** CrowdStrike +69%, DSM-Firmenich +68%."
   ],
   "klaar": {
    "eisen": [
     [
      "Oefentijd",
      "bezig",
-     "10 van 63 handelsdagen (ongeveer 3 maanden)"
+     "11 van 63 handelsdagen (ongeveer 3 maanden)"
     ],
     [
      "Minstens zo goed als de wereld-ETF",
      "bezig",
-     "verschil tot nu toe -0,62%"
+     "verschil tot nu toe -0,74%"
     ],
     [
      "Daling niet veel dieper dan de ETF",
@@ -581,16 +583,16 @@
    "trend": "stijgend",
    "beweeglijkheid": "hoog",
    "bron": "IWDA.AS",
-   "koers": 129.75,
-   "sma50": 129.43,
-   "sma200": 123.36,
-   "afstand_sma200": 0.0518,
-   "maand": 0.0179,
-   "vol_nu": 0.256,
+   "koers": 127.74,
+   "sma50": 129.41,
+   "sma200": 123.43,
+   "afstand_sma200": 0.0349,
+   "maand": 0.0032,
+   "vol_nu": 0.26,
    "vol_mediaan": 0.1,
    "breedte": {
     "totaal": [
-     78,
+     77,
      129
     ],
     "EU": [
@@ -598,7 +600,7 @@
      60
     ],
     "US": [
-     38,
+     37,
      69
     ]
    }
@@ -606,20 +608,24 @@
   "beeld": {
    "keuze_nu": [
     {
-     "ticker": "AMD",
-     "momentum": 1.2462
+     "ticker": "CRWD",
+     "momentum": 0.6932
     },
     {
-     "ticker": "CRWD",
-     "momentum": 0.8391
+     "ticker": "DSFIR.AS",
+     "momentum": 0.675
     }
    ],
    "satelliet_bezit": [
     "AMD",
     "CRWD"
    ],
-   "uit_top": [],
-   "nieuw_in_top": [],
+   "uit_top": [
+    "AMD"
+   ],
+   "nieuw_in_top": [
+    "DSFIR.AS"
+   ],
    "crypto": {}
   },
   "volgende_herverdeling": "2027-01-01"
