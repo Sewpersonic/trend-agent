@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-09T09:00:30+00:00",
+ "tijd": "2026-12-09T10:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,27 +7,27 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 291.07,
+   "koers_t212": 291.3,
    "koers_yahoo": 290.74,
-   "afstand_pct": 0.0353
+   "afstand_pct": 0.0361
   },
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 445.875,
    "actie": "boven de stop-loss",
-   "koers_t212": 467.11,
-   "koers_yahoo": 467.1,
-   "afstand_pct": 0.0476
+   "koers_t212": 466.73,
+   "koers_yahoo": 466.9,
+   "afstand_pct": 0.0472
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 169.325,
    "actie": "boven de stop-loss",
-   "koers_t212": 177.73,
+   "koers_t212": 177.28,
    "koers_yahoo": 177.09,
-   "afstand_pct": 0.0496
+   "afstand_pct": 0.047
   },
   {
    "ticker": "BRK-B",
@@ -43,36 +43,36 @@
    "t212": "AIp_EQ",
    "stop": 187.5836,
    "actie": "boven de stop-loss",
-   "koers_t212": 194.38,
-   "koers_yahoo": 194.54,
-   "afstand_pct": 0.0371
+   "koers_t212": 194.33,
+   "koers_yahoo": 194.42,
+   "afstand_pct": 0.0364
   },
   {
    "ticker": "PHIA.AS",
    "t212": "PHIAa_EQ",
    "stop": 26.6107,
    "actie": "boven de stop-loss",
-   "koers_t212": 26.79,
-   "koers_yahoo": 26.76,
-   "afstand_pct": 0.0067
+   "koers_t212": 26.8,
+   "koers_yahoo": 26.79,
+   "afstand_pct": 0.0071
   },
   {
    "ticker": "KO",
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 97.29,
+   "koers_t212": 97.39,
    "koers_yahoo": 97.05,
-   "afstand_pct": 0.0525
+   "afstand_pct": 0.0536
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 50.09,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.43,
-   "koers_yahoo": 55.52,
-   "afstand_pct": 0.1084
+   "koers_t212": 55.71,
+   "koers_yahoo": 55.76,
+   "afstand_pct": 0.1132
   }
  ],
  "verkocht": [],
@@ -370,5 +370,5 @@
    ]
   }
  ],
- "rondes_vandaag": 5
+ "rondes_vandaag": 9
 }
