@@ -1008,7 +1008,7 @@
   "begin": 9763.89,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-10T14:00:00",
+  "prev": "2026-12-10T14:15:00",
   "traded": [],
   "notities": [],
   "trades": [],
@@ -1046,22 +1046,14 @@
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-10T19:01:30+00:00",
-  "ny": "2026-12-10 14:01",
+  "tijd": "2026-12-10T19:16:30+00:00",
+  "ny": "2026-12-10 14:16",
   "status": "ok",
   "log": [
    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-08T16:46:30+00:00",
-   "ny": "2026-12-08 11:46",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-08T17:01:30+00:00",
    "ny": "2026-12-08 12:01",
@@ -1525,6 +1517,14 @@
   {
    "tijd": "2026-12-10T19:01:30+00:00",
    "ny": "2026-12-10 14:01",
+   "status": "ok",
+   "log": [
+    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-10T19:16:30+00:00",
+   "ny": "2026-12-10 14:16",
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
