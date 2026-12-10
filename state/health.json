@@ -1,6 +1,6 @@
 {
  "trend": {
-  "day": "2026-12-08",
+  "day": "2026-12-09",
   "status": "OK",
   "versie": "trend-1.1-eaf4f8",
   "waarschuwingen": [],
@@ -22,10 +22,10 @@
    "verzoeken_tweede_bron": 69,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-09T06:53:09+00:00"
+  "vastgelegd_utc": "2026-12-10T10:31:44+00:00"
  },
  "investeerder": {
-  "day": "2026-12-08",
+  "day": "2026-12-09",
   "status": "OK",
   "versie": "investeerder-1.0-64ce27",
   "waarschuwingen": [],
@@ -47,10 +47,10 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-09T06:53:50+00:00"
+  "vastgelegd_utc": "2026-12-10T10:32:19+00:00"
  },
  "rustig": {
-  "day": "2026-12-08",
+  "day": "2026-12-09",
   "status": "OK",
   "versie": "rustig-1.0-d93fef",
   "waarschuwingen": [],
@@ -72,6 +72,6 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-09T06:54:20+00:00"
+  "vastgelegd_utc": "2026-12-10T10:32:43+00:00"
  }
 }

@@ -1,52 +1,52 @@
-# Rustige investeerder 2026-12-08
+# Rustige investeerder 2026-12-09
 
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 **Status:** OK  
-**Waarde:** €10,319.67  
+**Waarde:** €10,353.57  
 **Marktregime:** stijgend-hoog  
 **Strategieversie:** rustig-1.0-d93fef  
 **Koersbronnen:** 69 bevestigd door 2 bronnen, 64 uit 1 bron, 0 afwijkend; wisselkoers bevestigd  
-**Sinds start:** +3.20%  
+**Sinds start:** +3.54%  
 
 ## Verdeling
 
 | Instrument | Aandeel |
 | --- | --- |
-| iShares MSCI World (IWDA.AS) | 59.2% |
+| iShares MSCI World (IWDA.AS) | 59.4% |
 | iShares Euro-staatsobligaties 1-3 jaar (IBGS.AS) | 19.4% |
 | Xetra-Gold (fysiek goud) (4GLD.DE) | 10.4% |
-| CrowdStrike (CRWD) | 5.5% |
-| AMD (AMD) | 4.5% |
+| CrowdStrike (CRWD) | 5.2% |
+| AMD (AMD) | 4.7% |
 | Kas | 0.9% |
 
 ## Analyse van vandaag
 
 **Wat de bot zag**
 
-- **Markt (IWDA.AS):** koers 127,60, 3,3% boven het 200-daags gemiddelde (123,49); de afgelopen maand -0,7%. Trend: **stijgend**.
-- **Beweeglijkheid:** 26% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
-- **Breedte:** 76 van de 129 instrumenten staan boven hun 200-daags gemiddelde (59%; EU 40 van 60, US 36 van 69).
-- **Sterkste momentum nu (12 maanden, zonder laatste maand):** CrowdStrike +69%, DSM-Firmenich +64%.
+- **Markt (IWDA.AS):** koers 128,37, 3,9% boven het 200-daags gemiddelde (123,57); de afgelopen maand -0,3%. Trend: **stijgend**.
+- **Beweeglijkheid:** 25% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
+- **Breedte:** 79 van de 129 instrumenten staan boven hun 200-daags gemiddelde (61%; EU 43 van 60, US 36 van 69).
+- **Sterkste momentum nu (12 maanden, zonder laatste maand):** CrowdStrike +77%, Texas Instruments +67%.
 
 **Wat de bot eruit haalt**
 
 - De markt stijgt: de kern (wereld-ETF) doet zijn werk, de sterkste aandelen lopen mee.
 - De markt beweegt meer dan normaal: grotere schommelingen in de waarde zijn te verwachten; de spreiding over 60% wereld-ETF dempt dat.
-- Uit de top gevallen: AMD. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2027-01) vervangen door DSFIR.AS.
+- Uit de top gevallen: AMD. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2027-01) vervangen door TXN.
 
 ## Verlies en winst per belegging
 
 | Instrument | Waarde | Ingelegd | Resultaat |
 | --- | --- | --- | --- |
-| AMD | €467,15 | €518,97 | -€51,82 (-10,0%) |
-| IBGS.AS | €2.006,28 | €2.000,00 | €6,28 (+0,3%) |
-| CRWD | €565,05 | €500,00 | €65,05 (+13,0%) |
-| 4GLD.DE | €1.075,86 | €1.000,00 | €75,86 (+7,6%) |
-| IWDA.AS | €6.113,09 | €5.895,73 | €217,36 (+3,7%) |
+| AMD | €487,52 | €518,97 | -€31,44 (-6,1%) |
+| IBGS.AS | €2.006,00 | €2.000,00 | €6,00 (+0,3%) |
+| CRWD | €540,43 | €500,00 | €40,43 (+8,1%) |
+| 4GLD.DE | €1.077,40 | €1.000,00 | €77,40 (+7,7%) |
+| IWDA.AS | €6.149,98 | €5.895,73 | €254,25 (+4,3%) |
 
-Totaal op de beleggingen: €312,73 (inclusief aankoopkosten).
-Daling vanaf de hoogste waarde ooit: -2,54% (top €10.588,65). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
+Totaal op de beleggingen: €346,64 (inclusief aankoopkosten).
+Daling vanaf de hoogste waarde ooit: -2,22% (top €10.588,65). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
 
 ## Vandaag gedaan
 
@@ -58,8 +58,8 @@ Daling vanaf de hoogste waarde ooit: -2,54% (top €10.588,65). De investeerder 
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 12 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -0,47% |
+| Oefentijd | ⏳ | 13 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -0,76% |
 | Daling niet veel dieper dan de ETF | ✅ | bot -2,91%, ETF -3,33% |
 
 <details><summary>Zo analyseert de investeerder (klik om te openen)</summary>

@@ -1,8 +1,37 @@
 {
- "tijd": "2026-12-10T09:26:32+00:00",
- "status": "alleen kijken",
- "reden": "Alleen gecontroleerd: geen orders geplaatst.",
- "orders": [],
+ "tijd": "2026-12-10T10:31:48+00:00",
+ "status": "ok",
+ "reden": "",
+ "orders": [
+  {
+   "ticker": "PHIAa_EQ",
+   "yahoo": "PHIA.AS",
+   "actie": "koop",
+   "quantity": 17.5,
+   "waarde_eur": 488.6,
+   "uitkomst": "geplaatst",
+   "antwoord": {
+    "id": 59300288023,
+    "strategy": "QUANTITY",
+    "type": "MARKET",
+    "ticker": "PHIAa_EQ",
+    "quantity": 17.5,
+    "filledQuantity": 0,
+    "status": "NEW",
+    "currency": "EUR",
+    "extendedHours": false,
+    "initiatedFrom": "API",
+    "side": "BUY",
+    "createdAt": "2026-12-10T12:31:49.800+02:00",
+    "instrument": {
+     "ticker": "PHIAa_EQ",
+     "name": "Philips",
+     "isin": "NL0000009538",
+     "currency": "EUR"
+    }
+   }
+  }
+ ],
  "niet_gekoppeld": [],
  "managed": [
   "ABBV_US_EQ",
@@ -24,17 +53,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4992.0,
+  "totalValue": 4980.17,
   "cash": {
    "availableToTrade": 1274.18,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3717.82,
+   "currentValue": 3705.99,
    "totalCost": 3631.46,
    "realizedProfitLoss": -77.83,
-   "unrealizedProfitLoss": 86.36
+   "unrealizedProfitLoss": 74.53
   }
  },
  "posities": [
@@ -49,14 +78,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 572.01,
+   "currentPrice": 571.8,
    "averagePricePaid": 571.25,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 519.37,
-    "currentValue": 526.43,
-    "unrealizedProfitLoss": 7.06,
-    "fxImpact": 6.36
+    "currentValue": 526.11,
+    "unrealizedProfitLoss": 6.74,
+    "fxImpact": 6.23
    }
   },
   {
@@ -70,14 +99,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 294.89,
+   "currentPrice": 291.69,
    "averagePricePaid": 293.84,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 263.19,
-    "currentValue": 271.39,
-    "unrealizedProfitLoss": 8.2,
-    "fxImpact": 7.23
+    "currentValue": 268.38,
+    "unrealizedProfitLoss": 5.19,
+    "fxImpact": 7.17
    }
   },
   {
@@ -91,13 +120,13 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 463.96,
+   "currentPrice": 463.07,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 463.96,
-    "unrealizedProfitLoss": 15.96,
+    "currentValue": 463.07,
+    "unrealizedProfitLoss": 15.07,
     "fxImpact": null
    }
   },
@@ -112,13 +141,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 54.83,
+   "currentPrice": 54.43,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 383.81,
-    "unrealizedProfitLoss": 4.69,
+    "currentValue": 381.01,
+    "unrealizedProfitLoss": 1.89,
     "fxImpact": null
    }
   },
@@ -138,9 +167,9 @@
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 602.83,
-    "currentValue": 647.57,
-    "unrealizedProfitLoss": 44.74,
-    "fxImpact": 19.3
+    "currentValue": 647.42,
+    "unrealizedProfitLoss": 44.59,
+    "fxImpact": 19.16
    }
   },
   {
@@ -154,13 +183,13 @@
    "quantity": 4.0,
    "quantityAvailableForTrading": 4.0,
    "quantityInPies": 0,
-   "currentPrice": 190.17,
+   "currentPrice": 189.09,
    "averagePricePaid": 190.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 762.0,
-    "currentValue": 760.68,
-    "unrealizedProfitLoss": -1.32,
+    "currentValue": 756.36,
+    "unrealizedProfitLoss": -5.64,
     "fxImpact": null
    }
   },
@@ -175,14 +204,14 @@
    "quantity": 7.5,
    "quantityAvailableForTrading": 7.5,
    "quantityInPies": 0,
-   "currentPrice": 96.2,
+   "currentPrice": 96.17,
    "averagePricePaid": 95.4,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 656.95,
-    "currentValue": 664.01,
-    "unrealizedProfitLoss": 7.06,
-    "fxImpact": 1.54
+    "currentValue": 663.64,
+    "unrealizedProfitLoss": 6.69,
+    "fxImpact": 1.38
    }
   }
  ],
@@ -487,6 +516,21 @@
      "quantity": 7.0,
      "actie": "koop",
      "waarde_eur": 368.24,
+     "uitkomst": "geplaatst",
+     "reden": null
+    }
+   ]
+  },
+  {
+   "tijd": "2026-12-10T10:31:48+00:00",
+   "status": "ok",
+   "reden": "",
+   "orders": [
+    {
+     "ticker": "PHIAa_EQ",
+     "quantity": 17.5,
+     "actie": "koop",
+     "waarde_eur": 488.6,
      "uitkomst": "geplaatst",
      "reden": null
     }
