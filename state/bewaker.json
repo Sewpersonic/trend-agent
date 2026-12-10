@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-10T16:45:30+00:00",
+ "tijd": "2026-12-10T17:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,26 +7,26 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 290.07,
-   "koers_yahoo": 290.07,
-   "afstand_pct": 0.0317
+   "koers_t212": 290.47,
+   "koers_yahoo": 290.47,
+   "afstand_pct": 0.0331
   },
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 446.625,
    "actie": "boven de stop-loss",
-   "koers_t212": 456.99,
-   "koers_yahoo": 456.85,
-   "afstand_pct": 0.0232
+   "koers_t212": 457.75,
+   "koers_yahoo": 457.0,
+   "afstand_pct": 0.0249
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 169.4171,
    "actie": "boven de stop-loss",
-   "koers_t212": 174.34,
-   "koers_yahoo": 174.345,
+   "koers_t212": 174.35,
+   "koers_yahoo": 174.35,
    "afstand_pct": 0.0291
   },
   {
@@ -34,18 +34,18 @@
    "t212": "BRK_B_US_EQ",
    "stop": 556.7565,
    "actie": "boven de stop-loss",
-   "koers_t212": 563.04,
-   "koers_yahoo": 563.1177,
+   "koers_t212": 562.89,
+   "koers_yahoo": 563.13,
    "afstand_pct": 0.0114
   },
   {
    "ticker": "AI.PA",
    "t212": "AIp_EQ",
    "stop": 187.5836,
-   "actie": "verkocht (4 stuks): koers 187.11 onder de stop-loss 187.58",
-   "koers_t212": 187.11,
-   "koers_yahoo": 187.04,
-   "afstand_pct": -0.0025
+   "actie": "er staat al een order open",
+   "koers_t212": 186.62,
+   "koers_yahoo": 187.1,
+   "afstand_pct": -0.0026
   },
   {
    "ticker": "PHIA.AS",
@@ -58,9 +58,9 @@
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 94.4,
-   "koers_yahoo": 94.4,
-   "afstand_pct": 0.0212
+   "koers_t212": 94.28,
+   "koers_yahoo": 94.28,
+   "afstand_pct": 0.0199
   },
   {
    "ticker": "BAYN.DE",
@@ -68,41 +68,13 @@
    "stop": 50.09,
    "actie": "boven de stop-loss",
    "koers_t212": 53.86,
-   "koers_yahoo": 53.9,
-   "afstand_pct": 0.0761
+   "koers_yahoo": 53.86,
+   "afstand_pct": 0.0753
   }
  ],
- "verkocht": [
-  {
-   "ticker": "AI.PA",
-   "t212": "AIp_EQ",
-   "aantal": 4.0,
-   "koers": 187.11,
-   "stop": 187.58358110700334,
-   "antwoord": {
-    "id": 59349963549,
-    "strategy": "QUANTITY",
-    "type": "MARKET",
-    "ticker": "AIp_EQ",
-    "quantity": -4.0,
-    "filledQuantity": 0,
-    "status": "NEW",
-    "currency": "EUR",
-    "extendedHours": false,
-    "initiatedFrom": "API",
-    "side": "SELL",
-    "createdAt": "2026-12-10T18:45:31.462+02:00",
-    "instrument": {
-     "ticker": "AIp_EQ",
-     "name": "Air Liquide",
-     "isin": "FR0000120073",
-     "currency": "EUR"
-    }
-   }
-  }
- ],
+ "verkocht": [],
  "log": [
-  "AI.PA: verkocht in het oefenaccount, koers 187.11 onder de stop-loss 187.58."
+  "Alles boven de stop-loss. Dichtst bij: AI.PA (-0.3%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -503,5 +475,5 @@
    ]
   }
  ],
- "rondes_vandaag": 37
+ "rondes_vandaag": 38
 }
