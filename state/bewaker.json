@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-10T08:15:30+00:00",
+ "tijd": "2026-12-10T09:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,105 +7,74 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 290.52,
+   "koers_t212": 296.46,
    "koers_yahoo": 291.48,
-   "afstand_pct": 0.0367
+   "afstand_pct": 0.0544
   },
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 445.875,
    "actie": "boven de stop-loss",
-   "koers_t212": 464.18,
-   "koers_yahoo": 466.25,
-   "afstand_pct": 0.0457
+   "koers_t212": 463.58,
+   "koers_yahoo": 463.55,
+   "afstand_pct": 0.0397
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 169.325,
    "actie": "boven de stop-loss",
-   "koers_t212": 176.55,
+   "koers_t212": 177.23,
    "koers_yahoo": 176.52,
-   "afstand_pct": 0.0427
+   "afstand_pct": 0.0467
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
    "stop": 556.6343,
    "actie": "boven de stop-loss",
-   "koers_t212": 571.83,
+   "koers_t212": 571.38,
    "koers_yahoo": 571.24,
-   "afstand_pct": 0.0273
+   "afstand_pct": 0.0265
   },
   {
    "ticker": "AI.PA",
    "t212": "AIp_EQ",
    "stop": 187.5836,
    "actie": "boven de stop-loss",
-   "koers_t212": 191.89,
-   "koers_yahoo": 193.24,
-   "afstand_pct": 0.0302
+   "koers_t212": 190.5,
+   "koers_yahoo": 190.4,
+   "afstand_pct": 0.0155
   },
   {
    "ticker": "PHIA.AS",
    "t212": "PHIAa_EQ",
    "stop": 26.6107,
-   "actie": "verkocht (17.5 stuks): koers 26.43 onder de stop-loss 26.61",
-   "koers_t212": 26.39,
-   "koers_yahoo": 26.43,
-   "afstand_pct": -0.0068
+   "actie": "niet in het oefenaccount"
   },
   {
    "ticker": "KO",
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 96.34,
+   "koers_t212": 96.25,
    "koers_yahoo": 96.08,
-   "afstand_pct": 0.0422
+   "afstand_pct": 0.0412
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 50.09,
    "actie": "boven de stop-loss",
-   "koers_t212": 54.66,
-   "koers_yahoo": 54.6,
-   "afstand_pct": 0.0912
+   "koers_t212": 54.6,
+   "koers_yahoo": 54.32,
+   "afstand_pct": 0.09
   }
  ],
- "verkocht": [
-  {
-   "ticker": "PHIA.AS",
-   "t212": "PHIAa_EQ",
-   "aantal": 17.5,
-   "koers": 26.43000030517578,
-   "stop": 26.610714639936173,
-   "antwoord": {
-    "id": 59300284945,
-    "strategy": "QUANTITY",
-    "type": "MARKET",
-    "ticker": "PHIAa_EQ",
-    "quantity": -17.5,
-    "filledQuantity": 0,
-    "status": "NEW",
-    "currency": "EUR",
-    "extendedHours": false,
-    "initiatedFrom": "API",
-    "side": "SELL",
-    "createdAt": "2026-12-10T10:15:31.021+02:00",
-    "instrument": {
-     "ticker": "PHIAa_EQ",
-     "name": "Philips",
-     "isin": "NL0000009538",
-     "currency": "EUR"
-    }
-   }
-  }
- ],
+ "verkocht": [],
  "log": [
-  "PHIA.AS: verkocht in het oefenaccount, koers 26.43 onder de stop-loss 26.61."
+  "Alles boven de stop-loss. Dichtst bij: AI.PA (+1.6%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -434,5 +403,5 @@
    ]
   }
  ],
- "rondes_vandaag": 2
+ "rondes_vandaag": 5
 }
