@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-10T16:26:21+00:00",
+ "tijd": "2026-12-10T17:26:24+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -24,17 +24,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4955.08,
+  "totalValue": 4943.71,
   "cash": {
    "availableToTrade": 1274.18,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3680.9,
+   "currentValue": 3669.53,
    "totalCost": 3631.46,
    "realizedProfitLoss": -77.83,
-   "unrealizedProfitLoss": 49.44
+   "unrealizedProfitLoss": 38.07
   }
  },
  "posities": [
@@ -49,14 +49,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 564.65,
+   "currentPrice": 562.87,
    "averagePricePaid": 571.25,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 519.37,
-    "currentValue": 523.16,
-    "unrealizedProfitLoss": 3.79,
-    "fxImpact": 9.91
+    "currentValue": 521.26,
+    "unrealizedProfitLoss": 1.89,
+    "fxImpact": 9.65
    }
   },
   {
@@ -70,14 +70,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 289.99,
+   "currentPrice": 290.08,
    "averagePricePaid": 293.84,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 263.19,
-    "currentValue": 268.68,
-    "unrealizedProfitLoss": 5.49,
-    "fxImpact": 9.06
+    "currentValue": 268.64,
+    "unrealizedProfitLoss": 5.45,
+    "fxImpact": 8.93
    }
   },
   {
@@ -91,13 +91,13 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 457.04,
+   "currentPrice": 457.75,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 457.04,
-    "unrealizedProfitLoss": 9.04,
+    "currentValue": 457.75,
+    "unrealizedProfitLoss": 9.75,
     "fxImpact": null
    }
   },
@@ -112,13 +112,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 53.9,
+   "currentPrice": 53.86,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 377.3,
-    "unrealizedProfitLoss": -1.82,
+    "currentValue": 377.02,
+    "unrealizedProfitLoss": -2.1,
     "fxImpact": null
    }
   },
@@ -133,14 +133,14 @@
    "quantity": 4.0,
    "quantityAvailableForTrading": 4.0,
    "quantityInPies": 0,
-   "currentPrice": 174.74,
+   "currentPrice": 174.08,
    "averagePricePaid": 169.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 602.83,
-    "currentValue": 647.6,
-    "unrealizedProfitLoss": 44.77,
-    "fxImpact": 23.5
+    "currentValue": 644.85,
+    "unrealizedProfitLoss": 42.02,
+    "fxImpact": 23.2
    }
   },
   {
@@ -152,15 +152,15 @@
    },
    "createdAt": "2026-11-19T10:00:05.000+02:00",
    "quantity": 4.0,
-   "quantityAvailableForTrading": 4.0,
+   "quantityAvailableForTrading": 0,
    "quantityInPies": 0,
-   "currentPrice": 187.23,
+   "currentPrice": 186.62,
    "averagePricePaid": 190.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 762.0,
-    "currentValue": 748.92,
-    "unrealizedProfitLoss": -13.08,
+    "currentValue": 746.48,
+    "unrealizedProfitLoss": -15.52,
     "fxImpact": null
    }
   },
@@ -175,18 +175,24 @@
    "quantity": 7.5,
    "quantityAvailableForTrading": 7.5,
    "quantityInPies": 0,
-   "currentPrice": 94.72,
+   "currentPrice": 94.09,
    "averagePricePaid": 95.4,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 656.95,
-    "currentValue": 658.2,
-    "unrealizedProfitLoss": 1.25,
-    "fxImpact": 5.98
+    "currentValue": 653.51,
+    "unrealizedProfitLoss": -3.44,
+    "fxImpact": 5.66
    }
   }
  ],
- "open_orders": [],
+ "open_orders": [
+  {
+   "ticker": "AIp_EQ",
+   "quantity": -4.0,
+   "status": "NEW"
+  }
+ ],
  "schaal": 0.5,
  "koppeling": {
   "ABBV": "ABBV_US_EQ",
@@ -207,6 +213,9 @@
    "quantity": 17.5,
    "waarde_eur": 488.6
   }
+ ],
+ "wacht_op": [
+  "AIp_EQ"
  ],
  "geschiedenis": [
   {
