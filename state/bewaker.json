@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-10T12:00:30+00:00",
+ "tijd": "2026-12-10T13:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,7 +7,7 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 291.02,
+   "koers_t212": 290.5,
    "koers_yahoo": 291.48,
    "afstand_pct": 0.0367
   },
@@ -16,8 +16,8 @@
    "t212": "ORp_EQ",
    "stop": 446.625,
    "actie": "boven de stop-loss",
-   "koers_t212": 463.23,
-   "koers_yahoo": 463.0,
+   "koers_t212": 463.24,
+   "koers_yahoo": 462.9,
    "afstand_pct": 0.0372
   },
   {
@@ -25,7 +25,7 @@
    "t212": "PG_US_EQ",
    "stop": 169.4171,
    "actie": "boven de stop-loss",
-   "koers_t212": 175.95,
+   "koers_t212": 175.8,
    "koers_yahoo": 176.52,
    "afstand_pct": 0.0419
   },
@@ -34,18 +34,18 @@
    "t212": "BRK_B_US_EQ",
    "stop": 556.7565,
    "actie": "boven de stop-loss",
-   "koers_t212": 570.51,
+   "koers_t212": 571.73,
    "koers_yahoo": 571.24,
-   "afstand_pct": 0.026
+   "afstand_pct": 0.0269
   },
   {
    "ticker": "AI.PA",
    "t212": "AIp_EQ",
    "stop": 187.5836,
    "actie": "boven de stop-loss",
-   "koers_t212": 189.44,
-   "koers_yahoo": 189.42,
-   "afstand_pct": 0.0099
+   "koers_t212": 189.29,
+   "koers_yahoo": 189.1,
+   "afstand_pct": 0.0091
   },
   {
    "ticker": "PHIA.AS",
@@ -58,7 +58,7 @@
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 95.95,
+   "koers_t212": 95.86,
    "koers_yahoo": 96.08,
    "afstand_pct": 0.0394
   },
@@ -67,14 +67,14 @@
    "t212": "BAYNd_EQ",
    "stop": 50.09,
    "actie": "boven de stop-loss",
-   "koers_t212": 54.27,
-   "koers_yahoo": 54.38,
-   "afstand_pct": 0.0856
+   "koers_t212": 53.9,
+   "koers_yahoo": 54.1,
+   "afstand_pct": 0.0801
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: AI.PA (+1.0%)."
+  "Alles boven de stop-loss. Dichtst bij: AI.PA (+0.9%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -439,5 +439,5 @@
    ]
   }
  ],
- "rondes_vandaag": 17
+ "rondes_vandaag": 21
 }
