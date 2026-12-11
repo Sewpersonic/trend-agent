@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-11T17:00:30+00:00",
+ "tijd": "2026-12-11T18:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,9 +7,9 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.155,
    "actie": "boven de stop-loss",
-   "koers_t212": 293.35,
-   "koers_yahoo": 293.26,
-   "afstand_pct": 0.0434
+   "koers_t212": 292.74,
+   "koers_yahoo": 292.74,
+   "afstand_pct": 0.0412
   },
   {
    "ticker": "OR.PA",
@@ -25,18 +25,18 @@
    "t212": "PG_US_EQ",
    "stop": 169.4964,
    "actie": "boven de stop-loss",
-   "koers_t212": 174.77,
-   "koers_yahoo": 174.7794,
-   "afstand_pct": 0.0312
+   "koers_t212": 174.61,
+   "koers_yahoo": 174.61,
+   "afstand_pct": 0.0302
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
    "stop": 556.7565,
    "actie": "boven de stop-loss",
-   "koers_t212": 561.57,
-   "koers_yahoo": 561.5777,
-   "afstand_pct": 0.0087
+   "koers_t212": 562.29,
+   "koers_yahoo": 562.295,
+   "afstand_pct": 0.0099
   },
   {
    "ticker": "KO",
@@ -44,7 +44,7 @@
    "stop": 92.4394,
    "actie": "boven de stop-loss",
    "koers_t212": 94.74,
-   "koers_yahoo": 94.745,
+   "koers_yahoo": 94.74,
    "afstand_pct": 0.0249
   },
   {
@@ -77,7 +77,7 @@
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: BRK-B (+0.9%)."
+  "Alles boven de stop-loss. Dichtst bij: BRK-B (+1.0%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -478,5 +478,5 @@
    ]
   }
  ],
- "rondes_vandaag": 35
+ "rondes_vandaag": 39
 }
