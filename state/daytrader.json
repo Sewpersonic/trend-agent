@@ -1016,7 +1016,7 @@
   "begin": 9763.89,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-11T10:45:00",
+  "prev": "2026-12-11T11:00:00",
   "traded": [
    "JPM",
    "MU"
@@ -1131,7 +1131,7 @@
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 53% van de gevallen goed af (gemiddeld +0,02 R; alle uitbraken samen −0,00 R)."
    },
    "t_in": "10:15",
-   "koers": 306.46990966796875
+   "koers": 306.6300048828125
   },
   {
    "ticker": "MU",
@@ -1157,26 +1157,18 @@
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 49% van de gevallen goed af (gemiddeld −0,04 R; alle uitbraken samen −0,00 R)."
    },
    "t_in": "10:30",
-   "koers": 747.8150024414062
+   "koers": 752.3400268554688
   }
  ],
  "laatste_ronde": {
-  "tijd": "2026-12-11T15:46:30+00:00",
-  "ny": "2026-12-11 10:46",
+  "tijd": "2026-12-11T16:01:30+00:00",
+  "ny": "2026-12-11 11:01",
   "status": "ok",
   "log": [
-   "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: nog geen uitbraak (5x); te weinig volume (0.9x normaal) (4x); te weinig volume (0.6x normaal) (4x)."
+   "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: te weinig volume (0.9x normaal) (4x); te weinig volume (0.6x normaal) (4x); nog geen uitbraak (3x)."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-08T19:46:30+00:00",
-   "ny": "2026-12-08 14:46",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-08T20:01:30+00:00",
    "ny": "2026-12-08 15:01",
@@ -1641,6 +1633,14 @@
    "status": "ok",
    "log": [
     "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: nog geen uitbraak (5x); te weinig volume (0.9x normaal) (4x); te weinig volume (0.6x normaal) (4x)."
+   ]
+  },
+  {
+   "tijd": "2026-12-11T16:01:30+00:00",
+   "ny": "2026-12-11 11:01",
+   "status": "ok",
+   "log": [
+    "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: te weinig volume (0.9x normaal) (4x); te weinig volume (0.6x normaal) (4x); nog geen uitbraak (3x)."
    ]
   }
  ],
