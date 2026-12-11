@@ -1,6 +1,6 @@
 {
  "start": 10000.0,
- "equity": 9763.89,
+ "equity": 9761.07,
  "dagen": [
   {
    "dag": "2026-10-16",
@@ -312,6 +312,14 @@
    "eind": 9763.89,
    "resultaat": 0.0,
    "trades": 0,
+   "daglimiet": false
+  },
+  {
+   "dag": "2026-12-11",
+   "begin": 9763.89,
+   "eind": 9761.07,
+   "resultaat": -2.82,
+   "trades": 2,
    "daglimiet": false
   }
  ],
@@ -1009,29 +1017,87 @@
     "indicatie": "gemiddeld",
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 52% van de gevallen goed af (gemiddeld +0,01 R; alle uitbraken samen −0,00 R)."
    }
+  },
+  {
+   "dag": "2026-12-11",
+   "ticker": "JPM",
+   "qty": 7,
+   "instap": 305.5828,
+   "uitstap": 303.783,
+   "t_in": "10:15",
+   "t_uit": "15:45",
+   "reden": "einde van de dag",
+   "resultaat": -12.6,
+   "r": -0.393,
+   "ctx": {
+    "tijd": "10:15",
+    "rvol": 1.7,
+    "or_breedte": 0.0101,
+    "boven_range": 0.004,
+    "markt_vandaag": 0.0014,
+    "dag_tot_nu": 0.0131,
+    "gap": -0.006,
+    "dagtrend": "zijwaarts",
+    "plek": "onderaan het bereik",
+    "terugval": false,
+    "boven_sma50": false,
+    "markt_dagtrend": "zijwaarts",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 53% van de gevallen goed af (gemiddeld +0,02 R; alle uitbraken samen −0,00 R)."
+   }
+  },
+  {
+   "dag": "2026-12-11",
+   "ticker": "MU",
+   "qty": 3,
+   "instap": 753.5816,
+   "uitstap": 756.8414,
+   "t_in": "10:30",
+   "t_uit": "15:45",
+   "reden": "einde van de dag",
+   "resultaat": 9.78,
+   "r": 0.216,
+   "ctx": {
+    "tijd": "10:30",
+    "rvol": 1.23,
+    "or_breedte": 0.0328,
+    "boven_range": 0.0054,
+    "markt_vandaag": 0.0035,
+    "dag_tot_nu": 0.0277,
+    "gap": 0.0255,
+    "dagtrend": "zijwaarts",
+    "plek": "midden in het bereik",
+    "terugval": false,
+    "boven_sma50": false,
+    "markt_dagtrend": "zijwaarts",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 49% van de gevallen goed af (gemiddeld −0,04 R; alle uitbraken samen −0,00 R)."
+   }
   }
  ],
  "vandaag": {
   "dag": "2026-12-11",
   "begin": 9763.89,
-  "realized": 0.0,
-  "klaar": false,
-  "prev": "2026-12-11T15:30:00",
+  "realized": -2.81937484741195,
+  "klaar": true,
+  "prev": "2026-12-11T15:45:00",
   "traded": [
    "JPM",
    "MU"
   ],
   "notities": [],
-  "trades": [],
-  "open": {
-   "JPM": {
+  "trades": [
+   {
+    "dag": "2026-12-11",
     "ticker": "JPM",
     "qty": 7,
-    "entry": 305.5828298034668,
-    "stop": 301.0,
-    "target": 314.74848941040034,
-    "t_in": "2026-12-11T10:15:00",
-    "risk": 32.07980862426746,
+    "instap": 305.5828,
+    "uitstap": 303.783,
+    "t_in": "10:15",
+    "t_uit": "15:45",
+    "reden": "einde van de dag",
+    "resultaat": -12.6,
+    "r": -0.393,
     "ctx": {
      "tijd": "10:15",
      "rvol": 1.7,
@@ -1049,14 +1115,17 @@
      "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 53% van de gevallen goed af (gemiddeld +0,02 R; alle uitbraken samen −0,00 R)."
     }
    },
-   "MU": {
+   {
+    "dag": "2026-12-11",
     "ticker": "MU",
     "qty": 3,
-    "entry": 753.5816195983887,
-    "stop": 738.5099872064209,
-    "target": 783.7248843823243,
-    "t_in": "2026-12-11T10:30:00",
-    "risk": 45.21489717590339,
+    "instap": 753.5816,
+    "uitstap": 756.8414,
+    "t_in": "10:30",
+    "t_uit": "15:45",
+    "reden": "einde van de dag",
+    "resultaat": 9.78,
+    "r": 0.216,
     "ctx": {
      "tijd": "10:30",
      "rvol": 1.23,
@@ -1074,7 +1143,8 @@
      "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 49% van de gevallen goed af (gemiddeld −0,04 R; alle uitbraken samen −0,00 R)."
     }
    }
-  }
+  ],
+  "open": {}
  },
  "gem_vol": {
   "AAPL": 4559777.7,
@@ -1106,77 +1176,18 @@
   "GLD": 1638913.7
  },
  "uitgesloten": {},
- "open_nu": [
-  {
-   "ticker": "JPM",
-   "qty": 7,
-   "entry": 305.5828298034668,
-   "stop": 301.0,
-   "target": 314.74848941040034,
-   "risk": 32.07980862426746,
-   "ctx": {
-    "tijd": "10:15",
-    "rvol": 1.7,
-    "or_breedte": 0.0101,
-    "boven_range": 0.004,
-    "markt_vandaag": 0.0014,
-    "dag_tot_nu": 0.0131,
-    "gap": -0.006,
-    "dagtrend": "zijwaarts",
-    "plek": "onderaan het bereik",
-    "terugval": false,
-    "boven_sma50": false,
-    "markt_dagtrend": "zijwaarts",
-    "indicatie": "gemiddeld",
-    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 53% van de gevallen goed af (gemiddeld +0,02 R; alle uitbraken samen −0,00 R)."
-   },
-   "t_in": "10:15",
-   "koers": 303.29998779296875
-  },
-  {
-   "ticker": "MU",
-   "qty": 3,
-   "entry": 753.5816195983887,
-   "stop": 738.5099872064209,
-   "target": 783.7248843823243,
-   "risk": 45.21489717590339,
-   "ctx": {
-    "tijd": "10:30",
-    "rvol": 1.23,
-    "or_breedte": 0.0328,
-    "boven_range": 0.0054,
-    "markt_vandaag": 0.0035,
-    "dag_tot_nu": 0.0277,
-    "gap": 0.0255,
-    "dagtrend": "zijwaarts",
-    "plek": "midden in het bereik",
-    "terugval": false,
-    "boven_sma50": false,
-    "markt_dagtrend": "zijwaarts",
-    "indicatie": "gemiddeld",
-    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 49% van de gevallen goed af (gemiddeld −0,04 R; alle uitbraken samen −0,00 R)."
-   },
-   "t_in": "10:30",
-   "koers": 754.5635986328125
-  }
- ],
+ "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-11T20:31:30+00:00",
-  "ny": "2026-12-11 15:31",
+  "tijd": "2026-12-11T20:46:30+00:00",
+  "ny": "2026-12-11 15:46",
   "status": "ok",
   "log": [
-   "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   "15:45 JPM: verkocht aan het einde van de dag",
+   "15:45 MU: verkocht aan het einde van de dag",
+   "Dag klaar: 2 trades, resultaat -2.82 dollar."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-09T18:16:30+00:00",
-   "ny": "2026-12-09 13:16",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-09T18:31:30+00:00",
    "ny": "2026-12-09 13:31",
@@ -1643,6 +1654,16 @@
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-11T20:46:30+00:00",
+   "ny": "2026-12-11 15:46",
+   "status": "ok",
+   "log": [
+    "15:45 JPM: verkocht aan het einde van de dag",
+    "15:45 MU: verkocht aan het einde van de dag",
+    "Dag klaar: 2 trades, resultaat -2.82 dollar."
    ]
   }
  ],
