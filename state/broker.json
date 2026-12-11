@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-11T07:26:11+00:00",
+ "tijd": "2026-12-11T08:26:25+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -24,17 +24,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4961.19,
+  "totalValue": 4935.59,
   "cash": {
-   "availableToTrade": 1274.18,
+   "availableToTrade": 2015.54,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3687.01,
-   "totalCost": 3631.46,
-   "realizedProfitLoss": -77.83,
-   "unrealizedProfitLoss": 55.55
+   "currentValue": 2920.05,
+   "totalCost": 2869.46,
+   "realizedProfitLoss": -98.47,
+   "unrealizedProfitLoss": 50.59
   }
  },
  "posities": [
@@ -49,14 +49,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 563.52,
+   "currentPrice": 563.33,
    "averagePricePaid": 571.25,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 519.37,
-    "currentValue": 522.22,
-    "unrealizedProfitLoss": 2.85,
-    "fxImpact": 10.01
+    "currentValue": 520.3,
+    "unrealizedProfitLoss": 0.93,
+    "fxImpact": 8.24
    }
   },
   {
@@ -70,14 +70,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 294.7,
+   "currentPrice": 293.82,
    "averagePricePaid": 293.84,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 263.19,
-    "currentValue": 273.1,
-    "unrealizedProfitLoss": 9.91,
-    "fxImpact": 9.11
+    "currentValue": 271.37,
+    "unrealizedProfitLoss": 8.18,
+    "fxImpact": 8.2
    }
   },
   {
@@ -91,13 +91,13 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 457.75,
+   "currentPrice": 454.32,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 457.75,
-    "unrealizedProfitLoss": 9.75,
+    "currentValue": 454.32,
+    "unrealizedProfitLoss": 6.32,
     "fxImpact": null
    }
   },
@@ -112,13 +112,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 53.86,
+   "currentPrice": 52.44,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 377.02,
-    "unrealizedProfitLoss": -2.1,
+    "currentValue": 367.08,
+    "unrealizedProfitLoss": -12.04,
     "fxImpact": null
    }
   },
@@ -133,35 +133,14 @@
    "quantity": 4.0,
    "quantityAvailableForTrading": 4.0,
    "quantityInPies": 0,
-   "currentPrice": 174.46,
+   "currentPrice": 174.8,
    "averagePricePaid": 169.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 602.83,
-    "currentValue": 646.69,
-    "unrealizedProfitLoss": 43.86,
-    "fxImpact": 23.62
-   }
-  },
-  {
-   "instrument": {
-    "ticker": "AIp_EQ",
-    "name": "Air Liquide",
-    "isin": "FR0000120073",
-    "currency": "EUR"
-   },
-   "createdAt": "2026-11-19T10:00:05.000+02:00",
-   "quantity": 4.0,
-   "quantityAvailableForTrading": 0,
-   "quantityInPies": 0,
-   "currentPrice": 186.62,
-   "averagePricePaid": 190.5,
-   "walletImpact": {
-    "currency": "EUR",
-    "totalCost": 762.0,
-    "currentValue": 746.48,
-    "unrealizedProfitLoss": -15.52,
-    "fxImpact": null
+    "currentValue": 645.79,
+    "unrealizedProfitLoss": 42.96,
+    "fxImpact": 21.53
    }
   },
   {
@@ -175,24 +154,18 @@
    "quantity": 7.5,
    "quantityAvailableForTrading": 7.5,
    "quantityInPies": 0,
-   "currentPrice": 95.5,
+   "currentPrice": 95.45,
    "averagePricePaid": 95.4,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 656.95,
-    "currentValue": 663.75,
-    "unrealizedProfitLoss": 6.8,
-    "fxImpact": 6.1
+    "currentValue": 661.19,
+    "unrealizedProfitLoss": 4.24,
+    "fxImpact": 3.89
    }
   }
  ],
- "open_orders": [
-  {
-   "ticker": "AIp_EQ",
-   "quantity": -4.0,
-   "status": "NEW"
-  }
- ],
+ "open_orders": [],
  "schaal": 0.5,
  "koppeling": {
   "ABBV": "ABBV_US_EQ",
@@ -207,15 +180,19 @@
  "handmatig": {},
  "plan": [
   {
+   "ticker": "AIp_EQ",
+   "yahoo": "AI.PA",
+   "actie": "koop",
+   "quantity": 4.0,
+   "waarde_eur": 779.28
+  },
+  {
    "ticker": "PHIAa_EQ",
    "yahoo": "PHIA.AS",
    "actie": "koop",
    "quantity": 17.5,
    "waarde_eur": 488.6
   }
- ],
- "wacht_op": [
-  "AIp_EQ"
  ],
  "geschiedenis": [
   {
