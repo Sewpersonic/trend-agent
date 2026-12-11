@@ -1016,7 +1016,7 @@
   "begin": 9763.89,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-11T12:15:00",
+  "prev": "2026-12-11T12:30:00",
   "traded": [
    "JPM",
    "MU"
@@ -1131,7 +1131,7 @@
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 53% van de gevallen goed af (gemiddeld +0,02 R; alle uitbraken samen −0,00 R)."
    },
    "t_in": "10:15",
-   "koers": 305.1300048828125
+   "koers": 304.30999755859375
   },
   {
    "ticker": "MU",
@@ -1157,26 +1157,18 @@
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 49% van de gevallen goed af (gemiddeld −0,04 R; alle uitbraken samen −0,00 R)."
    },
    "t_in": "10:30",
-   "koers": 757.685302734375
+   "koers": 759.260009765625
   }
  ],
  "laatste_ronde": {
-  "tijd": "2026-12-11T17:16:30+00:00",
-  "ny": "2026-12-11 12:16",
+  "tijd": "2026-12-11T17:31:30+00:00",
+  "ny": "2026-12-11 12:31",
   "status": "ok",
   "log": [
    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-09T15:01:30+00:00",
-   "ny": "2026-12-09 10:01",
-   "status": "ok",
-   "log": [
-    "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: te weinig volume (0.6x normaal) (7x); te weinig volume (0.7x normaal) (6x); nog geen uitbraak (4x)."
-   ]
-  },
   {
    "tijd": "2026-12-09T15:16:30+00:00",
    "ny": "2026-12-09 10:16",
@@ -1640,6 +1632,14 @@
   {
    "tijd": "2026-12-11T17:16:30+00:00",
    "ny": "2026-12-11 12:16",
+   "status": "ok",
+   "log": [
+    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-11T17:31:30+00:00",
+   "ny": "2026-12-11 12:31",
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
