@@ -1,8 +1,65 @@
 {
- "tijd": "2026-12-11T11:26:15+00:00",
- "status": "alleen kijken",
- "reden": "Alleen gecontroleerd: geen orders geplaatst.",
- "orders": [],
+ "tijd": "2026-12-11T11:42:53+00:00",
+ "status": "ok",
+ "reden": "",
+ "orders": [
+  {
+   "ticker": "SANp_EQ",
+   "yahoo": "SAN.PA",
+   "actie": "koop",
+   "quantity": 3.5,
+   "waarde_eur": 340.72,
+   "uitkomst": "geplaatst",
+   "antwoord": {
+    "id": 59350555247,
+    "strategy": "QUANTITY",
+    "type": "MARKET",
+    "ticker": "SANp_EQ",
+    "quantity": 3.5,
+    "filledQuantity": 0,
+    "status": "NEW",
+    "currency": "EUR",
+    "extendedHours": false,
+    "initiatedFrom": "API",
+    "side": "BUY",
+    "createdAt": "2026-12-11T13:42:55.094+02:00",
+    "instrument": {
+     "ticker": "SANp_EQ",
+     "name": "Sanofi",
+     "isin": "FR0000120578",
+     "currency": "EUR"
+    }
+   }
+  },
+  {
+   "ticker": "HEIAa_EQ",
+   "yahoo": "HEIA.AS",
+   "actie": "koop",
+   "quantity": 9.0,
+   "waarde_eur": 772.05,
+   "uitkomst": "geplaatst",
+   "antwoord": {
+    "id": 59350555249,
+    "strategy": "QUANTITY",
+    "type": "MARKET",
+    "ticker": "HEIAa_EQ",
+    "quantity": 9.0,
+    "filledQuantity": 0,
+    "status": "NEW",
+    "currency": "EUR",
+    "extendedHours": false,
+    "initiatedFrom": "API",
+    "side": "BUY",
+    "createdAt": "2026-12-11T13:42:55.338+02:00",
+    "instrument": {
+     "ticker": "HEIAa_EQ",
+     "name": "Heineken",
+     "isin": "NL0000009165",
+     "currency": "EUR"
+    }
+   }
+  }
+ ],
  "niet_gekoppeld": [],
  "managed": [
   "ABBV_US_EQ",
@@ -11,12 +68,14 @@
   "BRK_B_US_EQ",
   "CVX_US_EQ",
   "DB1d_EQ",
+  "HEIAa_EQ",
   "KO_US_EQ",
   "MA_US_EQ",
   "MSFT_US_EQ",
   "ORp_EQ",
   "PG_US_EQ",
   "PHIAa_EQ",
+  "SANp_EQ",
   "SAPd_EQ",
   "SHELLa_EQ",
   "V_US_EQ",
@@ -24,17 +83,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4942.0,
+  "totalValue": 4942.72,
   "cash": {
    "availableToTrade": 2015.54,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 2926.46,
+   "currentValue": 2927.18,
    "totalCost": 2869.46,
    "realizedProfitLoss": -98.47,
-   "unrealizedProfitLoss": 57.0
+   "unrealizedProfitLoss": 57.72
   }
  },
  "posities": [
@@ -49,14 +108,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 564.83,
+   "currentPrice": 564.84,
    "averagePricePaid": 571.25,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 519.37,
-    "currentValue": 521.6,
-    "unrealizedProfitLoss": 2.23,
-    "fxImpact": 8.16
+    "currentValue": 521.59,
+    "unrealizedProfitLoss": 2.22,
+    "fxImpact": 8.14
    }
   },
   {
@@ -70,14 +129,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 294.88,
+   "currentPrice": 294.79,
    "averagePricePaid": 293.84,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 263.19,
-    "currentValue": 272.31,
-    "unrealizedProfitLoss": 9.12,
-    "fxImpact": 8.16
+    "currentValue": 272.22,
+    "unrealizedProfitLoss": 9.03,
+    "fxImpact": 8.15
    }
   },
   {
@@ -91,13 +150,13 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 455.32,
+   "currentPrice": 455.43,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 455.32,
-    "unrealizedProfitLoss": 7.32,
+    "currentValue": 455.43,
+    "unrealizedProfitLoss": 7.43,
     "fxImpact": null
    }
   },
@@ -112,13 +171,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 53.6,
+   "currentPrice": 53.55,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 375.2,
-    "unrealizedProfitLoss": -3.92,
+    "currentValue": 374.85,
+    "unrealizedProfitLoss": -4.27,
     "fxImpact": null
    }
   },
@@ -133,14 +192,14 @@
    "quantity": 4.0,
    "quantityAvailableForTrading": 4.0,
    "quantityInPies": 0,
-   "currentPrice": 174.25,
+   "currentPrice": 174.36,
    "averagePricePaid": 169.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 602.83,
-    "currentValue": 643.65,
-    "unrealizedProfitLoss": 40.82,
-    "fxImpact": 21.43
+    "currentValue": 644.04,
+    "unrealizedProfitLoss": 41.21,
+    "fxImpact": 21.41
    }
   },
   {
@@ -154,14 +213,14 @@
    "quantity": 7.5,
    "quantityAvailableForTrading": 7.5,
    "quantityInPies": 0,
-   "currentPrice": 95.06,
+   "currentPrice": 95.16,
    "averagePricePaid": 95.4,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 656.95,
-    "currentValue": 658.38,
-    "unrealizedProfitLoss": 1.43,
-    "fxImpact": 3.78
+    "currentValue": 659.05,
+    "unrealizedProfitLoss": 2.1,
+    "fxImpact": 3.76
    }
   }
  ],
@@ -172,26 +231,26 @@
   "OR.PA": "ORp_EQ",
   "PG": "PG_US_EQ",
   "BRK-B": "BRK_B_US_EQ",
-  "AI.PA": "AIp_EQ",
-  "PHIA.AS": "PHIAa_EQ",
   "KO": "KO_US_EQ",
-  "BAYN.DE": "BAYNd_EQ"
+  "BAYN.DE": "BAYNd_EQ",
+  "SAN.PA": "SANp_EQ",
+  "HEIA.AS": "HEIAa_EQ"
  },
  "handmatig": {},
  "plan": [
   {
-   "ticker": "AIp_EQ",
-   "yahoo": "AI.PA",
+   "ticker": "SANp_EQ",
+   "yahoo": "SAN.PA",
    "actie": "koop",
-   "quantity": 4.0,
-   "waarde_eur": 779.28
+   "quantity": 3.5,
+   "waarde_eur": 340.72
   },
   {
-   "ticker": "PHIAa_EQ",
-   "yahoo": "PHIA.AS",
+   "ticker": "HEIAa_EQ",
+   "yahoo": "HEIA.AS",
    "actie": "koop",
-   "quantity": 17.5,
-   "waarde_eur": 488.6
+   "quantity": 9.0,
+   "waarde_eur": 772.05
   }
  ],
  "geschiedenis": [
@@ -488,6 +547,29 @@
      "quantity": 17.5,
      "actie": "koop",
      "waarde_eur": 488.6,
+     "uitkomst": "geplaatst",
+     "reden": null
+    }
+   ]
+  },
+  {
+   "tijd": "2026-12-11T11:42:53+00:00",
+   "status": "ok",
+   "reden": "",
+   "orders": [
+    {
+     "ticker": "SANp_EQ",
+     "quantity": 3.5,
+     "actie": "koop",
+     "waarde_eur": 340.72,
+     "uitkomst": "geplaatst",
+     "reden": null
+    },
+    {
+     "ticker": "HEIAa_EQ",
+     "quantity": 9.0,
+     "actie": "koop",
+     "waarde_eur": 772.05,
      "uitkomst": "geplaatst",
      "reden": null
     }
