@@ -1016,11 +1016,39 @@
   "begin": 9763.89,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-11T10:00:00",
-  "traded": [],
+  "prev": "2026-12-11T10:15:00",
+  "traded": [
+   "JPM"
+  ],
   "notities": [],
   "trades": [],
-  "open": {}
+  "open": {
+   "JPM": {
+    "ticker": "JPM",
+    "qty": 7,
+    "entry": 305.5828298034668,
+    "stop": 301.0,
+    "target": 314.74848941040034,
+    "t_in": "2026-12-11T10:15:00",
+    "risk": 32.07980862426746,
+    "ctx": {
+     "tijd": "10:15",
+     "rvol": 1.7,
+     "or_breedte": 0.0101,
+     "boven_range": 0.004,
+     "markt_vandaag": 0.0014,
+     "dag_tot_nu": 0.0131,
+     "gap": -0.006,
+     "dagtrend": "zijwaarts",
+     "plek": "onderaan het bereik",
+     "terugval": false,
+     "boven_sma50": false,
+     "markt_dagtrend": "zijwaarts",
+     "indicatie": "gemiddeld",
+     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 53% van de gevallen goed af (gemiddeld +0,02 R; alle uitbraken samen −0,00 R)."
+    }
+   }
+  }
  },
  "gem_vol": {
   "AAPL": 4559777.7,
@@ -1052,24 +1080,43 @@
   "GLD": 1638913.7
  },
  "uitgesloten": {},
- "open_nu": [],
+ "open_nu": [
+  {
+   "ticker": "JPM",
+   "qty": 7,
+   "entry": 305.5828298034668,
+   "stop": 301.0,
+   "target": 314.74848941040034,
+   "risk": 32.07980862426746,
+   "ctx": {
+    "tijd": "10:15",
+    "rvol": 1.7,
+    "or_breedte": 0.0101,
+    "boven_range": 0.004,
+    "markt_vandaag": 0.0014,
+    "dag_tot_nu": 0.0131,
+    "gap": -0.006,
+    "dagtrend": "zijwaarts",
+    "plek": "onderaan het bereik",
+    "terugval": false,
+    "boven_sma50": false,
+    "markt_dagtrend": "zijwaarts",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 53% van de gevallen goed af (gemiddeld +0,02 R; alle uitbraken samen −0,00 R)."
+   },
+   "t_in": "10:15",
+   "koers": 305.43011474609375
+  }
+ ],
  "laatste_ronde": {
-  "tijd": "2026-12-11T15:01:30+00:00",
-  "ny": "2026-12-11 10:01",
+  "tijd": "2026-12-11T15:16:30+00:00",
+  "ny": "2026-12-11 10:16",
   "status": "ok",
   "log": [
-   "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: markt staat onder de opening (27x)."
+   "10:15 JPM: gekocht (7 stuks, uitbraak boven 304.06 met 1.7x volume). Indicatie: Gemiddeld: vergelijkbare uitbraken liepen in 53% van de gevallen goed af (gemiddeld +0,02 R; alle uitbraken samen −0,00 R)."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-08T19:01:30+00:00",
-   "ny": "2026-12-08 14:01",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-08T19:16:30+00:00",
    "ny": "2026-12-08 14:16",
@@ -1535,6 +1582,14 @@
    "log": [
     "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: markt staat onder de opening (27x)."
    ]
+  },
+  {
+   "tijd": "2026-12-11T15:16:30+00:00",
+   "ny": "2026-12-11 10:16",
+   "status": "ok",
+   "log": [
+    "10:15 JPM: gekocht (7 stuks, uitbraak boven 304.06 met 1.7x volume). Indicatie: Gemiddeld: vergelijkbare uitbraken liepen in 53% van de gevallen goed af (gemiddeld +0,02 R; alle uitbraken samen −0,00 R)."
+   ]
   }
  ],
  "dagcontext": {
@@ -1731,6 +1786,6 @@
  "geen_context": false,
  "twelve": {
   "dag": "2026-12-11",
-  "verzoeken": 0
+  "verzoeken": 1
  }
 }
