@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-10T23:59:11+00:00",
+ "tijd": "2026-12-12T00:24:31+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -11,12 +11,14 @@
   "BRK_B_US_EQ",
   "CVX_US_EQ",
   "DB1d_EQ",
+  "HEIAa_EQ",
   "KO_US_EQ",
   "MA_US_EQ",
   "MSFT_US_EQ",
   "ORp_EQ",
   "PG_US_EQ",
   "PHIAa_EQ",
+  "SANp_EQ",
   "SAPd_EQ",
   "SHELLa_EQ",
   "V_US_EQ",
@@ -24,17 +26,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4958.52,
+  "totalValue": 4947.49,
   "cash": {
-   "availableToTrade": 1274.18,
+   "availableToTrade": 905.16,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3684.34,
-   "totalCost": 3631.46,
-   "realizedProfitLoss": -77.83,
-   "unrealizedProfitLoss": 52.88
+   "currentValue": 4042.33,
+   "totalCost": 3978.48,
+   "realizedProfitLoss": -98.47,
+   "unrealizedProfitLoss": 63.85
   }
  },
  "posities": [
@@ -49,14 +51,35 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 563.67,
+   "currentPrice": 561.44,
    "averagePricePaid": 571.25,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 519.37,
-    "currentValue": 523.79,
-    "unrealizedProfitLoss": 4.42,
-    "fxImpact": 11.46
+    "currentValue": 520.49,
+    "unrealizedProfitLoss": 1.12,
+    "fxImpact": 10.21
+   }
+  },
+  {
+   "instrument": {
+    "ticker": "HEIAa_EQ",
+    "name": "Heineken",
+    "isin": "NL0000009165",
+    "currency": "EUR"
+   },
+   "createdAt": "2026-12-11T13:43:03.039+02:00",
+   "quantity": 9.0,
+   "quantityAvailableForTrading": 9.0,
+   "quantityInPies": 0,
+   "currentPrice": 86.06,
+   "averagePricePaid": 85.42,
+   "walletImpact": {
+    "currency": "EUR",
+    "totalCost": 768.78,
+    "currentValue": 774.54,
+    "unrealizedProfitLoss": 5.76,
+    "fxImpact": null
    }
   },
   {
@@ -70,14 +93,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 292.7,
+   "currentPrice": 290.8,
    "averagePricePaid": 293.84,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 263.19,
-    "currentValue": 271.99,
-    "unrealizedProfitLoss": 8.8,
-    "fxImpact": 9.86
+    "currentValue": 269.59,
+    "unrealizedProfitLoss": 6.4,
+    "fxImpact": 9.22
    }
   },
   {
@@ -91,13 +114,34 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 457.75,
+   "currentPrice": 461.25,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 457.75,
-    "unrealizedProfitLoss": 9.75,
+    "currentValue": 461.25,
+    "unrealizedProfitLoss": 13.25,
+    "fxImpact": null
+   }
+  },
+  {
+   "instrument": {
+    "ticker": "SANp_EQ",
+    "name": "Sanofi",
+    "isin": "FR0000120578",
+    "currency": "EUR"
+   },
+   "createdAt": "2026-12-11T13:42:55.663+02:00",
+   "quantity": 3.5,
+   "quantityAvailableForTrading": 3.5,
+   "quantityInPies": 0,
+   "currentPrice": 98.33,
+   "averagePricePaid": 97.21142857,
+   "walletImpact": {
+    "currency": "EUR",
+    "totalCost": 340.24,
+    "currentValue": 344.16,
+    "unrealizedProfitLoss": 3.92,
     "fxImpact": null
    }
   },
@@ -112,13 +156,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 53.86,
+   "currentPrice": 53.36,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 377.02,
-    "unrealizedProfitLoss": -2.1,
+    "currentValue": 373.52,
+    "unrealizedProfitLoss": -5.6,
     "fxImpact": null
    }
   },
@@ -133,35 +177,14 @@
    "quantity": 4.0,
    "quantityAvailableForTrading": 4.0,
    "quantityInPies": 0,
-   "currentPrice": 173.6,
+   "currentPrice": 173.22,
    "averagePricePaid": 169.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 602.83,
-    "currentValue": 645.28,
-    "unrealizedProfitLoss": 42.45,
-    "fxImpact": 25.35
-   }
-  },
-  {
-   "instrument": {
-    "ticker": "AIp_EQ",
-    "name": "Air Liquide",
-    "isin": "FR0000120073",
-    "currency": "EUR"
-   },
-   "createdAt": "2026-11-19T10:00:05.000+02:00",
-   "quantity": 4.0,
-   "quantityAvailableForTrading": 0,
-   "quantityInPies": 0,
-   "currentPrice": 186.62,
-   "averagePricePaid": 190.5,
-   "walletImpact": {
-    "currency": "EUR",
-    "totalCost": 762.0,
-    "currentValue": 746.48,
-    "unrealizedProfitLoss": -15.52,
-    "fxImpact": null
+    "currentValue": 642.35,
+    "unrealizedProfitLoss": 39.52,
+    "fxImpact": 23.87
    }
   },
   {
@@ -175,46 +198,29 @@
    "quantity": 7.5,
    "quantityAvailableForTrading": 7.5,
    "quantityInPies": 0,
-   "currentPrice": 94.99,
+   "currentPrice": 94.41,
    "averagePricePaid": 95.4,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 656.95,
-    "currentValue": 662.03,
-    "unrealizedProfitLoss": 5.08,
-    "fxImpact": 7.94
+    "currentValue": 656.43,
+    "unrealizedProfitLoss": -0.52,
+    "fxImpact": 6.36
    }
   }
  ],
- "open_orders": [
-  {
-   "ticker": "AIp_EQ",
-   "quantity": -4.0,
-   "status": "NEW"
-  }
- ],
+ "open_orders": [],
  "schaal": 0.5,
  "koppeling": {
   "ABBV": "ABBV_US_EQ",
   "OR.PA": "ORp_EQ",
   "PG": "PG_US_EQ",
   "BRK-B": "BRK_B_US_EQ",
-  "AI.PA": "AIp_EQ",
-  "PHIA.AS": "PHIAa_EQ",
   "KO": "KO_US_EQ",
-  "BAYN.DE": "BAYNd_EQ"
+  "BAYN.DE": "BAYNd_EQ",
+  "SAN.PA": "SANp_EQ",
+  "HEIA.AS": "HEIAa_EQ"
  },
  "handmatig": {},
- "plan": [
-  {
-   "ticker": "PHIAa_EQ",
-   "yahoo": "PHIA.AS",
-   "actie": "koop",
-   "quantity": 17.5,
-   "waarde_eur": 488.6
-  }
- ],
- "wacht_op": [
-  "AIp_EQ"
- ]
+ "plan": []
 }
