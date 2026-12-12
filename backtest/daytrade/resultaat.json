@@ -1,7 +1,7 @@
 {
- "gemaakt": "2026-12-05T15:57:38+00:00",
+ "gemaakt": "2026-12-12T06:56:07+00:00",
  "van": "2026-08-18",
- "tot": "2026-12-04",
+ "tot": "2026-12-11",
  "aandelen": [
   "AAPL",
   "AMD",
@@ -32,32 +32,32 @@
   "XOM"
  ],
  "vergelijk": {
-  "spy_vasthouden": -0.0527,
-  "spy_elke_dag_in_en_uit": -0.1596
+  "spy_vasthouden": -0.0824,
+  "spy_elke_dag_in_en_uit": -0.1792
  },
  "varianten": {
   "basis": {
    "stats": {
-    "trades": 60,
-    "dagen": 76,
-    "dagen_met_trade": 36,
-    "winst_pct": 0.533,
-    "gem_r": 0.023,
-    "rendement": 0.0133,
+    "trades": 62,
+    "dagen": 81,
+    "dagen_met_trade": 37,
+    "winst_pct": 0.532,
+    "gem_r": 0.027,
+    "rendement": 0.0148,
     "max_daling": -0.0275,
-    "profit_factor": 1.26,
+    "profit_factor": 1.29,
     "redenen": {
      "stop-loss": 7,
      "winstdoel": 2,
-     "einde van de dag": 51
+     "einde van de dag": 53
     }
    },
-   "eind": 10133.29
+   "eind": 10148.43
   },
   "alleen als de daggrafiek van het aandeel stijgt": {
    "stats": {
     "trades": 40,
-    "dagen": 76,
+    "dagen": 81,
     "dagen_met_trade": 27,
     "winst_pct": 0.45,
     "gem_r": -0.129,
@@ -74,129 +74,129 @@
   },
   "niet als de daggrafiek van de markt daalt": {
    "stats": {
-    "trades": 60,
-    "dagen": 76,
-    "dagen_met_trade": 36,
-    "winst_pct": 0.533,
-    "gem_r": 0.023,
-    "rendement": 0.0133,
+    "trades": 62,
+    "dagen": 81,
+    "dagen_met_trade": 37,
+    "winst_pct": 0.532,
+    "gem_r": 0.027,
+    "rendement": 0.0148,
     "max_daling": -0.0275,
-    "profit_factor": 1.26,
+    "profit_factor": 1.29,
     "redenen": {
      "stop-loss": 7,
      "winstdoel": 2,
-     "einde van de dag": 51
+     "einde van de dag": 53
     }
    },
-   "eind": 10133.29
+   "eind": 10148.43
   },
   "zonder winstdoel (alleen stop of einde dag)": {
    "stats": {
-    "trades": 59,
-    "dagen": 76,
-    "dagen_met_trade": 36,
+    "trades": 61,
+    "dagen": 81,
+    "dagen_met_trade": 37,
     "winst_pct": 0.525,
-    "gem_r": 0.022,
-    "rendement": 0.0125,
+    "gem_r": 0.026,
+    "rendement": 0.014,
     "max_daling": -0.0275,
-    "profit_factor": 1.25,
+    "profit_factor": 1.27,
     "redenen": {
      "stop-loss": 7,
      "winstdoel": 0,
-     "einde van de dag": 52
+     "einde van de dag": 54
     }
    },
-   "eind": 10124.82
+   "eind": 10139.97
   },
   "zonder marktfilter": {
    "stats": {
-    "trades": 92,
-    "dagen": 76,
-    "dagen_met_trade": 52,
-    "winst_pct": 0.435,
-    "gem_r": -0.105,
-    "rendement": -0.025,
+    "trades": 95,
+    "dagen": 81,
+    "dagen_met_trade": 54,
+    "winst_pct": 0.432,
+    "gem_r": -0.103,
+    "rendement": -0.0255,
     "max_daling": -0.0497,
     "profit_factor": 0.76,
     "redenen": {
      "stop-loss": 17,
      "winstdoel": 2,
-     "einde van de dag": 73
+     "einde van de dag": 76
     }
    },
-   "eind": 9749.51
+   "eind": 9745.46
   },
   "openingsrange 15 minuten": {
    "stats": {
-    "trades": 90,
-    "dagen": 76,
-    "dagen_met_trade": 47,
-    "winst_pct": 0.4,
-    "gem_r": -0.167,
-    "rendement": -0.0259,
+    "trades": 92,
+    "dagen": 81,
+    "dagen_met_trade": 48,
+    "winst_pct": 0.402,
+    "gem_r": -0.161,
+    "rendement": -0.0242,
     "max_daling": -0.0573,
-    "profit_factor": 0.76,
+    "profit_factor": 0.78,
     "redenen": {
      "stop-loss": 26,
      "winstdoel": 5,
-     "einde van de dag": 59
+     "einde van de dag": 61
     }
    },
-   "eind": 9741.22
+   "eind": 9757.79
   },
   "minder streng op volume (1,0x)": {
    "stats": {
-    "trades": 88,
-    "dagen": 76,
-    "dagen_met_trade": 46,
-    "winst_pct": 0.511,
-    "gem_r": 0.019,
-    "rendement": 0.028,
+    "trades": 91,
+    "dagen": 81,
+    "dagen_met_trade": 48,
+    "winst_pct": 0.505,
+    "gem_r": 0.021,
+    "rendement": 0.0294,
     "max_daling": -0.0146,
-    "profit_factor": 1.43,
+    "profit_factor": 1.44,
     "redenen": {
      "stop-loss": 11,
      "winstdoel": 2,
-     "einde van de dag": 75
+     "einde van de dag": 78
     }
    },
-   "eind": 10280.17
+   "eind": 10293.72
   },
   "elke 5 minuten kijken": {
    "stats": {
-    "trades": 69,
-    "dagen": 76,
-    "dagen_met_trade": 40,
-    "winst_pct": 0.464,
-    "gem_r": -0.06,
-    "rendement": -0.0078,
+    "trades": 73,
+    "dagen": 81,
+    "dagen_met_trade": 43,
+    "winst_pct": 0.452,
+    "gem_r": -0.073,
+    "rendement": -0.0111,
     "max_daling": -0.0418,
-    "profit_factor": 0.89,
+    "profit_factor": 0.86,
     "redenen": {
-     "stop-loss": 10,
+     "stop-loss": 11,
      "winstdoel": 2,
-     "einde van de dag": 57
+     "einde van de dag": 60
     }
    },
-   "eind": 9921.58
+   "eind": 9888.51
   },
   "alleen kopen tot 11:00": {
    "stats": {
-    "trades": 44,
-    "dagen": 76,
-    "dagen_met_trade": 27,
-    "winst_pct": 0.523,
-    "gem_r": -0.007,
-    "rendement": 0.0036,
+    "trades": 46,
+    "dagen": 81,
+    "dagen_met_trade": 28,
+    "winst_pct": 0.522,
+    "gem_r": -0.001,
+    "rendement": 0.0051,
     "max_daling": -0.0233,
-    "profit_factor": 1.1,
+    "profit_factor": 1.13,
     "redenen": {
      "stop-loss": 6,
      "winstdoel": 1,
-     "einde van de dag": 37
+     "einde van de dag": 39
     }
    },
-   "eind": 10036.26
+   "eind": 10051.4
   }
  },
  "basis_dagen": [
@@ -655,6 +655,36 @@
    "resultaat": 0.0,
    "trades": 0,
    "daglimiet": false
+  },
+  {
+   "dag": "2026-12-07",
+   "resultaat": 0.0,
+   "trades": 0,
+   "daglimiet": false
+  },
+  {
+   "dag": "2026-12-08",
+   "resultaat": 0.0,
+   "trades": 0,
+   "daglimiet": false
+  },
+  {
+   "dag": "2026-12-09",
+   "resultaat": 0.0,
+   "trades": 0,
+   "daglimiet": false
+  },
+  {
+   "dag": "2026-12-10",
+   "resultaat": 0.0,
+   "trades": 0,
+   "daglimiet": false
+  },
+  {
+   "dag": "2026-12-11",
+   "resultaat": 15.14,
+   "trades": 2,
+   "daglimiet": false
   }
  ],
  "basis_curve": [
@@ -852,7 +882,7 @@
   ],
   [
    "2026-10-26",
-   10215.15
+   10215.16
   ],
   [
    "2026-10-27",
@@ -961,6 +991,26 @@
   [
    "2026-12-04",
    10133.29
+  ],
+  [
+   "2026-12-07",
+   10133.29
+  ],
+  [
+   "2026-12-08",
+   10133.29
+  ],
+  [
+   "2026-12-09",
+   10133.29
+  ],
+  [
+   "2026-12-10",
+   10133.29
+  ],
+  [
+   "2026-12-11",
+   10148.43
   ]
  ],
  "regels": {
@@ -969,19 +1019,19 @@
  },
  "leren": {
   "totaal": {
-   "n": 60,
-   "gem_r": 0.023,
-   "winst_pct": 0.533,
-   "resultaat": 133.27
+   "n": 62,
+   "gem_r": 0.027,
+   "winst_pct": 0.532,
+   "resultaat": 148.41
   },
   "groepen": {
    "Daggrafiek van het aandeel": [
     {
      "groep": "geen duidelijke richting",
-     "n": 28,
-     "gem_r": 0.085,
-     "winst_pct": 0.536,
-     "resultaat": 88.49
+     "n": 30,
+     "gem_r": 0.088,
+     "winst_pct": 0.533,
+     "resultaat": 103.63
     },
     {
      "groep": "stijgende trend",
@@ -1001,17 +1051,17 @@
    "Plek in het bereik van 3 maanden": [
     {
      "groep": "midden in het bereik",
-     "n": 38,
-     "gem_r": -0.049,
-     "winst_pct": 0.474,
-     "resultaat": -44.3
+     "n": 39,
+     "gem_r": -0.032,
+     "winst_pct": 0.487,
+     "resultaat": -17.76
     },
     {
      "groep": "onderaan het bereik",
-     "n": 11,
-     "gem_r": 0.215,
-     "winst_pct": 0.636,
-     "resultaat": 113.42
+     "n": 12,
+     "gem_r": 0.17,
+     "winst_pct": 0.583,
+     "resultaat": 102.02
     },
     {
      "groep": "bij de 3-maands top",
@@ -1031,19 +1081,19 @@
     },
     {
      "groep": "markt zonder richting",
-     "n": 25,
-     "gem_r": -0.182,
-     "winst_pct": 0.36,
-     "resultaat": -128.89
+     "n": 27,
+     "gem_r": -0.159,
+     "winst_pct": 0.37,
+     "resultaat": -113.75
     }
    ],
    "Tijdstip van kopen (New York)": [
     {
      "groep": "10:00-10:59",
-     "n": 41,
-     "gem_r": 0.021,
-     "winst_pct": 0.561,
-     "resultaat": 82.77
+     "n": 43,
+     "gem_r": 0.026,
+     "winst_pct": 0.558,
+     "resultaat": 97.91
     },
     {
      "groep": "11:00-11:59",
@@ -1063,10 +1113,10 @@
    "Extra handel in het eerste half uur": [
     {
      "groep": "1,2-1,5x",
-     "n": 27,
-     "gem_r": 0.018,
-     "winst_pct": 0.593,
-     "resultaat": 73.6
+     "n": 29,
+     "gem_r": 0.026,
+     "winst_pct": 0.586,
+     "resultaat": 88.74
     },
     {
      "groep": "1,5-2,5x",
@@ -1086,17 +1136,17 @@
    "Breedte van de openingsrange": [
     {
      "groep": "breed (>2%)",
-     "n": 23,
-     "gem_r": 0.083,
-     "winst_pct": 0.522,
-     "resultaat": 63.58
+     "n": 24,
+     "gem_r": 0.105,
+     "winst_pct": 0.542,
+     "resultaat": 90.12
     },
     {
      "groep": "normaal (1-2%)",
-     "n": 20,
-     "gem_r": 0.058,
-     "winst_pct": 0.6,
-     "resultaat": 70.43
+     "n": 21,
+     "gem_r": 0.039,
+     "winst_pct": 0.571,
+     "resultaat": 59.03
     },
     {
      "groep": "smal (<1%)",
@@ -1109,17 +1159,17 @@
    "Opening t.o.v. gisteren": [
     {
      "groep": "lager geopend",
-     "n": 17,
-     "gem_r": 0.405,
-     "winst_pct": 0.706,
-     "resultaat": 271.95
+     "n": 18,
+     "gem_r": 0.365,
+     "winst_pct": 0.667,
+     "resultaat": 260.55
     },
     {
      "groep": "veel hoger geopend (>2%)",
-     "n": 16,
-     "gem_r": -0.234,
-     "winst_pct": 0.375,
-     "resultaat": -127.28
+     "n": 17,
+     "gem_r": -0.186,
+     "winst_pct": 0.412,
+     "resultaat": -100.74
     },
     {
      "groep": "hoger geopend",
@@ -1139,17 +1189,17 @@
    "Markt op het moment van kopen": [
     {
      "groep": "licht hoger (<0,3%)",
-     "n": 44,
-     "gem_r": 0.016,
-     "winst_pct": 0.568,
-     "resultaat": 92.67
+     "n": 45,
+     "gem_r": 0.008,
+     "winst_pct": 0.556,
+     "resultaat": 81.27
     },
     {
      "groep": "hoger (0,3-0,8%)",
-     "n": 13,
-     "gem_r": 0.121,
-     "winst_pct": 0.462,
-     "resultaat": 82.74
+     "n": 14,
+     "gem_r": 0.155,
+     "winst_pct": 0.5,
+     "resultaat": 109.28
     },
     {
      "groep": "sterk hoger (>0,8%)",
@@ -1165,31 +1215,31 @@
     "kenmerk": "Opening t.o.v. gisteren",
     "groep": "lager geopend",
     "soort": "beter",
-    "n": 17,
-    "gem_r": 0.405,
-    "verschil_r": 0.533,
-    "t": 2.5,
-    "tekst": "Beter: opening t.o.v. gisteren lager geopend (17 trades, gemiddeld +0,41 R per trade)."
+    "n": 18,
+    "gem_r": 0.365,
+    "verschil_r": 0.477,
+    "t": 2.3,
+    "tekst": "Beter: opening t.o.v. gisteren lager geopend (18 trades, gemiddeld +0,36 R per trade)."
    }
   ]
  },
  "lessen": [
-  "Test op oude koersen: 60 trades, 53% met winst, gemiddeld +0,02 R per trade.",
-  "Beter: opening t.o.v. gisteren lager geopend (17 trades, gemiddeld +0,41 R per trade)."
+  "Test op oude koersen: 62 trades, 53% met winst, gemiddeld +0,03 R per trade.",
+  "Beter: opening t.o.v. gisteren lager geopend (18 trades, gemiddeld +0,36 R per trade)."
  ],
  "voorstel": null,
  "indicatie": {
-  "uitbraken": 113,
+  "uitbraken": 118,
   "toets": {
    "genoeg": true,
-   "leer_dagen": 21,
+   "leer_dagen": 22,
    "test_dagen": 15,
-   "vanaf": "2026-10-23",
+   "vanaf": "2026-10-26",
    "per_oordeel": {
     "gemiddeld": {
-     "n": 37,
-     "gem_r": -0.337,
-     "winst_pct": 0.324
+     "n": 41,
+     "gem_r": -0.281,
+     "winst_pct": 0.341
     },
     "gunstig": {
      "n": 8,
@@ -1199,6 +1249,6 @@
    },
    "werkt": false
   },
-  "zin": "Toets op 15 latere dagen die de indicatie nooit zag: gunstig +0,40 R (8 uitbraken), gemiddeld −0,34 R (37 uitbraken), ongunstig –. Nog geen duidelijk verschil: gebruik de indicatie voorlopig alleen als informatie."
+  "zin": "Toets op 15 latere dagen die de indicatie nooit zag: gunstig +0,40 R (8 uitbraken), gemiddeld −0,28 R (41 uitbraken), ongunstig –. Nog geen duidelijk verschil: gebruik de indicatie voorlopig alleen als informatie."
  }
 }
