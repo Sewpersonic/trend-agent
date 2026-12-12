@@ -1,109 +1,100 @@
-# Trend-agent rapport 2026-12-10
+# Trend-agent rapport 2026-12-11
 
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies; resultaten uit het verleden zeggen niets over de toekomst._
 
 **Status:** OK  
-**Waarde:** €9,893.94  
+**Waarde:** €9,905.26  
 **Kas:** €1,816.76  
 **Marktregime:** stijgend-hoog  
 **Strategieversie:** trend-1.1-eaf4f8  
 **Koersbronnen:** 69 bevestigd door 2 bronnen, 60 uit 1 bron, 0 afwijkend; wisselkoers bevestigd  
-**Sinds start:** -1.06%  
+**Sinds start:** -0.95%  
 
 ## Analyse van vandaag
 
 **Wat de bot zag**
 
-- **Markt (IWDA.AS):** koers 127,03, 2,8% boven het 200-daags gemiddelde (123,63); de afgelopen maand -3,0%. Trend: **stijgend**.
+- **Markt (IWDA.AS):** koers 126,68, 2,4% boven het 200-daags gemiddelde (123,70); de afgelopen maand -3,7%. Trend: **stijgend**.
 - **Beweeglijkheid:** 25% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
-- **Breedte:** 76 van de 129 instrumenten staan boven hun 200-daags gemiddelde (59%; EU 41 van 60, US 35 van 69).
+- **Breedte:** 68 van de 129 instrumenten staan boven hun 200-daags gemiddelde (53%; EU 35 van 60, US 33 van 69).
 - **Bekeken:** 129 instrumenten.
-- **Afgevallen** (een instrument kan op meer regels afvallen): geen stijgende trend (koers niet boven 50- en 200-daags gemiddelde): 90; niet gestegen over 1 of 3 maanden: 97; te weinig handel: 2; verdachte dagsprong: 1.
-- **Door de zeef:** 20. Koopbare trends: **20**.
+- **Afgevallen** (een instrument kan op meer regels afvallen): geen stijgende trend (koers niet boven 50- en 200-daags gemiddelde): 90; niet gestegen over 1 of 3 maanden: 100; te weinig handel: 2; verdachte dagsprong: 1.
+- **Door de zeef:** 18. Koopbare trends: **18**.
 
 **Wat de bot eruit haalt**
 
 - De markt stijgt, maar gedragen door een minderheid van de aandelen: kwetsbaarder dan het lijkt.
 - De markt beweegt meer dan normaal: stops worden sneller geraakt. Het risico per trade blijft gelijk, dus de posities worden vanzelf kleiner.
-- Sterk zonder ver weggelopen te zijn: HEIA.AS, COST.
-- Gekocht vandaag: SAN.PA, HEIA.AS.
+- De sterkste trends zijn vooral Europese instrumenten.
+- Sterk zonder ver weggelopen te zijn: HEIA.AS.
+- Alle plekken zijn bezet, dus de bot koopt niets bij, hoe sterk een trend ook is.
 
 ## Vandaag gedaan
 
-- PG: stop omhoog van 169.42 naar 169.50
-- SELL 8 x AI.PA @ 187.49 (stop-loss geraakt, resultaat €-21.40)
-- SELL 35 x PHIA.AS @ 26.42 (stop-loss geraakt, resultaat €-17.28)
-- BAYN.DE: stop omhoog van 50.09 naar 50.21
-- DIS: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- BUY 7 x SAN.PA @ 97.35 (trend OK: 3m +29.0%, 1m +12.3%, volume x1.17)
-- BUY 18 x HEIA.AS @ 85.78 (trend OK: 3m +19.0%, 1m +2.9%, volume x1.05)
-
-## Waarom
-
-- **SELL AI.PA**: stop-loss geraakt. Omstandigheden: RSI 43, MACD-histogram -0.43%, ATR 1.4% per dag, +9.8% boven SMA200, markt stijgend-hoog, R = -0.45 na 22 dagen
-- **SELL PHIA.AS**: stop-loss geraakt. Omstandigheden: RSI 43, MACD-histogram -0.84%, ATR 1.9% per dag, +10.6% boven SMA200, markt stijgend-hoog, R = -0.35 na 21 dagen
-- **BUY SAN.PA**: trend OK: 3m +29.0%, 1m +12.3%, volume x1.17. Omstandigheden: RSI 66, MACD-histogram -0.36%, ATR 3.5% per dag, +25.7% boven SMA200, markt stijgend-hoog
-- **BUY HEIA.AS**: trend OK: 3m +19.0%, 1m +2.9%, volume x1.05. Omstandigheden: RSI 59, MACD-histogram -0.23%, ATR 1.6% per dag, +17.6% boven SMA200, markt stijgend-hoog
+- ABBV: stop omhoog van 281.15 naar 281.55
+- PG: stop omhoog van 169.50 naar 169.81
+- BRK-B: stop omhoog van 556.76 naar 557.41
+- BAYN.DE: stop omhoog van 50.21 naar 50.70
 
 ## Verlies en risico
 
 | Ticker | Instap | Koers nu | Resultaat | Stop | Afstand tot stop | Als de stop geraakt wordt |
 | --- | --- | --- | --- | --- | --- | --- |
-| ABBV | 290.94 USD | 293.04 | €21,52 (+0,7%) | 281.15 | +4,2% | -€1,43 verlies |
-| OR.PA | 446.42 EUR | 457.75 | €22,65 (+2,5%) | 446.62 | +2,5% | -€0,60 verlies |
-| PG | 167.40 USD | 173.73 | €93,20 (+3,8%) | 169.50 | +2,5% | €60,93 winst vastgezet |
-| BRK-B | 574.91 USD | 563.55 | -€8,44 (-2,0%) | 556.76 | +1,2% | -€21,98 verlies |
-| KO | 95.99 USD | 95.18 | €0,47 (-0,8%) | 92.44 | +3,0% | -€38,48 verlies |
-| BAYN.DE | 52.61 EUR | 53.86 | €17,55 (+2,4%) | 50.21 | +7,3% | -€34,55 verlies |
-| SAN.PA | 97.35 EUR | 97.30 | -€0,34 (-0,1%) | 90.47 | +7,5% | -€49,14 verlies |
-| HEIA.AS | 85.78 EUR | 85.74 | -€0,77 (-0,1%) | 83.13 | +3,1% | -€48,83 verlies |
+| ABBV | 290.94 USD | 290.78 | €20,77 (-0,1%) | 281.55 | +3,3% | €2,63 winst vastgezet |
+| OR.PA | 446.42 EUR | 461.25 | €29,65 (+3,3%) | 446.62 | +3,3% | -€0,60 verlies |
+| PG | 167.40 USD | 173.06 | €96,42 (+3,4%) | 169.81 | +1,9% | €71,27 winst vastgezet |
+| BRK-B | 574.91 USD | 560.72 | -€7,05 (-2,5%) | 557.41 | +0,6% | -€14,21 verlies |
+| KO | 95.99 USD | 94.18 | -€5,04 (-1,9%) | 92.44 | +1,9% | -€30,30 verlies |
+| BAYN.DE | 52.61 EUR | 53.36 | €10,55 (+1,4%) | 50.70 | +5,2% | -€27,65 verlies |
+| SAN.PA | 97.35 EUR | 98.33 | €6,87 (+1,0%) | 90.47 | +8,7% | -€49,14 verlies |
+| HEIA.AS | 85.78 EUR | 86.06 | €4,99 (+0,3%) | 83.13 | +3,5% | -€48,83 verlies |
 
-Raken alle stops tegelijk, dan is het verlies hooguit ongeveer €195,01 (bij een koersgat 's ochtends kan het meer zijn).
+Raken alle stops tegelijk, dan is het verlies hooguit ongeveer €170,73 (bij een koersgat 's ochtends kan het meer zijn).
 
 **Remmen** (bij overschrijden gaat de kill switch aan en koopt de bot niets meer):
 
-- Daling vanaf de top: -1,93% (grens -10%; top was €10.088,21)
-- Vandaag: -1,23% (grens -2%)
+- Daling vanaf de top: -1,81% (grens -10%; top was €10.088,21)
+- Vandaag: +0,11% (grens -2%)
 - Verliestrades op rij: 2 van 3
 
 ## Kansen: wat de bot vandaag het sterkst vond
 
 _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Geen advies voor echt geld; het instapmoment is een ongeteste vuistregel en wordt door de bot niet gebruikt._
 
-### 1. Disney (DIS): instapmoment **neutraal**
+### 1. Sanofi (SAN.PA): instapmoment **neutraal**
 
-- **Waarom sterk:** Disney steeg +24,3% in 3 maanden en +11,1% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,3x het normale volume; beweegt gemiddeld 2,1% per dag.
-- **Instapmoment:** de koers staat +4,6% van het 20-daags gemiddelde, RSI 72.
+- **Waarom sterk:** Sanofi steeg +32,5% in 3 maanden en +11,8% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD negatief (de stijging vertraagt); handel 1,2x het normale volume; beweegt gemiddeld 3,5% per dag.
+- **Instapmoment:** de koers staat +3,6% van het 20-daags gemiddelde, RSI 68.
+- **Status:** al in bezit.
+- **Plan van de bot:** koop 7 stuks rond 98.38 EUR (inzet €688,65), stop-loss 91.40 EUR (-7,1%). Maximaal verlies als de stop wordt geraakt: ongeveer €50,85. Ter oriëntatie: 2x het risico winst ligt bij 112.34 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+
+### 2. Disney (DIS): instapmoment **neutraal**
+
+- **Waarom sterk:** Disney steeg +21,3% in 3 maanden en +10,1% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,3x het normale volume; beweegt gemiddeld 1,9% per dag.
+- **Instapmoment:** de koers staat +3,6% van het 20-daags gemiddelde, RSI 69.
 - **Status:** niet gekocht: alle 8 plekken zijn bezet.
-- **Plan van de bot:** koop 9 stuks rond 132.48 USD (inzet €1.100,84), stop-loss 127.02 USD (-4,1%). Maximaal verlies als de stop wordt geraakt: ongeveer €47,32. Ter oriëntatie: 2x het risico winst ligt bij 143.38 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
-
-### 2. Sanofi (SAN.PA): instapmoment **neutraal**
-
-- **Waarom sterk:** Sanofi steeg +29,0% in 3 maanden en +12,3% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD negatief (de stijging vertraagt); handel 1,2x het normale volume; beweegt gemiddeld 3,5% per dag.
-- **Instapmoment:** de koers staat +2,9% van het 20-daags gemiddelde, RSI 66.
-- **Status:** vandaag gekocht door de bot.
-- **Plan van de bot:** koop 7 stuks rond 97.35 EUR (inzet €681,44), stop-loss 90.47 EUR (-7,1%). Maximaal verlies als de stop wordt geraakt: ongeveer €50,14. Ter oriëntatie: 2x het risico winst ligt bij 111.10 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+- **Plan van de bot:** koop 10 stuks rond 131.77 USD (inzet €1.224,37), stop-loss 126.63 USD (-3,9%). Maximaal verlies als de stop wordt geraakt: ongeveer €49,69. Ter oriëntatie: 2x het risico winst ligt bij 142.03 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
 
 ### 3. Heineken (HEIA.AS): instapmoment **gunstig**
 
-- **Waarom sterk:** Heineken steeg +19,0% in 3 maanden en +2,9% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD negatief (de stijging vertraagt); handel 1,0x het normale volume; beweegt gemiddeld 1,6% per dag.
-- **Instapmoment:** de trend is sterk maar de koers is niet ver weggelopen (+0,9% van het 20-daags gemiddelde, RSI 59).
-- **Status:** vandaag gekocht door de bot.
-- **Plan van de bot:** koop 18 stuks rond 85.78 EUR (inzet €1.544,09), stop-loss 83.13 EUR (-3,1%). Maximaal verlies als de stop wordt geraakt: ongeveer €49,83. Ter oriëntatie: 2x het risico winst ligt bij 91.10 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+- **Waarom sterk:** Heineken steeg +19,7% in 3 maanden en +2,6% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD negatief (de stijging vertraagt); handel 1,1x het normale volume; beweegt gemiddeld 1,5% per dag.
+- **Instapmoment:** de trend is sterk maar de koers is niet ver weggelopen (+1,1% van het 20-daags gemiddelde, RSI 60).
+- **Status:** al in bezit.
+- **Plan van de bot:** koop 18 stuks rond 86.10 EUR (inzet €1.549,85), stop-loss 83.47 EUR (-3,1%). Maximaal verlies als de stop wordt geraakt: ongeveer €49,42. Ter oriëntatie: 2x het risico winst ligt bij 91.37 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
 
 ### 4. DSM-Firmenich (DSFIR.AS): instapmoment **neutraal**
 
-- **Waarom sterk:** DSM-Firmenich steeg +28,3% in 3 maanden en +9,9% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 0,8x het normale volume; beweegt gemiddeld 1,9% per dag.
-- **Instapmoment:** de koers staat +5,3% van het 20-daags gemiddelde, RSI 73.
+- **Waarom sterk:** DSM-Firmenich steeg +28,3% in 3 maanden en +11,8% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 0,9x het normale volume; beweegt gemiddeld 2,1% per dag.
+- **Instapmoment:** de koers staat +5,6% van het 20-daags gemiddelde, RSI 74.
 - **Status:** niet gekocht: alle 8 plekken zijn bezet.
-- **Plan van de bot:** koop 11 stuks rond 116.66 EUR (inzet €1.283,24), stop-loss 112.18 EUR (-3,8%). Maximaal verlies als de stop wordt geraakt: ongeveer €51,26. Ter oriëntatie: 2x het risico winst ligt bij 125.62 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+- **Plan van de bot:** koop 10 stuks rond 117.61 EUR (inzet €1.176,09), stop-loss 112.77 EUR (-4,1%). Maximaal verlies als de stop wordt geraakt: ongeveer €50,39. Ter oriëntatie: 2x het risico winst ligt bij 127.29 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
 
-### 5. Costco (COST): instapmoment **gunstig**
+### 5. Wolters Kluwer (WKL.AS): instapmoment **neutraal**
 
-- **Waarom sterk:** Costco steeg +21,3% in 3 maanden en +2,8% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD negatief (de stijging vertraagt); handel 1,0x het normale volume; beweegt gemiddeld 1,8% per dag.
-- **Instapmoment:** de trend is sterk maar de koers is niet ver weggelopen (-0,5% van het 20-daags gemiddelde, RSI 52).
+- **Waarom sterk:** Wolters Kluwer steeg +36,7% in 3 maanden en +4,9% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 0,8x het normale volume; beweegt gemiddeld 2,1% per dag.
+- **Instapmoment:** de koers staat +4,2% van het 20-daags gemiddelde, RSI 66.
 - **Status:** niet gekocht: alle 8 plekken zijn bezet.
-- **Plan van de bot:** koop 1 stuk rond 1066.85 USD (inzet €985,03), stop-loss 1029.57 USD (-3,5%). Maximaal verlies als de stop wordt geraakt: ongeveer €36,42. Ter oriëntatie: 2x het risico winst ligt bij 1141.42 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+- **Plan van de bot:** koop 12 stuks rond 93.93 EUR (inzet €1.127,12), stop-loss 89.94 EUR (-4,2%). Maximaal verlies als de stop wordt geraakt: ongeveer €49,88. Ter oriëntatie: 2x het risico winst ligt bij 101.91 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
 
 
 ## Wat de bot tot nu toe geleerd heeft
@@ -117,8 +108,8 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 43 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe +2,75% |
+| Oefentijd | ⏳ | 44 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe +3,13% |
 | Grootste daling onder 5% | ✅ | grootste daling tot nu toe -2,97% |
 | Genoeg afgesloten trades | ⏳ | 12 van 20 |
 
@@ -144,12 +135,12 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 
 | Ticker | Aantal | Instap | Stop | Sinds |
 | --- | --- | --- | --- | --- |
-| ABBV | 2 | 290.94 USD | 281.15 | 2026-10-29 |
+| ABBV | 2 | 290.94 USD | 281.55 | 2026-10-29 |
 | OR.PA | 2 | 446.42 EUR | 446.63 | 2026-11-04 |
-| PG | 8 | 167.40 USD | 169.50 | 2026-11-04 |
-| BRK-B | 2 | 574.91 USD | 556.76 | 2026-11-18 |
+| PG | 8 | 167.40 USD | 169.81 | 2026-11-04 |
+| BRK-B | 2 | 574.91 USD | 557.41 | 2026-11-18 |
 | KO | 15 | 95.99 USD | 92.44 | 2026-11-30 |
-| BAYN.DE | 14 | 52.61 EUR | 50.21 | 2026-11-30 |
+| BAYN.DE | 14 | 52.61 EUR | 50.70 | 2026-11-30 |
 | SAN.PA | 7 | 97.35 EUR | 90.47 | 2026-12-10 |
 | HEIA.AS | 18 | 85.78 EUR | 83.13 | 2026-12-10 |
 
@@ -157,16 +148,16 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 
 | # | Ticker | Score | 3 mnd | 1 mnd |
 | --- | --- | --- | --- | --- |
-| 1 | DIS | 0.155 | +24.3% | +11.1% |
-| 2 | SAN.PA | 0.130 | +29.0% | +12.3% |
-| 3 | HEIA.AS | 0.130 | +19.0% | +2.9% |
-| 4 | DSFIR.AS | 0.129 | +28.3% | +9.9% |
-| 5 | COST | 0.119 | +21.3% | +2.8% |
-| 6 | PANW | 0.109 | +32.8% | +34.6% |
-| 7 | WKL.AS | 0.109 | +32.4% | +5.9% |
-| 8 | PG | 0.104 | +20.4% | +3.0% |
-| 9 | OR.PA | 0.092 | +19.1% | +2.5% |
-| 10 | MUV2.DE | 0.086 | +15.0% | +3.1% |
+| 1 | SAN.PA | 0.143 | +32.5% | +11.8% |
+| 2 | DIS | 0.142 | +21.3% | +10.1% |
+| 3 | HEIA.AS | 0.138 | +19.7% | +2.6% |
+| 4 | DSFIR.AS | 0.133 | +28.3% | +11.8% |
+| 5 | WKL.AS | 0.122 | +36.7% | +4.9% |
+| 6 | OR.PA | 0.102 | +21.0% | +3.2% |
+| 7 | PG | 0.099 | +19.2% | +3.2% |
+| 8 | PANW | 0.091 | +17.6% | +31.5% |
+| 9 | AKZA.AS | 0.089 | +18.3% | +5.9% |
+| 10 | UNA.AS | 0.086 | +13.6% | +3.4% |
 
 ## Afgesloten trades
 
