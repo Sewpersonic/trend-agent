@@ -1,83 +1,79 @@
 {
- "tijd": "2026-12-11T20:00:30+00:00",
+ "tijd": "2026-12-14T08:00:30+00:00",
  "status": "ok",
  "posities": [
   {
    "ticker": "ABBV",
    "t212": "ABBV_US_EQ",
-   "stop": 281.155,
+   "stop": 281.5536,
    "actie": "boven de stop-loss",
-   "koers_t212": 291.24,
-   "koers_yahoo": 291.2405,
-   "afstand_pct": 0.0359
+   "koers_t212": 291.12,
+   "koers_yahoo": 290.745,
+   "afstand_pct": 0.034
   },
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 446.625,
-   "actie": "boven de stop-loss",
-   "koers_t212": 461.25,
-   "koers_yahoo": 459.9,
-   "afstand_pct": 0.0327
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 460.71,
+   "koers_yahoo": null
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
-   "stop": 169.4964,
+   "stop": 169.8114,
    "actie": "boven de stop-loss",
-   "koers_t212": 173.8,
-   "koers_yahoo": 173.8,
-   "afstand_pct": 0.0254
+   "koers_t212": 174.81,
+   "koers_yahoo": 173.03,
+   "afstand_pct": 0.0294
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
-   "stop": 556.7565,
+   "stop": 557.4058,
    "actie": "boven de stop-loss",
-   "koers_t212": 562.16,
-   "koers_yahoo": 562.165,
-   "afstand_pct": 0.0097
+   "koers_t212": 564.25,
+   "koers_yahoo": 560.75,
+   "afstand_pct": 0.0123
   },
   {
    "ticker": "KO",
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 94.69,
-   "koers_yahoo": 94.7,
-   "afstand_pct": 0.0245
+   "koers_t212": 94.72,
+   "koers_yahoo": 94.175,
+   "afstand_pct": 0.0247
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
-   "stop": 50.21,
-   "actie": "boven de stop-loss",
-   "koers_t212": 53.36,
-   "koers_yahoo": 53.5,
-   "afstand_pct": 0.0655
+   "stop": 50.7029,
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 53.35,
+   "koers_yahoo": null
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 90.4715,
-   "actie": "boven de stop-loss",
-   "koers_t212": 98.33,
-   "koers_yahoo": 98.14,
-   "afstand_pct": 0.0869
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 98.26,
+   "koers_yahoo": null
   },
   {
    "ticker": "HEIA.AS",
    "t212": "HEIAa_EQ",
    "stop": 83.1257,
-   "actie": "boven de stop-loss",
-   "koers_t212": 86.06,
-   "koers_yahoo": 85.86,
-   "afstand_pct": 0.0353
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 85.72,
+   "koers_yahoo": null
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: BRK-B (+1.0%)."
+  "Alles boven de stop-loss. Dichtst bij: BRK-B (+1.2%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -478,5 +474,5 @@
    ]
   }
  ],
- "rondes_vandaag": 47
+ "rondes_vandaag": 1
 }
