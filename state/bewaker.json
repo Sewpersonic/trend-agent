@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-14T19:00:30+00:00",
+ "tijd": "2026-12-14T20:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,9 +7,9 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.5536,
    "actie": "boven de stop-loss",
-   "koers_t212": 286.93,
-   "koers_yahoo": 286.93,
-   "afstand_pct": 0.0191
+   "koers_t212": 287.13,
+   "koers_yahoo": 287.135,
+   "afstand_pct": 0.0198
   },
   {
    "ticker": "OR.PA",
@@ -25,27 +25,27 @@
    "t212": "PG_US_EQ",
    "stop": 169.8114,
    "actie": "boven de stop-loss",
-   "koers_t212": 173.08,
-   "koers_yahoo": 173.08,
-   "afstand_pct": 0.0192
+   "koers_t212": 173.04,
+   "koers_yahoo": 173.04,
+   "afstand_pct": 0.019
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
    "stop": 557.4058,
    "actie": "boven de stop-loss",
-   "koers_t212": 562.66,
-   "koers_yahoo": 562.66,
-   "afstand_pct": 0.0094
+   "koers_t212": 562.12,
+   "koers_yahoo": 562.12,
+   "afstand_pct": 0.0085
   },
   {
    "ticker": "KO",
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 93.46,
-   "koers_yahoo": 93.46,
-   "afstand_pct": 0.011
+   "koers_t212": 93.27,
+   "koers_yahoo": 93.275,
+   "afstand_pct": 0.009
   },
   {
    "ticker": "BAYN.DE",
@@ -478,5 +478,5 @@
    ]
   }
  ],
- "rondes_vandaag": 43
+ "rondes_vandaag": 47
 }
