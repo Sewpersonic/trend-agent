@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-14T09:00:30+00:00",
+ "tijd": "2026-12-14T10:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,9 +7,9 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.5536,
    "actie": "boven de stop-loss",
-   "koers_t212": 294.78,
+   "koers_t212": 292.49,
    "koers_yahoo": 290.745,
-   "afstand_pct": 0.047
+   "afstand_pct": 0.0388
   },
   {
    "ticker": "OR.PA",
@@ -17,62 +17,62 @@
    "stop": 446.625,
    "actie": "boven de stop-loss",
    "koers_t212": 462.03,
-   "koers_yahoo": 462.1,
-   "afstand_pct": 0.0346
+   "koers_yahoo": 462.4,
+   "afstand_pct": 0.0353
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 169.8114,
    "actie": "boven de stop-loss",
-   "koers_t212": 173.0,
+   "koers_t212": 173.27,
    "koers_yahoo": 173.03,
-   "afstand_pct": 0.019
+   "afstand_pct": 0.0204
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
    "stop": 557.4058,
    "actie": "boven de stop-loss",
-   "koers_t212": 563.24,
+   "koers_t212": 563.38,
    "koers_yahoo": 560.75,
-   "afstand_pct": 0.0105
+   "afstand_pct": 0.0107
   },
   {
    "ticker": "KO",
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 94.71,
+   "koers_t212": 94.61,
    "koers_yahoo": 94.175,
-   "afstand_pct": 0.0246
+   "afstand_pct": 0.0235
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 50.7029,
    "actie": "boven de stop-loss",
-   "koers_t212": 53.44,
-   "koers_yahoo": 53.44,
-   "afstand_pct": 0.054
+   "koers_t212": 53.29,
+   "koers_yahoo": 53.32,
+   "afstand_pct": 0.0516
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 90.4715,
    "actie": "boven de stop-loss",
-   "koers_t212": 98.65,
-   "koers_yahoo": 98.33,
-   "afstand_pct": 0.0904
+   "koers_t212": 98.48,
+   "koers_yahoo": 98.52,
+   "afstand_pct": 0.089
   },
   {
    "ticker": "HEIA.AS",
    "t212": "HEIAa_EQ",
    "stop": 83.1257,
    "actie": "boven de stop-loss",
-   "koers_t212": 86.3,
-   "koers_yahoo": 86.2,
-   "afstand_pct": 0.0382
+   "koers_t212": 86.09,
+   "koers_yahoo": 86.1,
+   "afstand_pct": 0.0358
   }
  ],
  "verkocht": [],
@@ -478,5 +478,5 @@
    ]
   }
  ],
- "rondes_vandaag": 5
+ "rondes_vandaag": 9
 }
