@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-14T12:00:30+00:00",
+ "tijd": "2026-12-14T13:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,36 +7,36 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.5536,
    "actie": "boven de stop-loss",
-   "koers_t212": 292.0,
+   "koers_t212": 290.0,
    "koers_yahoo": 290.745,
-   "afstand_pct": 0.0371
+   "afstand_pct": 0.0326
   },
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 446.625,
    "actie": "boven de stop-loss",
-   "koers_t212": 463.32,
-   "koers_yahoo": 462.95,
-   "afstand_pct": 0.0374
+   "koers_t212": 462.48,
+   "koers_yahoo": 463.15,
+   "afstand_pct": 0.037
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 169.8114,
    "actie": "boven de stop-loss",
-   "koers_t212": 173.34,
+   "koers_t212": 173.72,
    "koers_yahoo": 173.03,
-   "afstand_pct": 0.0208
+   "afstand_pct": 0.023
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
    "stop": 557.4058,
    "actie": "boven de stop-loss",
-   "koers_t212": 562.86,
-   "koers_yahoo": 560.75,
-   "afstand_pct": 0.0098
+   "koers_t212": 562.52,
+   "koers_yahoo": 560.74,
+   "afstand_pct": 0.0092
   },
   {
    "ticker": "KO",
@@ -51,32 +51,33 @@
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 50.7029,
-   "actie": "bronnen verschillen 3.3%: niets gedaan",
-   "koers_t212": 55.02,
-   "koers_yahoo": 53.24
+   "actie": "boven de stop-loss",
+   "koers_t212": 56.1,
+   "koers_yahoo": 56.42,
+   "afstand_pct": 0.1128
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 90.4715,
    "actie": "boven de stop-loss",
-   "koers_t212": 98.58,
-   "koers_yahoo": 98.57,
-   "afstand_pct": 0.0896
+   "koers_t212": 98.46,
+   "koers_yahoo": 98.62,
+   "afstand_pct": 0.0901
   },
   {
    "ticker": "HEIA.AS",
    "t212": "HEIAa_EQ",
    "stop": 83.1257,
    "actie": "boven de stop-loss",
-   "koers_t212": 86.15,
-   "koers_yahoo": 86.18,
-   "afstand_pct": 0.0367
+   "koers_t212": 85.95,
+   "koers_yahoo": 85.96,
+   "afstand_pct": 0.0341
   }
  ],
  "verkocht": [],
  "log": [
-  "BAYN.DE: Trading 212 (55.02) en Yahoo (53.24) zijn het niet eens; voor de zekerheid niets gedaan."
+  "Alles boven de stop-loss. Dichtst bij: BRK-B (+0.9%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -477,5 +478,5 @@
    ]
   }
  ],
- "rondes_vandaag": 17
+ "rondes_vandaag": 19
 }
