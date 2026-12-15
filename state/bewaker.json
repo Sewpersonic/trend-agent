@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-15T15:00:30+00:00",
+ "tijd": "2026-12-15T15:15:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,52 +7,52 @@
    "t212": "ABBV_US_EQ",
    "stop": 281.5536,
    "actie": "boven de stop-loss",
-   "koers_t212": 284.24,
-   "koers_yahoo": 284.244,
-   "afstand_pct": 0.0096
+   "koers_t212": 283.43,
+   "koers_yahoo": 283.43,
+   "afstand_pct": 0.0067
   },
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 446.625,
    "actie": "boven de stop-loss",
-   "koers_t212": 461.06,
-   "koers_yahoo": 461.0,
-   "afstand_pct": 0.0323
+   "koers_t212": 459.77,
+   "koers_yahoo": 461.2,
+   "afstand_pct": 0.0326
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 169.8114,
    "actie": "boven de stop-loss",
-   "koers_t212": 172.38,
-   "koers_yahoo": 172.38,
-   "afstand_pct": 0.0151
+   "koers_t212": 172.22,
+   "koers_yahoo": 172.22,
+   "afstand_pct": 0.0142
   },
   {
    "ticker": "BRK-B",
    "t212": "BRK_B_US_EQ",
    "stop": 557.4058,
-   "actie": "boven de stop-loss",
-   "koers_t212": 557.95,
-   "koers_yahoo": 557.95,
-   "afstand_pct": 0.001
+   "actie": "verkocht (1 stuks): koers 556.03 onder de stop-loss 557.41",
+   "koers_t212": 556.03,
+   "koers_yahoo": 556.03,
+   "afstand_pct": -0.0025
   },
   {
    "ticker": "KO",
    "t212": "KO_US_EQ",
    "stop": 92.4394,
    "actie": "boven de stop-loss",
-   "koers_t212": 93.59,
-   "koers_yahoo": 93.59,
-   "afstand_pct": 0.0124
+   "koers_t212": 93.65,
+   "koers_yahoo": 93.675,
+   "afstand_pct": 0.0134
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 50.7029,
    "actie": "boven de stop-loss",
-   "koers_t212": 56.33,
+   "koers_t212": 56.29,
    "koers_yahoo": 56.36,
    "afstand_pct": 0.1116
   },
@@ -61,23 +61,51 @@
    "t212": "SANp_EQ",
    "stop": 90.4715,
    "actie": "boven de stop-loss",
-   "koers_t212": 98.48,
-   "koers_yahoo": 98.4,
-   "afstand_pct": 0.0885
+   "koers_t212": 98.41,
+   "koers_yahoo": 98.51,
+   "afstand_pct": 0.0889
   },
   {
    "ticker": "HEIA.AS",
    "t212": "HEIAa_EQ",
    "stop": 83.1257,
    "actie": "boven de stop-loss",
-   "koers_t212": 85.38,
-   "koers_yahoo": 85.38,
-   "afstand_pct": 0.0271
+   "koers_t212": 85.35,
+   "koers_yahoo": 85.4,
+   "afstand_pct": 0.0274
   }
  ],
- "verkocht": [],
+ "verkocht": [
+  {
+   "ticker": "BRK-B",
+   "t212": "BRK_B_US_EQ",
+   "aantal": 1.0,
+   "koers": 556.030029296875,
+   "stop": 557.405757359096,
+   "antwoord": {
+    "id": 59550992497,
+    "strategy": "QUANTITY",
+    "type": "MARKET",
+    "ticker": "BRK_B_US_EQ",
+    "quantity": -1.0,
+    "filledQuantity": 0,
+    "status": "NEW",
+    "currency": "EUR",
+    "extendedHours": false,
+    "initiatedFrom": "API",
+    "side": "SELL",
+    "createdAt": "2026-12-15T17:15:31.053+02:00",
+    "instrument": {
+     "ticker": "BRK_B_US_EQ",
+     "name": "Berkshire Hathaway (Class B)",
+     "isin": "US0846707026",
+     "currency": "USD"
+    }
+   }
+  }
+ ],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: BRK-B (+0.1%)."
+  "BRK-B: verkocht in het oefenaccount, koers 556.03 onder de stop-loss 557.41."
  ],
  "twelve_vandaag": 1,
  "geschiedenis": [
@@ -476,7 +504,43 @@
    "log": [
     "AI.PA: verkocht in het oefenaccount, koers 187.11 onder de stop-loss 187.58."
    ]
+  },
+  {
+   "tijd": "2026-12-15T15:15:30+00:00",
+   "status": "ok",
+   "verkocht": [
+    {
+     "ticker": "BRK-B",
+     "t212": "BRK_B_US_EQ",
+     "aantal": 1.0,
+     "koers": 556.030029296875,
+     "stop": 557.405757359096,
+     "antwoord": {
+      "id": 59550992497,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "BRK_B_US_EQ",
+      "quantity": -1.0,
+      "filledQuantity": 0,
+      "status": "NEW",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-15T17:15:31.053+02:00",
+      "instrument": {
+       "ticker": "BRK_B_US_EQ",
+       "name": "Berkshire Hathaway (Class B)",
+       "isin": "US0846707026",
+       "currency": "USD"
+      }
+     }
+    }
+   ],
+   "log": [
+    "BRK-B: verkocht in het oefenaccount, koers 556.03 onder de stop-loss 557.41."
+   ]
   }
  ],
- "rondes_vandaag": 29
+ "rondes_vandaag": 30
 }
