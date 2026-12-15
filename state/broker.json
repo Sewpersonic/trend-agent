@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-15T14:26:31+00:00",
+ "tijd": "2026-12-15T15:26:16+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -26,41 +26,20 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4962.79,
+  "totalValue": 4947.54,
   "cash": {
-   "availableToTrade": 905.16,
+   "availableToTrade": 1421.43,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 4057.63,
-   "totalCost": 3978.48,
-   "realizedProfitLoss": -98.47,
-   "unrealizedProfitLoss": 79.15
+   "currentValue": 3526.11,
+   "totalCost": 3459.11,
+   "realizedProfitLoss": -100.79,
+   "unrealizedProfitLoss": 67.0
   }
  },
  "posities": [
-  {
-   "instrument": {
-    "ticker": "BRK_B_US_EQ",
-    "name": "Berkshire Hathaway (Class B)",
-    "isin": "US0846707026",
-    "currency": "USD"
-   },
-   "createdAt": "2026-11-19T16:33:58.000+02:00",
-   "quantity": 1.0,
-   "quantityAvailableForTrading": 1.0,
-   "quantityInPies": 0,
-   "currentPrice": 562.07,
-   "averagePricePaid": 571.25,
-   "walletImpact": {
-    "currency": "EUR",
-    "totalCost": 519.37,
-    "currentValue": 523.26,
-    "unrealizedProfitLoss": 3.89,
-    "fxImpact": 12.44
-   }
-  },
   {
    "instrument": {
     "ticker": "HEIAa_EQ",
@@ -68,17 +47,17 @@
     "isin": "NL0000009165",
     "currency": "EUR"
    },
-   "createdAt": "2026-12-11T13:43:03.039+02:00",
+   "createdAt": "2026-12-11T13:43:03.000+02:00",
    "quantity": 9.0,
    "quantityAvailableForTrading": 9.0,
    "quantityInPies": 0,
-   "currentPrice": 85.26,
+   "currentPrice": 85.35,
    "averagePricePaid": 85.42,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 768.78,
-    "currentValue": 767.34,
-    "unrealizedProfitLoss": -1.44,
+    "currentValue": 768.15,
+    "unrealizedProfitLoss": -0.63,
     "fxImpact": null
    }
   },
@@ -93,14 +72,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 287.88,
+   "currentPrice": 284.34,
    "averagePricePaid": 293.84,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 263.19,
-    "currentValue": 268.0,
-    "unrealizedProfitLoss": 4.81,
-    "fxImpact": 10.36
+    "currentValue": 264.6,
+    "unrealizedProfitLoss": 1.41,
+    "fxImpact": 10.25
    }
   },
   {
@@ -114,13 +93,13 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 462.16,
+   "currentPrice": 460.08,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 462.16,
-    "unrealizedProfitLoss": 14.16,
+    "currentValue": 460.08,
+    "unrealizedProfitLoss": 12.08,
     "fxImpact": null
    }
   },
@@ -131,17 +110,17 @@
     "isin": "FR0000120578",
     "currency": "EUR"
    },
-   "createdAt": "2026-12-11T13:42:55.663+02:00",
+   "createdAt": "2026-12-11T13:42:55.000+02:00",
    "quantity": 3.5,
    "quantityAvailableForTrading": 3.5,
    "quantityInPies": 0,
-   "currentPrice": 98.93,
+   "currentPrice": 98.46,
    "averagePricePaid": 97.21142857,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 340.24,
-    "currentValue": 346.26,
-    "unrealizedProfitLoss": 6.02,
+    "currentValue": 344.61,
+    "unrealizedProfitLoss": 4.37,
     "fxImpact": null
    }
   },
@@ -156,13 +135,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 56.27,
+   "currentPrice": 56.33,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 393.89,
-    "unrealizedProfitLoss": 14.77,
+    "currentValue": 394.31,
+    "unrealizedProfitLoss": 15.19,
     "fxImpact": null
    }
   },
@@ -177,14 +156,14 @@
    "quantity": 4.0,
    "quantityAvailableForTrading": 4.0,
    "quantityInPies": 0,
-   "currentPrice": 173.1,
+   "currentPrice": 172.27,
    "averagePricePaid": 169.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 602.83,
-    "currentValue": 644.59,
-    "unrealizedProfitLoss": 41.76,
-    "fxImpact": 26.49
+    "currentValue": 641.24,
+    "unrealizedProfitLoss": 38.41,
+    "fxImpact": 26.24
    }
   },
   {
@@ -198,14 +177,14 @@
    "quantity": 7.5,
    "quantityAvailableForTrading": 7.5,
    "quantityInPies": 0,
-   "currentPrice": 93.4,
+   "currentPrice": 93.58,
    "averagePricePaid": 95.4,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 656.95,
-    "currentValue": 652.13,
-    "unrealizedProfitLoss": -4.82,
-    "fxImpact": 9.14
+    "currentValue": 653.12,
+    "unrealizedProfitLoss": -3.83,
+    "fxImpact": 8.87
    }
   }
  ],
@@ -222,7 +201,15 @@
   "HEIA.AS": "HEIAa_EQ"
  },
  "handmatig": {},
- "plan": [],
+ "plan": [
+  {
+   "ticker": "BRK_B_US_EQ",
+   "yahoo": "BRK-B",
+   "actie": "koop",
+   "quantity": 1.0,
+   "waarde_eur": 530.97
+  }
+ ],
  "geschiedenis": [
   {
    "tijd": "2026-10-15T16:30:57+00:00",
