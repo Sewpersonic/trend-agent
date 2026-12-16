@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-16T14:26:26+00:00",
+ "tijd": "2026-12-16T15:26:23+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -29,17 +29,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4891.65,
+  "totalValue": 4870.73,
   "cash": {
-   "availableToTrade": 407.79,
+   "availableToTrade": 1625.58,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 4483.86,
-   "totalCost": 4461.98,
-   "realizedProfitLoss": -107.74,
-   "unrealizedProfitLoss": 21.88
+   "currentValue": 3245.15,
+   "totalCost": 3250.06,
+   "realizedProfitLoss": -100.04,
+   "unrealizedProfitLoss": -4.91
   }
  },
  "posities": [
@@ -54,13 +54,13 @@
    "quantity": 9.0,
    "quantityAvailableForTrading": 9.0,
    "quantityInPies": 0,
-   "currentPrice": 84.55,
+   "currentPrice": 84.37,
    "averagePricePaid": 85.42,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 768.78,
-    "currentValue": 760.95,
-    "unrealizedProfitLoss": -7.83,
+    "currentValue": 759.33,
+    "unrealizedProfitLoss": -9.45,
     "fxImpact": null
    }
   },
@@ -75,13 +75,13 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 454.97,
+   "currentPrice": 455.12,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 454.97,
-    "unrealizedProfitLoss": 6.97,
+    "currentValue": 455.12,
+    "unrealizedProfitLoss": 7.12,
     "fxImpact": null
    }
   },
@@ -96,13 +96,13 @@
    "quantity": 3.5,
    "quantityAvailableForTrading": 3.5,
    "quantityInPies": 0,
-   "currentPrice": 97.85,
+   "currentPrice": 97.62,
    "averagePricePaid": 97.21142857,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 340.24,
-    "currentValue": 342.48,
-    "unrealizedProfitLoss": 2.24,
+    "currentValue": 341.67,
+    "unrealizedProfitLoss": 1.43,
     "fxImpact": null
    }
   },
@@ -117,13 +117,13 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 115.57,
+   "currentPrice": 115.78,
    "averagePricePaid": 116.6,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 583.0,
-    "currentValue": 577.85,
-    "unrealizedProfitLoss": -5.15,
+    "currentValue": 578.9,
+    "unrealizedProfitLoss": -4.1,
     "fxImpact": null
    }
   },
@@ -138,35 +138,14 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 55.66,
+   "currentPrice": 55.27,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 389.62,
-    "unrealizedProfitLoss": 10.5,
+    "currentValue": 386.89,
+    "unrealizedProfitLoss": 7.77,
     "fxImpact": null
-   }
-  },
-  {
-   "instrument": {
-    "ticker": "PG_US_EQ",
-    "name": "Procter & Gamble",
-    "isin": "US7427181091",
-    "currency": "USD"
-   },
-   "createdAt": "2026-11-05T16:35:11.000+02:00",
-   "quantity": 4.0,
-   "quantityAvailableForTrading": 4.0,
-   "quantityInPies": 0,
-   "currentPrice": 171.3,
-   "averagePricePaid": 169.0,
-   "walletImpact": {
-    "currency": "EUR",
-    "totalCost": 602.83,
-    "currentValue": 640.15,
-    "unrealizedProfitLoss": 37.32,
-    "fxImpact": 28.72
    }
   },
   {
@@ -180,35 +159,14 @@
    "quantity": 12.0,
    "quantityAvailableForTrading": 12.0,
    "quantityInPies": 0,
-   "currentPrice": 60.41,
+   "currentPrice": 60.27,
    "averagePricePaid": 60.91,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 730.92,
-    "currentValue": 724.92,
-    "unrealizedProfitLoss": -6.0,
+    "currentValue": 723.24,
+    "unrealizedProfitLoss": -7.68,
     "fxImpact": null
-   }
-  },
-  {
-   "instrument": {
-    "ticker": "DIS_US_EQ",
-    "name": "Walt Disney",
-    "isin": "US2546871060",
-    "currency": "USD"
-   },
-   "createdAt": "2026-12-15T18:09:49.694+02:00",
-   "quantity": 5.0,
-   "quantityAvailableForTrading": 5.0,
-   "quantityInPies": 0,
-   "currentPrice": 126.93,
-   "averagePricePaid": 130.92,
-   "walletImpact": {
-    "currency": "EUR",
-    "totalCost": 609.09,
-    "currentValue": 592.92,
-    "unrealizedProfitLoss": -16.17,
-    "fxImpact": 2.47
    }
   }
  ],
@@ -225,7 +183,22 @@
   "DSFIR.AS": "DSMa_EQ"
  },
  "handmatig": {},
- "plan": [],
+ "plan": [
+  {
+   "ticker": "PG_US_EQ",
+   "yahoo": "PG",
+   "actie": "koop",
+   "quantity": 4.0,
+   "waarde_eur": 629.41
+  },
+  {
+   "ticker": "DIS_US_EQ",
+   "yahoo": "DIS",
+   "actie": "koop",
+   "quantity": 5.0,
+   "waarde_eur": 615.22
+  }
+ ],
  "geschiedenis": [
   {
    "tijd": "2026-10-15T16:30:57+00:00",
