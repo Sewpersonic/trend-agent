@@ -1,5 +1,5 @@
 {
-  "cash_eur": 939.77,
+  "cash_eur": 803.72,
   "positions": {
     "OR.PA": {
       "ticker": "OR.PA",
@@ -11,7 +11,7 @@
       "opened": "2026-11-04",
       "entry_fx": 1.0,
       "risk_eur": 37.16,
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "entry_reason": "trend OK: 3m +15.6%, 1m +19.4%, volume x1.18",
       "entry_context": {
         "rsi14": 74.0,
@@ -36,12 +36,12 @@
       "currency": "USD",
       "qty": 8,
       "entry_price": 167.40366732788084,
-      "stop": 169.9550018310547,
+      "stop": 170.39964403424943,
       "highest_close": 177.0800018310547,
       "opened": "2026-11-04",
       "entry_fx": 0.8886000077116586,
       "risk_eur": 49.9,
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "entry_reason": "trend OK: 3m +14.6%, 1m +13.5%, volume x1.13",
       "entry_context": {
         "rsi14": 69.8,
@@ -61,47 +61,17 @@
       },
       "version": "trend-1.1-081d85"
     },
-    "BRK-B": {
-      "ticker": "BRK-B",
-      "currency": "USD",
-      "qty": 2,
-      "entry_price": 574.907305114746,
-      "stop": 558.1471906389509,
-      "highest_close": 581.9500122070312,
-      "opened": "2026-11-18",
-      "entry_fx": 0.9123999633239188,
-      "risk_eur": 44.5,
-      "last_checked": "2026-12-14",
-      "entry_reason": "trend OK: 3m +15.7%, 1m +6.4%, volume x1.10",
-      "entry_context": {
-        "rsi14": 60.7,
-        "macd_hist_pct": -0.002,
-        "ema20_afstand_pct": 1.21,
-        "atr_pct": 2.07,
-        "vol20_jaar": 0.218,
-        "afstand_sma200_pct": 14.49,
-        "score": 0.13532,
-        "rend_1m": 0.0645,
-        "rend_3m": 0.1565,
-        "volume_rel": 1.1,
-        "atr14": 11.9186,
-        "beweeglijkheid_regime": "hoog",
-        "trend_regime": "stijgend",
-        "regime": "stijgend-hoog"
-      },
-      "version": "trend-1.1-eaf4f8"
-    },
     "BAYN.DE": {
       "ticker": "BAYN.DE",
       "currency": "EUR",
       "qty": 14,
       "entry_price": 52.60629183197021,
-      "stop": 50.702855518886025,
-      "highest_close": 55.939998626708984,
+      "stop": 51.697142464774,
+      "highest_close": 56.47999954223633,
       "opened": "2026-11-30",
       "entry_fx": 1.0,
       "risk_eur": 48.36,
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "entry_reason": "trend OK: 3m +6.9%, 1m +4.0%, volume x1.26",
       "entry_context": {
         "rsi14": 51.1,
@@ -126,12 +96,12 @@
       "currency": "EUR",
       "qty": 7,
       "entry_price": 97.34865305328368,
-      "stop": 90.47150810350689,
-      "highest_close": 98.33000183105469,
+      "stop": 90.78928320748466,
+      "highest_close": 98.72000122070312,
       "opened": "2026-12-10",
       "entry_fx": 1.0,
       "risk_eur": 49.14,
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "entry_reason": "trend OK: 3m +29.0%, 1m +12.3%, volume x1.17",
       "entry_context": {
         "rsi14": 65.9,
@@ -161,7 +131,7 @@
       "opened": "2026-12-10",
       "entry_fx": 1.0,
       "risk_eur": 48.83,
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "entry_reason": "trend OK: 3m +19.0%, 1m +2.9%, volume x1.05",
       "entry_context": {
         "rsi14": 59.1,
@@ -191,7 +161,7 @@
       "opened": "2026-12-14",
       "entry_fx": 0.9302000239740903,
       "risk_eur": 46.61,
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "entry_reason": "trend OK: 3m +24.2%, 1m +11.8%, volume x1.34",
       "entry_context": {
         "rsi14": 70.2,
@@ -221,7 +191,7 @@
       "opened": "2026-12-14",
       "entry_fx": 1.0,
       "risk_eur": 49.34,
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-15",
       "entry_reason": "trend OK: 3m +14.6%, 1m +2.8%, volume x1.08",
       "entry_context": {
         "rsi14": 60.9,
@@ -235,6 +205,36 @@
         "rend_3m": 0.1463,
         "volume_rel": 1.08,
         "atr14": 1.0071,
+        "beweeglijkheid_regime": "hoog",
+        "trend_regime": "stijgend",
+        "regime": "stijgend-hoog"
+      },
+      "version": "trend-1.1-eaf4f8"
+    },
+    "DSFIR.AS": {
+      "ticker": "DSFIR.AS",
+      "currency": "EUR",
+      "qty": 10,
+      "entry_price": 117.45870152664185,
+      "stop": 112.64798680496216,
+      "highest_close": 117.45870152664185,
+      "opened": "2026-12-15",
+      "entry_fx": 1.0,
+      "risk_eur": 49.11,
+      "last_checked": "2026-12-15",
+      "entry_reason": "trend OK: 3m +27.1%, 1m +12.7%, volume x0.90",
+      "entry_context": {
+        "rsi14": 73.3,
+        "macd_hist_pct": 0.588,
+        "ema20_afstand_pct": 4.39,
+        "atr_pct": 2.05,
+        "vol20_jaar": 0.138,
+        "afstand_sma200_pct": 38.39,
+        "score": 0.130897,
+        "rend_1m": 0.1272,
+        "rend_3m": 0.2711,
+        "volume_rel": 0.9,
+        "atr14": 2.4054,
         "beweeglijkheid_regime": "hoog",
         "trend_regime": "stijgend",
         "regime": "stijgend-hoog"
@@ -1587,6 +1587,90 @@
       },
       "r_multiple": null,
       "hold_days": null
+    },
+    {
+      "day": "2026-12-15",
+      "ticker": "BRK-B",
+      "side": "SELL",
+      "qty": 2,
+      "price": 557.8681,
+      "fx": 0.9326000701956373,
+      "value_eur": 1040.54,
+      "costs_eur": 1.0,
+      "reason": "stop-loss geraakt",
+      "pnl_eur": -10.56,
+      "strategy": "trend",
+      "version": "trend-1.1-eaf4f8",
+      "regime": "stijgend-hoog",
+      "context": {
+        "instap": {
+          "rsi14": 60.7,
+          "macd_hist_pct": -0.002,
+          "ema20_afstand_pct": 1.21,
+          "atr_pct": 2.07,
+          "vol20_jaar": 0.218,
+          "afstand_sma200_pct": 14.49,
+          "score": 0.13532,
+          "rend_1m": 0.0645,
+          "rend_3m": 0.1565,
+          "volume_rel": 1.1,
+          "atr14": 11.9186,
+          "beweeglijkheid_regime": "hoog",
+          "trend_regime": "stijgend",
+          "regime": "stijgend-hoog"
+        },
+        "instap_reden": "trend OK: 3m +15.7%, 1m +6.4%, volume x1.10",
+        "uitstap": {
+          "rsi14": 37.9,
+          "macd_hist_pct": -0.716,
+          "ema20_afstand_pct": -2.6,
+          "atr_pct": 1.45,
+          "vol20_jaar": 0.134,
+          "afstand_sma200_pct": 9.02,
+          "score": 0.0,
+          "rend_1m": -0.0651,
+          "rend_3m": 0.0664,
+          "volume_rel": 0.96,
+          "atr14": 8.0174,
+          "beweeglijkheid_regime": "hoog",
+          "trend_regime": "stijgend"
+        },
+        "risico_bij_instap_eur": 44.5
+      },
+      "r_multiple": -0.237,
+      "hold_days": 27
+    },
+    {
+      "day": "2026-12-15",
+      "ticker": "DSFIR.AS",
+      "side": "BUY",
+      "qty": 10,
+      "price": 117.4587,
+      "fx": 1.0,
+      "value_eur": 1174.59,
+      "costs_eur": 1.0,
+      "reason": "trend OK: 3m +27.1%, 1m +12.7%, volume x0.90",
+      "pnl_eur": null,
+      "strategy": "trend",
+      "version": "trend-1.1-eaf4f8",
+      "regime": "stijgend-hoog",
+      "context": {
+        "rsi14": 73.3,
+        "macd_hist_pct": 0.588,
+        "ema20_afstand_pct": 4.39,
+        "atr_pct": 2.05,
+        "vol20_jaar": 0.138,
+        "afstand_sma200_pct": 38.39,
+        "score": 0.130897,
+        "rend_1m": 0.1272,
+        "rend_3m": 0.2711,
+        "volume_rel": 0.9,
+        "atr14": 2.4054,
+        "beweeglijkheid_regime": "hoog",
+        "trend_regime": "stijgend"
+      },
+      "r_multiple": null,
+      "hold_days": null
     }
   ],
   "equity_history": [
@@ -1817,8 +1901,13 @@
       "day": "2026-12-14",
       "equity": 9916.37,
       "bench": 126.28
+    },
+    {
+      "day": "2026-12-15",
+      "equity": 9870.52,
+      "bench": 124.32
     }
   ],
-  "consecutive_losses": 1,
+  "consecutive_losses": 2,
   "peak_from_index": 35
 }
