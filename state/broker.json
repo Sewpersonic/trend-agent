@@ -1,37 +1,8 @@
 {
- "tijd": "2026-12-16T09:58:55+00:00",
- "status": "ok",
- "reden": "",
- "orders": [
-  {
-   "ticker": "DSMa_EQ",
-   "yahoo": "DSFIR.AS",
-   "actie": "koop",
-   "quantity": 5.0,
-   "waarde_eur": 587.29,
-   "uitkomst": "geplaatst",
-   "antwoord": {
-    "id": 59600527946,
-    "strategy": "QUANTITY",
-    "type": "MARKET",
-    "ticker": "DSMa_EQ",
-    "quantity": 5.0,
-    "filledQuantity": 0,
-    "status": "NEW",
-    "currency": "EUR",
-    "extendedHours": false,
-    "initiatedFrom": "API",
-    "side": "BUY",
-    "createdAt": "2026-12-16T11:58:56.959+02:00",
-    "instrument": {
-     "ticker": "DSMa_EQ",
-     "name": "DSM-Firmenich",
-     "isin": "CH1216478797",
-     "currency": "EUR"
-    }
-   }
-  }
- ],
+ "tijd": "2026-12-16T10:26:22+00:00",
+ "status": "alleen kijken",
+ "reden": "Alleen gecontroleerd: geen orders geplaatst.",
+ "orders": [],
  "niet_gekoppeld": [],
  "managed": [
   "ABBV_US_EQ",
@@ -58,17 +29,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4908.17,
+  "totalValue": 4916.14,
   "cash": {
-   "availableToTrade": 990.79,
+   "availableToTrade": 407.79,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3917.38,
-   "totalCost": 3878.98,
+   "currentValue": 4508.35,
+   "totalCost": 4461.98,
    "realizedProfitLoss": -107.74,
-   "unrealizedProfitLoss": 38.4
+   "unrealizedProfitLoss": 46.37
   }
  },
  "posities": [
@@ -83,13 +54,13 @@
    "quantity": 9.0,
    "quantityAvailableForTrading": 9.0,
    "quantityInPies": 0,
-   "currentPrice": 84.82,
+   "currentPrice": 84.92,
    "averagePricePaid": 85.42,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 768.78,
-    "currentValue": 763.38,
-    "unrealizedProfitLoss": -5.4,
+    "currentValue": 764.28,
+    "unrealizedProfitLoss": -4.5,
     "fxImpact": null
    }
   },
@@ -104,13 +75,13 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 456.94,
+   "currentPrice": 457.02,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 456.94,
-    "unrealizedProfitLoss": 8.94,
+    "currentValue": 457.02,
+    "unrealizedProfitLoss": 9.02,
     "fxImpact": null
    }
   },
@@ -125,13 +96,34 @@
    "quantity": 3.5,
    "quantityAvailableForTrading": 3.5,
    "quantityInPies": 0,
-   "currentPrice": 98.27,
+   "currentPrice": 98.3,
    "averagePricePaid": 97.21142857,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 340.24,
-    "currentValue": 343.95,
-    "unrealizedProfitLoss": 3.71,
+    "currentValue": 344.05,
+    "unrealizedProfitLoss": 3.81,
+    "fxImpact": null
+   }
+  },
+  {
+   "instrument": {
+    "ticker": "DSMa_EQ",
+    "name": "DSM-Firmenich",
+    "isin": "CH1216478797",
+    "currency": "EUR"
+   },
+   "createdAt": "2026-12-16T11:58:59.091+02:00",
+   "quantity": 5.0,
+   "quantityAvailableForTrading": 5.0,
+   "quantityInPies": 0,
+   "currentPrice": 116.62,
+   "averagePricePaid": 116.6,
+   "walletImpact": {
+    "currency": "EUR",
+    "totalCost": 583.0,
+    "currentValue": 583.1,
+    "unrealizedProfitLoss": 0.1,
     "fxImpact": null
    }
   },
@@ -146,13 +138,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 55.61,
+   "currentPrice": 55.8,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 389.27,
-    "unrealizedProfitLoss": 10.15,
+    "currentValue": 390.6,
+    "unrealizedProfitLoss": 11.48,
     "fxImpact": null
    }
   },
@@ -167,14 +159,14 @@
    "quantity": 4.0,
    "quantityAvailableForTrading": 4.0,
    "quantityInPies": 0,
-   "currentPrice": 172.11,
+   "currentPrice": 172.81,
    "averagePricePaid": 169.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 602.83,
-    "currentValue": 642.14,
-    "unrealizedProfitLoss": 39.31,
-    "fxImpact": 27.71
+    "currentValue": 644.87,
+    "unrealizedProfitLoss": 42.04,
+    "fxImpact": 27.82
    }
   },
   {
@@ -188,13 +180,13 @@
    "quantity": 12.0,
    "quantityAvailableForTrading": 12.0,
    "quantityInPies": 0,
-   "currentPrice": 60.64,
+   "currentPrice": 60.73,
    "averagePricePaid": 60.91,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 730.92,
-    "currentValue": 727.68,
-    "unrealizedProfitLoss": -3.24,
+    "currentValue": 728.76,
+    "unrealizedProfitLoss": -2.16,
     "fxImpact": null
    }
   },
@@ -209,14 +201,14 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 127.37,
+   "currentPrice": 127.7,
    "averagePricePaid": 130.92,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 609.09,
-    "currentValue": 594.02,
-    "unrealizedProfitLoss": -15.07,
-    "fxImpact": 1.49
+    "currentValue": 595.67,
+    "unrealizedProfitLoss": -13.42,
+    "fxImpact": 1.6
    }
   }
  ],
@@ -233,15 +225,7 @@
   "DSFIR.AS": "DSMa_EQ"
  },
  "handmatig": {},
- "plan": [
-  {
-   "ticker": "DSMa_EQ",
-   "yahoo": "DSFIR.AS",
-   "actie": "koop",
-   "quantity": 5.0,
-   "waarde_eur": 587.29
-  }
- ],
+ "plan": [],
  "geschiedenis": [
   {
    "tijd": "2026-10-15T16:30:57+00:00",
