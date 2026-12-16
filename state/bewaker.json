@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-16T14:30:30+00:00",
+ "tijd": "2026-12-16T15:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,133 +7,71 @@
    "t212": "ORp_EQ",
    "stop": 446.625,
    "actie": "boven de stop-loss",
-   "koers_t212": 453.97,
-   "koers_yahoo": 455.35,
-   "afstand_pct": 0.0195
+   "koers_t212": 455.24,
+   "koers_yahoo": 455.55,
+   "afstand_pct": 0.02
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 170.3996,
-   "actie": "verkocht (4 stuks): koers 170.36 onder de stop-loss 170.40",
-   "koers_t212": 170.08,
-   "koers_yahoo": 170.36,
-   "afstand_pct": -0.0002
+   "actie": "niet in het oefenaccount"
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 51.6971,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.61,
-   "koers_yahoo": 55.52,
-   "afstand_pct": 0.0757
+   "koers_t212": 55.27,
+   "koers_yahoo": 55.34,
+   "afstand_pct": 0.0705
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 90.7893,
    "actie": "boven de stop-loss",
-   "koers_t212": 97.72,
-   "koers_yahoo": 97.9,
-   "afstand_pct": 0.0783
+   "koers_t212": 97.67,
+   "koers_yahoo": 97.6,
+   "afstand_pct": 0.0758
   },
   {
    "ticker": "HEIA.AS",
    "t212": "HEIAa_EQ",
    "stop": 83.1257,
    "actie": "boven de stop-loss",
-   "koers_t212": 84.31,
-   "koers_yahoo": 84.44,
-   "afstand_pct": 0.0158
+   "koers_t212": 84.45,
+   "koers_yahoo": 84.42,
+   "afstand_pct": 0.0159
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
    "stop": 127.3733,
-   "actie": "verkocht (5 stuks): koers 125.67 onder de stop-loss 127.37",
-   "koers_t212": 125.58,
-   "koers_yahoo": 125.67,
-   "afstand_pct": -0.0134
+   "actie": "niet in het oefenaccount"
   },
   {
    "ticker": "UNA.AS",
    "t212": "UNIAa_EQ",
    "stop": 59.5865,
    "actie": "boven de stop-loss",
-   "koers_t212": 60.21,
-   "koers_yahoo": 60.39,
-   "afstand_pct": 0.0135
+   "koers_t212": 60.4,
+   "koers_yahoo": 60.45,
+   "afstand_pct": 0.0145
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
    "stop": 112.648,
    "actie": "boven de stop-loss",
-   "koers_t212": 115.37,
-   "koers_yahoo": 115.75,
-   "afstand_pct": 0.0275
+   "koers_t212": 115.07,
+   "koers_yahoo": 115.35,
+   "afstand_pct": 0.024
   }
  ],
- "verkocht": [
-  {
-   "ticker": "PG",
-   "t212": "PG_US_EQ",
-   "aantal": 4.0,
-   "koers": 170.36000061035156,
-   "stop": 170.39964403424943,
-   "antwoord": {
-    "id": 59600546872,
-    "strategy": "QUANTITY",
-    "type": "MARKET",
-    "ticker": "PG_US_EQ",
-    "quantity": -4.0,
-    "filledQuantity": 0,
-    "status": "NEW",
-    "currency": "EUR",
-    "extendedHours": false,
-    "initiatedFrom": "API",
-    "side": "SELL",
-    "createdAt": "2026-12-16T16:30:30.926+02:00",
-    "instrument": {
-     "ticker": "PG_US_EQ",
-     "name": "Procter & Gamble",
-     "isin": "US7427181091",
-     "currency": "USD"
-    }
-   }
-  },
-  {
-   "ticker": "DIS",
-   "t212": "DIS_US_EQ",
-   "aantal": 5.0,
-   "koers": 125.66999816894531,
-   "stop": 127.37325025830951,
-   "antwoord": {
-    "id": 59600546934,
-    "strategy": "QUANTITY",
-    "type": "MARKET",
-    "ticker": "DIS_US_EQ",
-    "quantity": -5.0,
-    "filledQuantity": 0,
-    "status": "NEW",
-    "currency": "EUR",
-    "extendedHours": false,
-    "initiatedFrom": "API",
-    "side": "SELL",
-    "createdAt": "2026-12-16T16:30:31.468+02:00",
-    "instrument": {
-     "ticker": "DIS_US_EQ",
-     "name": "Walt Disney",
-     "isin": "US2546871060",
-     "currency": "USD"
-    }
-   }
-  }
- ],
+ "verkocht": [],
  "log": [
-  "PG: verkocht in het oefenaccount, koers 170.36 onder de stop-loss 170.40.",
-  "DIS: verkocht in het oefenaccount, koers 125.67 onder de stop-loss 127.37."
+  "Alles boven de stop-loss. Dichtst bij: UNA.AS (+1.5%)."
  ],
  "twelve_vandaag": 6,
  "geschiedenis": [
@@ -670,5 +608,5 @@
    ]
   }
  ],
- "rondes_vandaag": 25
+ "rondes_vandaag": 27
 }
