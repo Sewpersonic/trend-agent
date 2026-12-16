@@ -1,23 +1,24 @@
 {
- "tijd": "2026-12-16T08:00:30+00:00",
+ "tijd": "2026-12-16T09:00:30+00:00",
  "status": "ok",
  "posities": [
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 446.625,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 454.95,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 457.16,
+   "koers_yahoo": 456.5,
+   "afstand_pct": 0.0236
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 169.955,
    "actie": "boven de stop-loss",
-   "koers_t212": 172.49,
+   "koers_t212": 172.88,
    "koers_yahoo": 171.86,
-   "afstand_pct": 0.0149
+   "afstand_pct": 0.0172
   },
   {
    "ticker": "BRK-B",
@@ -29,32 +30,35 @@
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 50.7029,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 56.15,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 56.11,
+   "koers_yahoo": 56.2,
+   "afstand_pct": 0.1084
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 90.4715,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 98.57,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 98.61,
+   "koers_yahoo": 98.77,
+   "afstand_pct": 0.0917
   },
   {
    "ticker": "HEIA.AS",
    "t212": "HEIAa_EQ",
    "stop": 83.1257,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 84.65,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 84.87,
+   "koers_yahoo": 84.96,
+   "afstand_pct": 0.0221
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
    "stop": 127.3733,
    "actie": "boven de stop-loss",
-   "koers_t212": 128.67,
+   "koers_t212": 128.91,
    "koers_yahoo": 129.72,
    "afstand_pct": 0.0184
   },
@@ -62,14 +66,15 @@
    "ticker": "UNA.AS",
    "t212": "UNIAa_EQ",
    "stop": 59.5865,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 60.1,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 60.49,
+   "koers_yahoo": 60.4,
+   "afstand_pct": 0.0152
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: PG (+1.5%)."
+  "Alles boven de stop-loss. Dichtst bij: UNA.AS (+1.5%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -542,5 +547,5 @@
    ]
   }
  ],
- "rondes_vandaag": 1
+ "rondes_vandaag": 5
 }
