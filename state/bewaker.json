@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-16T15:00:30+00:00",
+ "tijd": "2026-12-16T16:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,9 +7,9 @@
    "t212": "ORp_EQ",
    "stop": 446.625,
    "actie": "boven de stop-loss",
-   "koers_t212": 455.24,
-   "koers_yahoo": 455.55,
-   "afstand_pct": 0.02
+   "koers_t212": 454.47,
+   "koers_yahoo": 454.75,
+   "afstand_pct": 0.0182
   },
   {
    "ticker": "PG",
@@ -22,27 +22,27 @@
    "t212": "BAYNd_EQ",
    "stop": 51.6971,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.27,
-   "koers_yahoo": 55.34,
-   "afstand_pct": 0.0705
+   "koers_t212": 55.2,
+   "koers_yahoo": 55.28,
+   "afstand_pct": 0.0693
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 90.7893,
    "actie": "boven de stop-loss",
-   "koers_t212": 97.67,
-   "koers_yahoo": 97.6,
-   "afstand_pct": 0.0758
+   "koers_t212": 97.7,
+   "koers_yahoo": 97.8,
+   "afstand_pct": 0.0772
   },
   {
    "ticker": "HEIA.AS",
    "t212": "HEIAa_EQ",
    "stop": 83.1257,
    "actie": "boven de stop-loss",
-   "koers_t212": 84.45,
-   "koers_yahoo": 84.42,
-   "afstand_pct": 0.0159
+   "koers_t212": 84.41,
+   "koers_yahoo": 84.54,
+   "afstand_pct": 0.017
   },
   {
    "ticker": "DIS",
@@ -55,23 +55,23 @@
    "t212": "UNIAa_EQ",
    "stop": 59.5865,
    "actie": "boven de stop-loss",
-   "koers_t212": 60.4,
-   "koers_yahoo": 60.45,
-   "afstand_pct": 0.0145
+   "koers_t212": 60.5,
+   "koers_yahoo": 60.54,
+   "afstand_pct": 0.016
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
    "stop": 112.648,
    "actie": "boven de stop-loss",
-   "koers_t212": 115.07,
-   "koers_yahoo": 115.35,
-   "afstand_pct": 0.024
+   "koers_t212": 115.74,
+   "koers_yahoo": 115.8,
+   "afstand_pct": 0.028
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: UNA.AS (+1.5%)."
+  "Alles boven de stop-loss. Dichtst bij: UNA.AS (+1.6%)."
  ],
  "twelve_vandaag": 6,
  "geschiedenis": [
@@ -608,5 +608,5 @@
    ]
   }
  ],
- "rondes_vandaag": 27
+ "rondes_vandaag": 31
 }
