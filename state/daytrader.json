@@ -1092,62 +1092,56 @@
   }
  ],
  "vandaag": {
-  "dag": "2026-12-15",
+  "dag": "2026-12-16",
   "begin": 9761.07,
   "realized": 0.0,
-  "klaar": true,
-  "prev": "2026-12-15T15:45:00",
+  "klaar": false,
+  "prev": "2026-12-16T10:00:00",
   "traded": [],
   "notities": [],
   "trades": [],
   "open": {}
  },
  "gem_vol": {
-  "AAPL": 4577494.1,
-  "MSFT": 3523955.4,
-  "NVDA": 60261945.5,
-  "AMZN": 6263741.8,
-  "GOOGL": 5753893.8,
-  "META": 2762704.1,
-  "AVGO": 5125416.5,
-  "TSLA": 8766166.7,
-  "AMD": 4773883.5,
-  "MU": 8856112.2,
-  "ORCL": 6493421.7,
-  "CRM": 1525354.5,
-  "NFLX": 4811944.5,
-  "PLTR": 2979355.1,
-  "CRWD": 2160499.5,
-  "PANW": 1673381.6,
-  "ANET": 827206.6,
-  "JPM": 567021.3,
-  "V": 595292.7,
-  "LLY": 372564.2,
-  "COST": 238913.6,
-  "XOM": 1238288.1,
-  "SPY": 6006658.5,
-  "QQQ": 8057364.9,
-  "SMH": 1360266.6,
-  "XLE": 6018512.6,
-  "GLD": 1606469.4
+  "AAPL": 4737415.4,
+  "MSFT": 3384568.1,
+  "NVDA": 58883556.6,
+  "AMZN": 5818943.8,
+  "GOOGL": 5429430.5,
+  "META": 2838575.5,
+  "AVGO": 5188877.3,
+  "TSLA": 8994816.8,
+  "AMD": 4661584.7,
+  "MU": 8976093.1,
+  "ORCL": 9199092.4,
+  "CRM": 1543541.1,
+  "NFLX": 4859712.6,
+  "PLTR": 2661340.3,
+  "CRWD": 2165179.4,
+  "PANW": 1615877.4,
+  "ANET": 863154.4,
+  "JPM": 655713.8,
+  "V": 591639.4,
+  "LLY": 376604.5,
+  "COST": 228002.1,
+  "XOM": 1181151.5,
+  "SPY": 6066737.7,
+  "QQQ": 7887118.8,
+  "SMH": 1311109.2,
+  "XLE": 5945657.6,
+  "GLD": 1651299.7
  },
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-15T21:26:24+00:00",
-  "ny": "2026-12-15 16:26",
-  "status": "klaar voor vandaag",
-  "log": []
+  "tijd": "2026-12-16T15:01:30+00:00",
+  "ny": "2026-12-16 10:01",
+  "status": "ok",
+  "log": [
+   "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: markt staat onder de opening (27x)."
+  ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-11T18:46:30+00:00",
-   "ny": "2026-12-11 13:46",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-11T19:01:30+00:00",
    "ny": "2026-12-11 14:01",
@@ -1615,202 +1609,210 @@
    "ny": "2026-12-15 16:26",
    "status": "klaar voor vandaag",
    "log": []
+  },
+  {
+   "tijd": "2026-12-16T15:01:30+00:00",
+   "ny": "2026-12-16 10:01",
+   "status": "ok",
+   "log": [
+    "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: markt staat onder de opening (27x)."
+   ]
   }
  ],
  "dagcontext": {
   "AAPL": {
    "dagtrend": "zijwaarts",
-   "plek": "midden in het bereik",
+   "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 332.6700134277344
+   "vorig_slot": 327.67999267578125
   },
   "MSFT": {
    "dagtrend": "zijwaarts",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 428.19000244140625
+   "vorig_slot": 422.2799987792969
   },
   "NVDA": {
    "dagtrend": "dalend",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 123.62000274658203
+   "vorig_slot": 119.22000122070312
   },
   "AMZN": {
    "dagtrend": "zijwaarts",
    "plek": "midden in het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 253.27999877929688
+   "vorig_slot": 250.8699951171875
   },
   "GOOGL": {
    "dagtrend": "dalend",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 266.5899963378906
+   "vorig_slot": 262.57000732421875
   },
   "META": {
    "dagtrend": "stijgend",
    "plek": "midden in het bereik",
    "terugval": false,
    "boven_sma50": true,
-   "vorig_slot": 659.1400146484375
+   "vorig_slot": 657.719970703125
   },
   "AVGO": {
    "dagtrend": "zijwaarts",
    "plek": "midden in het bereik",
    "terugval": false,
    "boven_sma50": true,
-   "vorig_slot": 348.1199951171875
+   "vorig_slot": 349.95001220703125
   },
   "TSLA": {
    "dagtrend": "zijwaarts",
    "plek": "midden in het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 362.57000732421875
+   "vorig_slot": 366.17999267578125
   },
   "AMD": {
    "dagtrend": "zijwaarts",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 408.5
+   "vorig_slot": 415.7900085449219
   },
   "MU": {
    "dagtrend": "zijwaarts",
    "plek": "midden in het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 739.6500244140625
+   "vorig_slot": 743.260009765625
   },
   "ORCL": {
    "dagtrend": "dalend",
-   "plek": "onderaan het bereik",
+   "plek": "midden in het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 98.5999984741211
+   "vorig_slot": 108.31999969482422
   },
   "CRM": {
    "dagtrend": "zijwaarts",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 164.5
+   "vorig_slot": 161.10000610351562
   },
   "NFLX": {
    "dagtrend": "dalend",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 59.40999984741211
+   "vorig_slot": 58.56999969482422
   },
   "PLTR": {
    "dagtrend": "zijwaarts",
    "plek": "midden in het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 175.88999938964844
+   "vorig_slot": 177.9600067138672
   },
   "CRWD": {
    "dagtrend": "zijwaarts",
    "plek": "midden in het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 227.33999633789062
+   "vorig_slot": 231.75
   },
   "PANW": {
    "dagtrend": "stijgend",
    "plek": "midden in het bereik",
    "terugval": true,
    "boven_sma50": true,
-   "vorig_slot": 430.1300048828125
+   "vorig_slot": 439.6400146484375
   },
   "ANET": {
    "dagtrend": "stijgend",
    "plek": "midden in het bereik",
    "terugval": false,
    "boven_sma50": true,
-   "vorig_slot": 189.22999572753906
+   "vorig_slot": 190.47999572753906
   },
   "JPM": {
    "dagtrend": "zijwaarts",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 294.0899963378906
+   "vorig_slot": 290.4100036621094
   },
   "V": {
    "dagtrend": "stijgend",
    "plek": "midden in het bereik",
-   "terugval": false,
+   "terugval": true,
    "boven_sma50": true,
-   "vorig_slot": 428.69000244140625
+   "vorig_slot": 417.05999755859375
   },
   "LLY": {
    "dagtrend": "stijgend",
    "plek": "midden in het bereik",
    "terugval": true,
    "boven_sma50": true,
-   "vorig_slot": 1363.3499755859375
+   "vorig_slot": 1347.47998046875
   },
   "COST": {
-   "dagtrend": "stijgend",
+   "dagtrend": "zijwaarts",
    "plek": "midden in het bereik",
-   "terugval": true,
-   "boven_sma50": true,
-   "vorig_slot": 1036.56005859375
+   "terugval": false,
+   "boven_sma50": false,
+   "vorig_slot": 1011.8099975585938
   },
   "XOM": {
    "dagtrend": "zijwaarts",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 151.22999572753906
+   "vorig_slot": 146.6300048828125
   },
   "SPY": {
    "dagtrend": "zijwaarts",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 697.4299926757812
+   "vorig_slot": 688.5700073242188
   },
   "QQQ": {
-   "dagtrend": "zijwaarts",
+   "dagtrend": "dalend",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 631.7999877929688
+   "vorig_slot": 626.530029296875
   },
   "SMH": {
    "dagtrend": "dalend",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 414.8800048828125
+   "vorig_slot": 409.5799865722656
   },
   "XLE": {
    "dagtrend": "zijwaarts",
    "plek": "onderaan het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 58.279998779296875
+   "vorig_slot": 56.959999084472656
   },
   "GLD": {
    "dagtrend": "dalend",
    "plek": "midden in het bereik",
    "terugval": false,
    "boven_sma50": false,
-   "vorig_slot": 335.3599853515625
+   "vorig_slot": 339.1300048828125
   }
  },
  "geen_context": false,
  "twelve": {
-  "dag": "2026-12-15",
+  "dag": "2026-12-16",
   "verzoeken": 0
  }
 }
