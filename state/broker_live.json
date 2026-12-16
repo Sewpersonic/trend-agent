@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-15T03:29:55+00:00",
+ "tijd": "2026-12-16T02:54:20+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -11,6 +11,7 @@
   "BRK_B_US_EQ",
   "CVX_US_EQ",
   "DB1d_EQ",
+  "DIS_US_EQ",
   "HEIAa_EQ",
   "KO_US_EQ",
   "MA_US_EQ",
@@ -21,46 +22,26 @@
   "SANp_EQ",
   "SAPd_EQ",
   "SHELLa_EQ",
+  "UNIAa_EQ",
   "V_US_EQ",
   "WKLa_EQ"
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4971.32,
+  "totalValue": 4930.38,
   "cash": {
-   "availableToTrade": 905.16,
+   "availableToTrade": 990.79,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 4066.16,
-   "totalCost": 3978.48,
-   "realizedProfitLoss": -98.47,
-   "unrealizedProfitLoss": 87.68
+   "currentValue": 3939.59,
+   "totalCost": 3878.98,
+   "realizedProfitLoss": -107.74,
+   "unrealizedProfitLoss": 60.61
   }
  },
  "posities": [
-  {
-   "instrument": {
-    "ticker": "BRK_B_US_EQ",
-    "name": "Berkshire Hathaway (Class B)",
-    "isin": "US0846707026",
-    "currency": "USD"
-   },
-   "createdAt": "2026-11-19T16:33:58.000+02:00",
-   "quantity": 1.0,
-   "quantityAvailableForTrading": 1.0,
-   "quantityInPies": 0,
-   "currentPrice": 562.71,
-   "averagePricePaid": 571.25,
-   "walletImpact": {
-    "currency": "EUR",
-    "totalCost": 519.37,
-    "currentValue": 523.88,
-    "unrealizedProfitLoss": 4.51,
-    "fxImpact": 12.46
-   }
-  },
   {
    "instrument": {
     "ticker": "HEIAa_EQ",
@@ -68,39 +49,18 @@
     "isin": "NL0000009165",
     "currency": "EUR"
    },
-   "createdAt": "2026-12-11T13:43:03.039+02:00",
+   "createdAt": "2026-12-11T13:43:03.000+02:00",
    "quantity": 9.0,
    "quantityAvailableForTrading": 9.0,
    "quantityInPies": 0,
-   "currentPrice": 85.62,
+   "currentPrice": 85.22,
    "averagePricePaid": 85.42,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 768.78,
-    "currentValue": 770.58,
-    "unrealizedProfitLoss": 1.8,
+    "currentValue": 766.98,
+    "unrealizedProfitLoss": -1.8,
     "fxImpact": null
-   }
-  },
-  {
-   "instrument": {
-    "ticker": "ABBV_US_EQ",
-    "name": "AbbVie",
-    "isin": "US00287Y1091",
-    "currency": "USD"
-   },
-   "createdAt": "2026-10-30T15:31:57.000+02:00",
-   "quantity": 1.0,
-   "quantityAvailableForTrading": 1.0,
-   "quantityInPies": 0,
-   "currentPrice": 290.79,
-   "averagePricePaid": 293.84,
-   "walletImpact": {
-    "currency": "EUR",
-    "totalCost": 263.19,
-    "currentValue": 270.73,
-    "unrealizedProfitLoss": 7.54,
-    "fxImpact": 10.38
    }
   },
   {
@@ -114,13 +74,13 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 463.7,
+   "currentPrice": 461.15,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 463.7,
-    "unrealizedProfitLoss": 15.7,
+    "currentValue": 461.15,
+    "unrealizedProfitLoss": 13.15,
     "fxImpact": null
    }
   },
@@ -131,17 +91,17 @@
     "isin": "FR0000120578",
     "currency": "EUR"
    },
-   "createdAt": "2026-12-11T13:42:55.663+02:00",
+   "createdAt": "2026-12-11T13:42:55.000+02:00",
    "quantity": 3.5,
    "quantityAvailableForTrading": 3.5,
    "quantityInPies": 0,
-   "currentPrice": 98.24,
+   "currentPrice": 98.72,
    "averagePricePaid": 97.21142857,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 340.24,
-    "currentValue": 343.84,
-    "unrealizedProfitLoss": 3.6,
+    "currentValue": 345.52,
+    "unrealizedProfitLoss": 5.28,
     "fxImpact": null
    }
   },
@@ -156,13 +116,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 55.94,
+   "currentPrice": 56.48,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 391.58,
-    "unrealizedProfitLoss": 12.46,
+    "currentValue": 395.36,
+    "unrealizedProfitLoss": 16.24,
     "fxImpact": null
    }
   },
@@ -177,50 +137,79 @@
    "quantity": 4.0,
    "quantityAvailableForTrading": 4.0,
    "quantityInPies": 0,
-   "currentPrice": 173.82,
+   "currentPrice": 172.03,
    "averagePricePaid": 169.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 602.83,
-    "currentValue": 647.31,
-    "unrealizedProfitLoss": 44.48,
-    "fxImpact": 26.53
+    "currentValue": 640.44,
+    "unrealizedProfitLoss": 37.61,
+    "fxImpact": 26.33
    }
   },
   {
    "instrument": {
-    "ticker": "KO_US_EQ",
-    "name": "Coca-Cola",
-    "isin": "US1912161007",
-    "currency": "USD"
+    "ticker": "UNIAa_EQ",
+    "name": "Unilever",
+    "isin": "GB00BVZK7T90",
+    "currency": "EUR"
    },
-   "createdAt": "2026-12-01T16:30:04.000+02:00",
-   "quantity": 7.5,
-   "quantityAvailableForTrading": 7.5,
+   "createdAt": "2026-12-15T18:09:48.028+02:00",
+   "quantity": 12.0,
+   "quantityAvailableForTrading": 12.0,
    "quantityInPies": 0,
-   "currentPrice": 93.74,
-   "averagePricePaid": 95.4,
+   "currentPrice": 60.95,
+   "averagePricePaid": 60.91,
    "walletImpact": {
     "currency": "EUR",
-    "totalCost": 656.95,
-    "currentValue": 654.54,
-    "unrealizedProfitLoss": -2.41,
-    "fxImpact": 9.18
+    "totalCost": 730.92,
+    "currentValue": 731.4,
+    "unrealizedProfitLoss": 0.48,
+    "fxImpact": null
+   }
+  },
+  {
+   "instrument": {
+    "ticker": "DIS_US_EQ",
+    "name": "Walt Disney",
+    "isin": "US2546871060",
+    "currency": "USD"
+   },
+   "createdAt": "2026-12-15T18:09:49.694+02:00",
+   "quantity": 5.0,
+   "quantityAvailableForTrading": 5.0,
+   "quantityInPies": 0,
+   "currentPrice": 128.66,
+   "averagePricePaid": 130.92,
+   "walletImpact": {
+    "currency": "EUR",
+    "totalCost": 609.09,
+    "currentValue": 598.72,
+    "unrealizedProfitLoss": -10.37,
+    "fxImpact": 0.15
    }
   }
  ],
  "open_orders": [],
  "schaal": 0.5,
  "koppeling": {
-  "ABBV": "ABBV_US_EQ",
   "OR.PA": "ORp_EQ",
   "PG": "PG_US_EQ",
   "BRK-B": "BRK_B_US_EQ",
-  "KO": "KO_US_EQ",
   "BAYN.DE": "BAYNd_EQ",
   "SAN.PA": "SANp_EQ",
-  "HEIA.AS": "HEIAa_EQ"
+  "HEIA.AS": "HEIAa_EQ",
+  "DIS": "DIS_US_EQ",
+  "UNA.AS": "UNIAa_EQ"
  },
  "handmatig": {},
- "plan": []
+ "plan": [
+  {
+   "ticker": "BRK_B_US_EQ",
+   "yahoo": "BRK-B",
+   "actie": "koop",
+   "quantity": 1.0,
+   "waarde_eur": 530.97
+  }
+ ]
 }
