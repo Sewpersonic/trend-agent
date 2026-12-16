@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-16T11:00:30+00:00",
+ "tijd": "2026-12-16T12:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,79 +7,81 @@
    "t212": "ORp_EQ",
    "stop": 446.625,
    "actie": "boven de stop-loss",
-   "koers_t212": 456.63,
-   "koers_yahoo": 456.4,
-   "afstand_pct": 0.0224
+   "koers_t212": 456.73,
+   "koers_yahoo": 457.05,
+   "afstand_pct": 0.0233
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 170.3996,
    "actie": "boven de stop-loss",
-   "koers_t212": 172.21,
+   "koers_t212": 172.09,
    "koers_yahoo": 171.86,
-   "afstand_pct": 0.0106
+   "afstand_pct": 0.0099
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 51.6971,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.99,
-   "koers_yahoo": 55.84,
-   "afstand_pct": 0.083
+   "koers_t212": 55.77,
+   "koers_yahoo": 55.9,
+   "afstand_pct": 0.0813
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 90.7893,
    "actie": "boven de stop-loss",
-   "koers_t212": 98.19,
-   "koers_yahoo": 98.24,
-   "afstand_pct": 0.0821
+   "koers_t212": 98.14,
+   "koers_yahoo": 98.27,
+   "afstand_pct": 0.0824
   },
   {
    "ticker": "HEIA.AS",
    "t212": "HEIAa_EQ",
    "stop": 83.1257,
    "actie": "boven de stop-loss",
-   "koers_t212": 84.89,
-   "koers_yahoo": 84.78,
-   "afstand_pct": 0.0212
+   "koers_t212": 84.71,
+   "koers_yahoo": 84.68,
+   "afstand_pct": 0.0191
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
    "stop": 127.3733,
    "actie": "boven de stop-loss",
-   "koers_t212": 127.5,
-   "koers_yahoo": 129.72,
-   "afstand_pct": 0.0184
+   "koers_t212": 126.69,
+   "koers_yahoo": 129.71,
+   "koers_twelve": 129.71,
+   "scheidsrechter": "Yahoo en Twelve Data eens",
+   "afstand_pct": 0.0183
   },
   {
    "ticker": "UNA.AS",
    "t212": "UNIAa_EQ",
    "stop": 59.5865,
    "actie": "boven de stop-loss",
-   "koers_t212": 60.73,
-   "koers_yahoo": 60.73,
-   "afstand_pct": 0.0192
+   "koers_t212": 60.56,
+   "koers_yahoo": 60.56,
+   "afstand_pct": 0.0163
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
    "stop": 112.648,
    "actie": "boven de stop-loss",
-   "koers_t212": 116.82,
-   "koers_yahoo": 116.575,
-   "afstand_pct": 0.037
+   "koers_t212": 116.33,
+   "koers_yahoo": 116.75,
+   "afstand_pct": 0.0364
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: PG (+1.1%)."
+  "Alles boven de stop-loss. Dichtst bij: PG (+1.0%)."
  ],
- "twelve_vandaag": 0,
+ "twelve_vandaag": 1,
  "geschiedenis": [
   {
    "tijd": "2026-11-02T20:30:30+00:00",
@@ -550,5 +552,5 @@
    ]
   }
  ],
- "rondes_vandaag": 13
+ "rondes_vandaag": 15
 }
