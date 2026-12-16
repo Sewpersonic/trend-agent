@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-16T13:00:30+00:00",
+ "tijd": "2026-12-16T14:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,53 +7,55 @@
    "t212": "ORp_EQ",
    "stop": 446.625,
    "actie": "boven de stop-loss",
-   "koers_t212": 457.24,
-   "koers_yahoo": 457.4,
-   "afstand_pct": 0.0241
+   "koers_t212": 455.54,
+   "koers_yahoo": 455.45,
+   "afstand_pct": 0.02
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 170.3996,
    "actie": "boven de stop-loss",
-   "koers_t212": 172.0,
+   "koers_t212": 171.18,
    "koers_yahoo": 171.86,
-   "afstand_pct": 0.0094
+   "afstand_pct": 0.0086
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 51.6971,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.9,
-   "koers_yahoo": 55.8,
-   "afstand_pct": 0.0813
+   "koers_t212": 55.51,
+   "koers_yahoo": 55.46,
+   "afstand_pct": 0.0738
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 90.7893,
    "actie": "boven de stop-loss",
-   "koers_t212": 98.11,
-   "koers_yahoo": 98.25,
-   "afstand_pct": 0.0822
+   "koers_t212": 97.72,
+   "koers_yahoo": 97.72,
+   "afstand_pct": 0.0763
   },
   {
    "ticker": "HEIA.AS",
    "t212": "HEIAa_EQ",
    "stop": 83.1257,
    "actie": "boven de stop-loss",
-   "koers_t212": 84.73,
-   "koers_yahoo": 84.76,
-   "afstand_pct": 0.0197
+   "koers_t212": 84.57,
+   "koers_yahoo": 84.66,
+   "afstand_pct": 0.0185
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
    "stop": 127.3733,
    "actie": "boven de stop-loss",
-   "koers_t212": 127.19,
+   "koers_t212": 126.71,
    "koers_yahoo": 129.71,
+   "koers_twelve": 129.71,
+   "scheidsrechter": "Yahoo en Twelve Data eens",
    "afstand_pct": 0.0183
   },
   {
@@ -61,25 +63,25 @@
    "t212": "UNIAa_EQ",
    "stop": 59.5865,
    "actie": "boven de stop-loss",
-   "koers_t212": 60.64,
-   "koers_yahoo": 60.61,
-   "afstand_pct": 0.0177
+   "koers_t212": 60.3,
+   "koers_yahoo": 60.4,
+   "afstand_pct": 0.0137
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
    "stop": 112.648,
    "actie": "boven de stop-loss",
-   "koers_t212": 116.51,
-   "koers_yahoo": 116.45,
-   "afstand_pct": 0.0343
+   "koers_t212": 115.88,
+   "koers_yahoo": 116.15,
+   "afstand_pct": 0.0311
   }
  ],
  "verkocht": [],
  "log": [
   "Alles boven de stop-loss. Dichtst bij: PG (+0.9%)."
  ],
- "twelve_vandaag": 1,
+ "twelve_vandaag": 5,
  "geschiedenis": [
   {
    "tijd": "2026-11-02T20:30:30+00:00",
@@ -550,5 +552,5 @@
    ]
   }
  ],
- "rondes_vandaag": 19
+ "rondes_vandaag": 23
 }
