@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-16T17:54:16+00:00",
+ "tijd": "2026-12-16T23:58:02+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -183,20 +183,9 @@
   "DSFIR.AS": "DSMa_EQ"
  },
  "handmatig": {},
- "plan": [
-  {
-   "ticker": "PG_US_EQ",
-   "yahoo": "PG",
-   "actie": "koop",
-   "quantity": 4.0,
-   "waarde_eur": 629.41
-  },
-  {
-   "ticker": "DIS_US_EQ",
-   "yahoo": "DIS",
-   "actie": "koop",
-   "quantity": 5.0,
-   "waarde_eur": 615.22
-  }
- ]
+ "bewaker_wacht": [
+  "PG",
+  "DIS"
+ ],
+ "plan": []
 }
