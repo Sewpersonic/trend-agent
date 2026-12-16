@@ -95,6 +95,21 @@ class BrokerTest(unittest.TestCase):
         self.assertEqual(q["SAPd_EQ"], -3)  # 5 -> 2, nooit onder nul
         self.assertTrue(all(o["uitkomst"] == "geplaatst" for o in v["orders"]))
 
+    def test_niet_terugkopen_wat_de_bewaker_net_verkocht(self):
+        port = json.loads((self.dir / "portfolio.json").read_text())
+        port["positions"]["MSFT"]["last_checked"] = "2026-12-15"
+        port["positions"]["SHELL.AS"]["last_checked"] = "2026-12-16"
+        (self.dir / "portfolio.json").write_text(json.dumps(port))
+        (self.dir / "bewaker.json").write_text(json.dumps({"tijd": "2026-12-16T14:30:30+00:00", "verkocht": [
+            {"ticker": "MSFT"}, {"ticker": "SHELL.AS"}], "geschiedenis": []}))
+        c = b.T212Demo("k", "s", opener=FakeApi([]))
+        cfg = self.dir / "broker.json"; cfg.write_text(json.dumps({"orders_aan": True}))
+        v = b.run(self.dir, cfg, client=c)
+        q = {o["ticker"]: o["quantity"] for o in v["orders"]}
+        self.assertNotIn("MSFT_US_EQ", q)            # slot van 16 dec nog niet gezien: niet terugkopen
+        self.assertEqual(q["SHELLa_EQ"], 13)         # trend-agent zag het slot al en houdt hem: wel kopen
+        self.assertEqual(v["bewaker_wacht"], ["MSFT"])
+
     def test_schaal_half(self):
         self.assertEqual(b.doel_aantal(13, 0.5), 6.5)
         self.assertEqual(b.doel_aantal(1, 0.5), 0.5)

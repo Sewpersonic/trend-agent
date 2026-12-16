@@ -12,6 +12,10 @@ name: practice
 on:
   schedule:
     - cron: "17 22 * * 1-5"   # 22:17 UTC ma-vr, na sluiting VS (00:17 zomertijd, 23:17 wintertijd).
+    # Reserves: GitHub start de geplande run soms pas 5-18 uur later (dec 2026). Een reserve die na een geslaagde
+    # ronde van dezelfde nacht komt, doet niets (stap "Al gedraaid?").
+    - cron: "41 0 * * 2-6"
+    - cron: "53 2 * * 2-6"
                               # Geen heel/half uur: dan is GitHub het drukst en starten runs vaak uren later.
   workflow_dispatch:
     inputs:
@@ -44,6 +48,16 @@ jobs:
           python-version: "3.12"
       - run: pip install -e .
 
+      - name: Al gedraaid?
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # De ronde hoort bij de nacht na de laatste beursdag: alles na 21:00 UTC van gisteren/vandaag telt.
+          if [ "$(date -u +%H)" -ge 21 ]; then sinds="$(date -u +%F)T21:00:00Z"; else sinds="$(date -u -d yesterday +%F)T21:00:00Z"; fi
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/practice.yml/runs?status=success&created=>$sinds" --jq '.total_count')
+          if [ "${n:-0}" -gt 0 ]; then echo "AL_GEDAAN=1" >> "$GITHUB_ENV"; echo "Deze nacht is al een ronde gedaan; deze reserve doet niets."; fi
+
       - name: Kill switch bedienen
         if: github.event.inputs.action == 'kill' || github.event.inputs.action == 'resume'
         run: |
@@ -73,13 +87,13 @@ jobs:
 
       # De twee bots draaien los van elkaar: een fout in de ene stopt de andere niet.
       - name: Trend-agent
-        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld'
+        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld' && env.AL_GEDAAN != '1'
         continue-on-error: true
         run: python -m trendagent run
 
       # Oefenaccount (demo) bij Trading 212 volgt de trend-agent. Alleen nepgeld; een fout hier stopt de bots niet.
       - name: Oefenaccount Trading 212
-        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld'
+        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld' && env.AL_GEDAAN != '1'
         continue-on-error: true
         env:
           T212_DEMO_KEY: ${{ secrets.T212_DEMO_KEY }}
@@ -89,28 +103,28 @@ jobs:
       # Volglijst: extra beleggingen alleen BEKIJKEN (trend, of hij ze zou kopen, of ze bij Trading 212 te koop zijn).
       # Wordt nooit automatisch gekocht. Een fout hier stopt niets.
       - name: Volglijst
-        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld'
+        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld' && env.AL_GEDAAN != '1'
         continue-on-error: true
         run: python -m trendagent volglijst
 
       - name: Investeerder
-        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld'
+        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld' && env.AL_GEDAAN != '1'
         continue-on-error: true
         run: python -m trendagent invest
 
       # Rustige investeerder (nov 2026): eigen nepgeld (€10.000), met obligaties en goud, zonder crypto.
       - name: Rustige investeerder
-        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld'
+        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld' && env.AL_GEDAAN != '1'
         continue-on-error: true
         run: python -m trendagent invest --bot rustig
 
       - name: Dagoverzicht
-        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld'
+        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld' && env.AL_GEDAAN != '1'
         continue-on-error: true
         run: python -m trendagent overzicht
 
       - name: Cijfers voor het dashboard
-        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld'
+        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld' && env.AL_GEDAAN != '1'
         continue-on-error: true
         run: python -m trendagent dashboard
 
@@ -123,13 +137,13 @@ jobs:
           if [ -f state/report.md ]; then cat state/report.md >> "$GITHUB_STEP_SUMMARY"; fi
 
       - name: Resultaat opslaan in de repository
-        if: always() && github.event.inputs.action != 'voorbeeld'
+        if: always() && github.event.inputs.action != 'voorbeeld' && env.AL_GEDAAN != '1'
         run: bash scripts/opslaan.sh "Oefenronde $(date -u +%F)" state/ rapporten/ dashboard/
 
       # De bewaker voor de komende beursdag starten (wacht zelf tot 09:00). Zo hangt hij niet af van het
       # schema van GitHub, dat vaak uren te laat komt. Loopt er al een, dan doet de nieuwe niets.
       - name: Bewaker voor de beursdag starten
-        if: always() && (github.event_name == 'schedule' || github.event.inputs.action == 'run')
+        if: always() && env.AL_GEDAAN != '1' && (github.event_name == 'schedule' || github.event.inputs.action == 'run')
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run bewaker.yml -R "$GITHUB_REPOSITORY" || echo "Starten lukte niet; de schema's en de uurtaak zijn de reserve."
@@ -137,12 +151,12 @@ jobs:
       # Laatste stap: maakt de run ROOD als een bot faalde of de koersdata onbetrouwbaar was.
       # GitHub stuurt je dan standaard een e-mail.
       - name: Gezondheidscontrole
-        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld'
+        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld' && env.AL_GEDAAN != '1'
         run: python -m trendagent health --check
 
       # Maakt de run ook rood als het oefenaccount bij Trading 212 een fout gaf (de bots zelf draaiden gewoon door).
       - name: Controle oefenaccount
-        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld'
+        if: github.event.inputs.action != 'kill' && github.event.inputs.action != 'resume' && github.event.inputs.action != 'voorbeeld' && env.AL_GEDAAN != '1'
         run: |
           python - <<'PY'
           import json, pathlib, sys

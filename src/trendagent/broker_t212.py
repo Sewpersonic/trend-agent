@@ -198,6 +198,23 @@ def _instruments(client: T212Demo, state_dir: Path) -> list[dict]:
     return keep
 
 
+def bewaker_wacht(state_dir: Path, bot_pos: dict) -> set[str]:
+    """Aandelen (Yahoo-tickers) die de bewaker verkocht op een dag waarvan de trend-agent het slot nog niet zag."""
+    try:
+        bw = json.loads((state_dir / "bewaker.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return set()
+    uit = set()
+    for ronde in (bw.get("geschiedenis") or []) + [bw]:
+        dag = str(ronde.get("tijd") or "")[:10]
+        for v in ronde.get("verkocht") or []:
+            y = v.get("ticker")
+            pos = bot_pos.get(y)
+            if y and pos and dag and str(pos.get("last_checked") or "") < dag:
+                uit.add(y)
+    return uit
+
+
 def doel_aantal(qty: float, schaal: float, heel: bool = False) -> float:
     """Hoeveel het oefenaccount van een aandeel hoort te hebben: het aantal van de trend-agent maal de schaal,
     naar beneden afgerond op 2 decimalen (stukjes van een aandeel), of op hele aandelen als dat aandeel geen stukjes kent."""
@@ -279,6 +296,14 @@ def sync(state_dir: Path, client: T212Demo, orders_aan: bool, kill_active: bool,
     for t in managed:
         if t not in target and (filled.get(t, 0) > 0 or pending.get(t)):
             target[t] = {"yahoo": t, "qty": 0.0, "prijs": 0.0, "valuta": "EUR", "fx": 1.0}
+
+    # Wat de bewaker overdag op de stop-loss verkocht, kopen we niet meteen terug: de trend-agent kijkt pas na het
+    # slot van die dag. Anders koopt een ronde overdag het terug en verkoopt de bewaker het meteen weer (dubbele kosten).
+    terug = bewaker_wacht(state_dir, bot_pos)
+    for y, t in (verslag.get("koppeling") or {}).items():
+        if y in terug and t in target and target[t]["qty"] > filled.get(t, 0.0):
+            target[t]["qty"] = filled.get(t, 0.0)
+            verslag.setdefault("bewaker_wacht", []).append(y)
 
     plan = plan_orders(target, filled, pending)
     verslag["plan"] = plan
