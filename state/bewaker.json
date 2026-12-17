@@ -1,79 +1,75 @@
 {
- "tijd": "2026-12-16T20:00:30+00:00",
+ "tijd": "2026-12-17T08:00:30+00:00",
  "status": "ok",
  "posities": [
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 446.625,
-   "actie": "boven de stop-loss",
-   "koers_t212": 454.35,
-   "koers_yahoo": 453.9,
-   "afstand_pct": 0.0173
-  },
-  {
-   "ticker": "PG",
-   "t212": "PG_US_EQ",
-   "stop": 170.3996,
-   "actie": "niet in het oefenaccount"
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 451.27,
+   "koers_yahoo": null
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
-   "stop": 51.6971,
-   "actie": "boven de stop-loss",
-   "koers_t212": 55.06,
-   "koers_yahoo": 55.2,
-   "afstand_pct": 0.0678
+   "stop": 51.9157,
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 54.77,
+   "koers_yahoo": null
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
-   "stop": 90.7893,
-   "actie": "boven de stop-loss",
-   "koers_t212": 97.58,
-   "koers_yahoo": 97.58,
-   "afstand_pct": 0.0748
+   "stop": 90.9521,
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 96.65,
+   "koers_yahoo": null
   },
   {
    "ticker": "HEIA.AS",
    "t212": "HEIAa_EQ",
    "stop": 83.1257,
-   "actie": "boven de stop-loss",
-   "koers_t212": 84.52,
-   "koers_yahoo": 84.44,
-   "afstand_pct": 0.0168
-  },
-  {
-   "ticker": "DIS",
-   "t212": "DIS_US_EQ",
-   "stop": 127.3733,
-   "actie": "niet in het oefenaccount"
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 83.54,
+   "koers_yahoo": null
   },
   {
    "ticker": "UNA.AS",
    "t212": "UNIAa_EQ",
    "stop": 59.5865,
-   "actie": "boven de stop-loss",
-   "koers_t212": 60.51,
-   "koers_yahoo": 60.54,
-   "afstand_pct": 0.016
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 59.84,
+   "koers_yahoo": null
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
    "stop": 112.648,
-   "actie": "boven de stop-loss",
-   "koers_t212": 116.55,
-   "koers_yahoo": 116.25,
-   "afstand_pct": 0.0346
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 116.12,
+   "koers_yahoo": null
+  },
+  {
+   "ticker": "DIS",
+   "t212": "DIS_US_EQ",
+   "stop": 121.2977,
+   "actie": "niet in het oefenaccount"
+  },
+  {
+   "ticker": "WKL.AS",
+   "t212": "WKLa_EQ",
+   "stop": 90.1542,
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 93.91,
+   "koers_yahoo": null
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: UNA.AS (+1.6%)."
+  "Alles boven de stop-loss."
  ],
- "twelve_vandaag": 6,
+ "twelve_vandaag": 0,
  "geschiedenis": [
   {
    "tijd": "2026-11-02T20:30:30+00:00",
@@ -608,5 +604,5 @@
    ]
   }
  ],
- "rondes_vandaag": 47
+ "rondes_vandaag": 1
 }
