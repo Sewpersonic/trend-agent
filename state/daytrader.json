@@ -1266,24 +1266,12 @@
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-17T20:46:30+00:00",
-  "ny": "2026-12-17 15:46",
-  "status": "ok",
-  "log": [
-   "15:45 SPY: verkocht aan het einde van de dag",
-   "15:45 SMH: verkocht aan het einde van de dag",
-   "Dag klaar: 2 trades, resultaat +38.76 dollar."
-  ]
+  "tijd": "2026-12-17T21:26:11+00:00",
+  "ny": "2026-12-17 16:26",
+  "status": "klaar voor vandaag",
+  "log": []
  },
  "rondes": [
-  {
-   "tijd": "2026-12-15T18:31:30+00:00",
-   "ny": "2026-12-15 13:31",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-15T18:46:30+00:00",
    "ny": "2026-12-15 13:46",
@@ -1754,6 +1742,12 @@
     "15:45 SMH: verkocht aan het einde van de dag",
     "Dag klaar: 2 trades, resultaat +38.76 dollar."
    ]
+  },
+  {
+   "tijd": "2026-12-17T21:26:11+00:00",
+   "ny": "2026-12-17 16:26",
+   "status": "klaar voor vandaag",
+   "log": []
   }
  ],
  "dagcontext": {
