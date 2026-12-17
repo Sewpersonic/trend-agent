@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-16T23:58:02+00:00",
+ "tijd": "2026-12-17T14:13:46+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -29,59 +29,38 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4876.43,
+  "totalValue": 4820.67,
   "cash": {
-   "availableToTrade": 1625.58,
-   "reservedForOrders": 0,
+   "availableToTrade": 1629.19,
+   "reservedForOrders": 620.46,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3250.85,
-   "totalCost": 3250.06,
-   "realizedProfitLoss": -100.04,
-   "unrealizedProfitLoss": 0.79
+   "currentValue": 2571.02,
+   "totalCost": 2600.28,
+   "realizedProfitLoss": -125.74,
+   "unrealizedProfitLoss": -29.26
   }
  },
  "posities": [
   {
    "instrument": {
-    "ticker": "HEIAa_EQ",
-    "name": "Heineken",
-    "isin": "NL0000009165",
+    "ticker": "WKLa_EQ",
+    "name": "Wolters Kluwer",
+    "isin": "NL0000395903",
     "currency": "EUR"
    },
-   "createdAt": "2026-12-11T13:43:03.000+02:00",
-   "quantity": 9.0,
-   "quantityAvailableForTrading": 9.0,
+   "createdAt": "2026-12-17T10:00:19.583+02:00",
+   "quantity": 6.0,
+   "quantityAvailableForTrading": 6.0,
    "quantityInPies": 0,
-   "currentPrice": 84.52,
-   "averagePricePaid": 85.42,
+   "currentPrice": 93.75,
+   "averagePricePaid": 94.5,
    "walletImpact": {
     "currency": "EUR",
-    "totalCost": 768.78,
-    "currentValue": 760.68,
-    "unrealizedProfitLoss": -8.1,
-    "fxImpact": null
-   }
-  },
-  {
-   "instrument": {
-    "ticker": "ORp_EQ",
-    "name": "L'Oreal",
-    "isin": "FR0000120321",
-    "currency": "EUR"
-   },
-   "createdAt": "2026-11-05T10:00:20.000+02:00",
-   "quantity": 1.0,
-   "quantityAvailableForTrading": 1.0,
-   "quantityInPies": 0,
-   "currentPrice": 454.35,
-   "averagePricePaid": 448.0,
-   "walletImpact": {
-    "currency": "EUR",
-    "totalCost": 448.0,
-    "currentValue": 454.35,
-    "unrealizedProfitLoss": 6.35,
+    "totalCost": 567.0,
+    "currentValue": 562.5,
+    "unrealizedProfitLoss": -4.5,
     "fxImpact": null
    }
   },
@@ -96,13 +75,13 @@
    "quantity": 3.5,
    "quantityAvailableForTrading": 3.5,
    "quantityInPies": 0,
-   "currentPrice": 97.58,
+   "currentPrice": 96.27,
    "averagePricePaid": 97.21142857,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 340.24,
-    "currentValue": 341.53,
-    "unrealizedProfitLoss": 1.29,
+    "currentValue": 336.95,
+    "unrealizedProfitLoss": -3.29,
     "fxImpact": null
    }
   },
@@ -117,13 +96,13 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 116.55,
+   "currentPrice": 116.02,
    "averagePricePaid": 116.6,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 583.0,
-    "currentValue": 582.75,
-    "unrealizedProfitLoss": -0.25,
+    "currentValue": 580.1,
+    "unrealizedProfitLoss": -2.9,
     "fxImpact": null
    }
   },
@@ -138,13 +117,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 55.06,
+   "currentPrice": 53.65,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 385.42,
-    "unrealizedProfitLoss": 6.3,
+    "currentValue": 375.55,
+    "unrealizedProfitLoss": -3.57,
     "fxImpact": null
    }
   },
@@ -159,33 +138,42 @@
    "quantity": 12.0,
    "quantityAvailableForTrading": 12.0,
    "quantityInPies": 0,
-   "currentPrice": 60.51,
+   "currentPrice": 59.66,
    "averagePricePaid": 60.91,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 730.92,
-    "currentValue": 726.12,
-    "unrealizedProfitLoss": -4.8,
+    "currentValue": 715.92,
+    "unrealizedProfitLoss": -15.0,
     "fxImpact": null
    }
   }
  ],
- "open_orders": [],
+ "open_orders": [
+  {
+   "ticker": "DIS_US_EQ",
+   "quantity": 5.0,
+   "status": "NEW"
+  }
+ ],
  "schaal": 0.5,
  "koppeling": {
   "OR.PA": "ORp_EQ",
-  "PG": "PG_US_EQ",
   "BAYN.DE": "BAYNd_EQ",
   "SAN.PA": "SANp_EQ",
   "HEIA.AS": "HEIAa_EQ",
-  "DIS": "DIS_US_EQ",
   "UNA.AS": "UNIAa_EQ",
-  "DSFIR.AS": "DSMa_EQ"
+  "DSFIR.AS": "DSMa_EQ",
+  "DIS": "DIS_US_EQ",
+  "WKL.AS": "WKLa_EQ"
  },
  "handmatig": {},
  "bewaker_wacht": [
-  "PG",
-  "DIS"
+  "OR.PA",
+  "HEIA.AS"
  ],
- "plan": []
+ "plan": [],
+ "wacht_op": [
+  "DIS_US_EQ"
+ ]
 }
