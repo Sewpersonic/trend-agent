@@ -1,65 +1,8 @@
 {
- "tijd": "2026-12-17T02:30:29+00:00",
- "status": "ok",
- "reden": "",
- "orders": [
-  {
-   "ticker": "DIS_US_EQ",
-   "yahoo": "DIS",
-   "actie": "koop",
-   "quantity": 5.0,
-   "waarde_eur": 591.1,
-   "uitkomst": "geplaatst",
-   "antwoord": {
-    "id": 59650060800,
-    "strategy": "QUANTITY",
-    "type": "MARKET",
-    "ticker": "DIS_US_EQ",
-    "quantity": 5.0,
-    "filledQuantity": 0,
-    "status": "NEW",
-    "currency": "EUR",
-    "extendedHours": false,
-    "initiatedFrom": "API",
-    "side": "BUY",
-    "createdAt": "2026-12-17T04:30:31.889+02:00",
-    "instrument": {
-     "ticker": "DIS_US_EQ",
-     "name": "Walt Disney",
-     "isin": "US2546871060",
-     "currency": "USD"
-    }
-   }
-  },
-  {
-   "ticker": "WKLa_EQ",
-   "yahoo": "WKL.AS",
-   "actie": "koop",
-   "quantity": 6.0,
-   "waarde_eur": 564.4,
-   "uitkomst": "geplaatst",
-   "antwoord": {
-    "id": 59650060802,
-    "strategy": "QUANTITY",
-    "type": "MARKET",
-    "ticker": "WKLa_EQ",
-    "quantity": 6.0,
-    "filledQuantity": 0,
-    "status": "NEW",
-    "currency": "EUR",
-    "extendedHours": false,
-    "initiatedFrom": "API",
-    "side": "BUY",
-    "createdAt": "2026-12-17T04:30:32.146+02:00",
-    "instrument": {
-     "ticker": "WKLa_EQ",
-     "name": "Wolters Kluwer",
-     "isin": "NL0000395903",
-     "currency": "EUR"
-    }
-   }
-  }
- ],
+ "tijd": "2026-12-17T07:26:22+00:00",
+ "status": "alleen kijken",
+ "reden": "Alleen gecontroleerd: geen orders geplaatst.",
+ "orders": [],
  "niet_gekoppeld": [],
  "managed": [
   "ABBV_US_EQ",
@@ -86,10 +29,10 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4876.43,
+  "totalValue": 4876.42,
   "cash": {
-   "availableToTrade": 1625.58,
-   "reservedForOrders": 0,
+   "availableToTrade": 412.54,
+   "reservedForOrders": 1213.04,
    "inPies": 0
   },
   "investments": {
@@ -227,7 +170,18 @@
    }
   }
  ],
- "open_orders": [],
+ "open_orders": [
+  {
+   "ticker": "WKLa_EQ",
+   "quantity": 6.0,
+   "status": "NEW"
+  },
+  {
+   "ticker": "DIS_US_EQ",
+   "quantity": 5.0,
+   "status": "NEW"
+  }
+ ],
  "schaal": 0.5,
  "koppeling": {
   "OR.PA": "ORp_EQ",
@@ -240,21 +194,10 @@
   "WKL.AS": "WKLa_EQ"
  },
  "handmatig": {},
- "plan": [
-  {
-   "ticker": "DIS_US_EQ",
-   "yahoo": "DIS",
-   "actie": "koop",
-   "quantity": 5.0,
-   "waarde_eur": 591.1
-  },
-  {
-   "ticker": "WKLa_EQ",
-   "yahoo": "WKL.AS",
-   "actie": "koop",
-   "quantity": 6.0,
-   "waarde_eur": 564.4
-  }
+ "plan": [],
+ "wacht_op": [
+  "DIS_US_EQ",
+  "WKLa_EQ"
  ],
  "geschiedenis": [
   {
