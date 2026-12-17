@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-17T09:26:15+00:00",
+ "tijd": "2026-12-17T10:26:15+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -29,17 +29,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4829.06,
+  "totalValue": 4826.96,
   "cash": {
-   "availableToTrade": 438.11,
+   "availableToTrade": 1183.49,
    "reservedForOrders": 620.46,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3770.49,
-   "totalCost": 3817.06,
-   "realizedProfitLoss": -100.04,
-   "unrealizedProfitLoss": -46.57
+   "currentValue": 3023.01,
+   "totalCost": 3048.28,
+   "realizedProfitLoss": -123.44,
+   "unrealizedProfitLoss": -25.27
   }
  },
  "posities": [
@@ -54,34 +54,13 @@
    "quantity": 6.0,
    "quantityAvailableForTrading": 6.0,
    "quantityInPies": 0,
-   "currentPrice": 93.71,
+   "currentPrice": 93.49,
    "averagePricePaid": 94.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 567.0,
-    "currentValue": 562.26,
-    "unrealizedProfitLoss": -4.74,
-    "fxImpact": null
-   }
-  },
-  {
-   "instrument": {
-    "ticker": "HEIAa_EQ",
-    "name": "Heineken",
-    "isin": "NL0000009165",
-    "currency": "EUR"
-   },
-   "createdAt": "2026-12-11T13:43:03.000+02:00",
-   "quantity": 9.0,
-   "quantityAvailableForTrading": 9.0,
-   "quantityInPies": 0,
-   "currentPrice": 82.86,
-   "averagePricePaid": 85.42,
-   "walletImpact": {
-    "currency": "EUR",
-    "totalCost": 768.78,
-    "currentValue": 745.74,
-    "unrealizedProfitLoss": -23.04,
+    "currentValue": 560.94,
+    "unrealizedProfitLoss": -6.06,
     "fxImpact": null
    }
   },
@@ -96,13 +75,13 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 447.54,
+   "currentPrice": 446.98,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 447.54,
-    "unrealizedProfitLoss": -0.46,
+    "currentValue": 446.98,
+    "unrealizedProfitLoss": -1.02,
     "fxImpact": null
    }
   },
@@ -117,13 +96,13 @@
    "quantity": 3.5,
    "quantityAvailableForTrading": 3.5,
    "quantityInPies": 0,
-   "currentPrice": 96.06,
+   "currentPrice": 96.04,
    "averagePricePaid": 97.21142857,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 340.24,
-    "currentValue": 336.21,
-    "unrealizedProfitLoss": -4.03,
+    "currentValue": 336.14,
+    "unrealizedProfitLoss": -4.1,
     "fxImpact": null
    }
   },
@@ -138,13 +117,13 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 116.18,
+   "currentPrice": 116.58,
    "averagePricePaid": 116.6,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 583.0,
-    "currentValue": 580.9,
-    "unrealizedProfitLoss": -2.1,
+    "currentValue": 582.9,
+    "unrealizedProfitLoss": -0.1,
     "fxImpact": null
    }
   },
@@ -159,13 +138,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 54.32,
+   "currentPrice": 54.15,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 380.24,
-    "unrealizedProfitLoss": 1.12,
+    "currentValue": 379.05,
+    "unrealizedProfitLoss": -0.07,
     "fxImpact": null
    }
   },
@@ -180,13 +159,13 @@
    "quantity": 12.0,
    "quantityAvailableForTrading": 12.0,
    "quantityInPies": 0,
-   "currentPrice": 59.8,
+   "currentPrice": 59.75,
    "averagePricePaid": 60.91,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 730.92,
-    "currentValue": 717.6,
-    "unrealizedProfitLoss": -13.32,
+    "currentValue": 717.0,
+    "unrealizedProfitLoss": -13.92,
     "fxImpact": null
    }
   }
@@ -210,6 +189,9 @@
   "WKL.AS": "WKLa_EQ"
  },
  "handmatig": {},
+ "bewaker_wacht": [
+  "HEIA.AS"
+ ],
  "plan": [],
  "wacht_op": [
   "DIS_US_EQ"
