@@ -1,54 +1,60 @@
 {
- "tijd": "2026-12-17T08:02:37+00:00",
+ "tijd": "2026-12-17T09:00:30+00:00",
  "status": "ok",
  "posities": [
   {
    "ticker": "OR.PA",
    "t212": "ORp_EQ",
    "stop": 446.625,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 450.89,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 447.48,
+   "koers_yahoo": 448.75,
+   "afstand_pct": 0.0048
   },
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 51.9157,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 54.64,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 54.69,
+   "koers_yahoo": 54.98,
+   "afstand_pct": 0.059
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 90.9521,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 96.32,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 96.18,
+   "koers_yahoo": 96.38,
+   "afstand_pct": 0.0597
   },
   {
    "ticker": "HEIA.AS",
    "t212": "HEIAa_EQ",
    "stop": 83.1257,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 83.6,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 83.13,
+   "koers_yahoo": 83.2,
+   "afstand_pct": 0.0009
   },
   {
    "ticker": "UNA.AS",
    "t212": "UNIAa_EQ",
    "stop": 59.5865,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 59.82,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 59.77,
+   "koers_yahoo": 59.83,
+   "afstand_pct": 0.0041
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
    "stop": 112.648,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 116.17,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 115.94,
+   "koers_yahoo": 116.25,
+   "afstand_pct": 0.032
   },
   {
    "ticker": "DIS",
@@ -60,14 +66,15 @@
    "ticker": "WKL.AS",
    "t212": "WKLa_EQ",
    "stop": 90.1542,
-   "actie": "geen tweede koers: niets gedaan",
-   "koers_t212": 93.75,
-   "koers_yahoo": null
+   "actie": "boven de stop-loss",
+   "koers_t212": 93.79,
+   "koers_yahoo": 94.16,
+   "afstand_pct": 0.0444
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss."
+  "Alles boven de stop-loss. Dichtst bij: HEIA.AS (+0.1%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -604,5 +611,5 @@
    ]
   }
  ],
- "rondes_vandaag": 2
+ "rondes_vandaag": 6
 }
