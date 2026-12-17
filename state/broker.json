@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-17T07:26:22+00:00",
+ "tijd": "2026-12-17T08:26:17+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -29,20 +29,41 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4876.42,
+  "totalValue": 4838.6,
   "cash": {
-   "availableToTrade": 412.54,
-   "reservedForOrders": 1213.04,
+   "availableToTrade": 438.11,
+   "reservedForOrders": 620.46,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3250.85,
-   "totalCost": 3250.06,
+   "currentValue": 3780.03,
+   "totalCost": 3817.06,
    "realizedProfitLoss": -100.04,
-   "unrealizedProfitLoss": 0.79
+   "unrealizedProfitLoss": -37.03
   }
  },
  "posities": [
+  {
+   "instrument": {
+    "ticker": "WKLa_EQ",
+    "name": "Wolters Kluwer",
+    "isin": "NL0000395903",
+    "currency": "EUR"
+   },
+   "createdAt": "2026-12-17T10:00:19.583+02:00",
+   "quantity": 6.0,
+   "quantityAvailableForTrading": 6.0,
+   "quantityInPies": 0,
+   "currentPrice": 94.02,
+   "averagePricePaid": 94.5,
+   "walletImpact": {
+    "currency": "EUR",
+    "totalCost": 567.0,
+    "currentValue": 564.12,
+    "unrealizedProfitLoss": -2.88,
+    "fxImpact": null
+   }
+  },
   {
    "instrument": {
     "ticker": "HEIAa_EQ",
@@ -54,13 +75,13 @@
    "quantity": 9.0,
    "quantityAvailableForTrading": 9.0,
    "quantityInPies": 0,
-   "currentPrice": 84.52,
+   "currentPrice": 83.45,
    "averagePricePaid": 85.42,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 768.78,
-    "currentValue": 760.68,
-    "unrealizedProfitLoss": -8.1,
+    "currentValue": 751.05,
+    "unrealizedProfitLoss": -17.73,
     "fxImpact": null
    }
   },
@@ -75,13 +96,13 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 454.35,
+   "currentPrice": 449.58,
    "averagePricePaid": 448.0,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 448.0,
-    "currentValue": 454.35,
-    "unrealizedProfitLoss": 6.35,
+    "currentValue": 449.58,
+    "unrealizedProfitLoss": 1.58,
     "fxImpact": null
    }
   },
@@ -96,13 +117,13 @@
    "quantity": 3.5,
    "quantityAvailableForTrading": 3.5,
    "quantityInPies": 0,
-   "currentPrice": 97.58,
+   "currentPrice": 96.28,
    "averagePricePaid": 97.21142857,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 340.24,
-    "currentValue": 341.53,
-    "unrealizedProfitLoss": 1.29,
+    "currentValue": 336.98,
+    "unrealizedProfitLoss": -3.26,
     "fxImpact": null
    }
   },
@@ -117,13 +138,13 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 116.55,
+   "currentPrice": 115.57,
    "averagePricePaid": 116.6,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 583.0,
-    "currentValue": 582.75,
-    "unrealizedProfitLoss": -0.25,
+    "currentValue": 577.85,
+    "unrealizedProfitLoss": -5.15,
     "fxImpact": null
    }
   },
@@ -138,13 +159,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 55.06,
+   "currentPrice": 54.71,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 385.42,
-    "unrealizedProfitLoss": 6.3,
+    "currentValue": 382.97,
+    "unrealizedProfitLoss": 3.85,
     "fxImpact": null
    }
   },
@@ -159,23 +180,18 @@
    "quantity": 12.0,
    "quantityAvailableForTrading": 12.0,
    "quantityInPies": 0,
-   "currentPrice": 60.51,
+   "currentPrice": 59.79,
    "averagePricePaid": 60.91,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 730.92,
-    "currentValue": 726.12,
-    "unrealizedProfitLoss": -4.8,
+    "currentValue": 717.48,
+    "unrealizedProfitLoss": -13.44,
     "fxImpact": null
    }
   }
  ],
  "open_orders": [
-  {
-   "ticker": "WKLa_EQ",
-   "quantity": 6.0,
-   "status": "NEW"
-  },
   {
    "ticker": "DIS_US_EQ",
    "quantity": 5.0,
@@ -196,8 +212,7 @@
  "handmatig": {},
  "plan": [],
  "wacht_op": [
-  "DIS_US_EQ",
-  "WKLa_EQ"
+  "DIS_US_EQ"
  ],
  "geschiedenis": [
   {
