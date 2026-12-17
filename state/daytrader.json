@@ -1104,7 +1104,7 @@
   "begin": 9761.07,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-17T11:30:00",
+  "prev": "2026-12-17T11:45:00",
   "traded": [
    "SMH",
    "SPY"
@@ -1219,7 +1219,7 @@
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 49% van de gevallen goed af (gemiddeld −0,04 R; alle uitbraken samen +0,01 R)."
    },
    "t_in": "10:15",
-   "koers": 714.8800048828125
+   "koers": 715.6400146484375
   },
   {
    "ticker": "SMH",
@@ -1245,26 +1245,18 @@
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 48% van de gevallen goed af (gemiddeld −0,03 R; alle uitbraken samen +0,01 R)."
    },
    "t_in": "10:15",
-   "koers": 461.0799865722656
+   "koers": 461.552490234375
   }
  ],
  "laatste_ronde": {
-  "tijd": "2026-12-17T16:31:30+00:00",
-  "ny": "2026-12-17 11:31",
+  "tijd": "2026-12-17T16:46:30+00:00",
+  "ny": "2026-12-17 11:46",
   "status": "ok",
   "log": [
    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-14T20:31:30+00:00",
-   "ny": "2026-12-14 15:31",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-14T20:46:30+00:00",
    "ny": "2026-12-14 15:46",
@@ -1727,6 +1719,14 @@
   {
    "tijd": "2026-12-17T16:31:30+00:00",
    "ny": "2026-12-17 11:31",
+   "status": "ok",
+   "log": [
+    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-17T16:46:30+00:00",
+   "ny": "2026-12-17 11:46",
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
