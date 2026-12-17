@@ -1,6 +1,6 @@
 {
  "start": 10000.0,
- "equity": 9761.07,
+ "equity": 9799.83,
  "dagen": [
   {
    "dag": "2026-10-16",
@@ -344,6 +344,14 @@
    "eind": 9761.07,
    "resultaat": 0.0,
    "trades": 0,
+   "daglimiet": false
+  },
+  {
+   "dag": "2026-12-17",
+   "begin": 9761.07,
+   "eind": 9799.83,
+   "resultaat": 38.76,
+   "trades": 2,
    "daglimiet": false
   }
  ],
@@ -1097,29 +1105,87 @@
     "indicatie": "gemiddeld",
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 49% van de gevallen goed af (gemiddeld −0,04 R; alle uitbraken samen −0,00 R)."
    }
+  },
+  {
+   "dag": "2026-12-17",
+   "ticker": "SPY",
+   "qty": 3,
+   "instap": 712.5461,
+   "uitstap": 716.6915,
+   "t_in": "10:15",
+   "t_uit": "15:45",
+   "reden": "einde van de dag",
+   "resultaat": 12.44,
+   "r": 0.539,
+   "ctx": {
+    "tijd": "10:15",
+    "rvol": 1.69,
+    "or_breedte": 0.0087,
+    "boven_range": 0.0022,
+    "markt_vandaag": 0.0109,
+    "dag_tot_nu": 0.0109,
+    "gap": 0.0126,
+    "dagtrend": "zijwaarts",
+    "plek": "onderaan het bereik",
+    "terugval": false,
+    "boven_sma50": false,
+    "markt_dagtrend": "zijwaarts",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 49% van de gevallen goed af (gemiddeld −0,04 R; alle uitbraken samen +0,01 R)."
+   }
+  },
+  {
+   "dag": "2026-12-17",
+   "ticker": "SMH",
+   "qty": 5,
+   "instap": 458.9429,
+   "uitstap": 464.2078,
+   "t_in": "10:15",
+   "t_uit": "15:45",
+   "reden": "einde van de dag",
+   "resultaat": 26.32,
+   "r": 0.574,
+   "ctx": {
+    "tijd": "10:15",
+    "rvol": 1.54,
+    "or_breedte": 0.0205,
+    "boven_range": 0.0033,
+    "markt_vandaag": 0.0109,
+    "dag_tot_nu": 0.0242,
+    "gap": 0.0362,
+    "dagtrend": "dalend",
+    "plek": "onderaan het bereik",
+    "terugval": false,
+    "boven_sma50": false,
+    "markt_dagtrend": "zijwaarts",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 48% van de gevallen goed af (gemiddeld −0,03 R; alle uitbraken samen +0,01 R)."
+   }
   }
  ],
  "vandaag": {
   "dag": "2026-12-17",
   "begin": 9761.07,
-  "realized": 0.0,
-  "klaar": false,
-  "prev": "2026-12-17T15:30:00",
+  "realized": 38.760261642456555,
+  "klaar": true,
+  "prev": "2026-12-17T15:45:00",
   "traded": [
    "SMH",
    "SPY"
   ],
   "notities": [],
-  "trades": [],
-  "open": {
-   "SPY": {
+  "trades": [
+   {
+    "dag": "2026-12-17",
     "ticker": "SPY",
     "qty": 3,
-    "entry": 712.5460974426269,
-    "stop": 704.8599853515625,
-    "target": 727.9183216247557,
-    "t_in": "2026-12-17T10:15:00",
-    "risk": 23.058336273193163,
+    "instap": 712.5461,
+    "uitstap": 716.6915,
+    "t_in": "10:15",
+    "t_uit": "15:45",
+    "reden": "einde van de dag",
+    "resultaat": 12.44,
+    "r": 0.539,
     "ctx": {
      "tijd": "10:15",
      "rvol": 1.69,
@@ -1137,14 +1203,17 @@
      "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 49% van de gevallen goed af (gemiddeld −0,04 R; alle uitbraken samen +0,01 R)."
     }
    },
-   "SMH": {
+   {
+    "dag": "2026-12-17",
     "ticker": "SMH",
     "qty": 5,
-    "entry": 458.9429493255615,
-    "stop": 449.76409033905026,
-    "target": 477.3006672985839,
-    "t_in": "2026-12-17T10:15:00",
-    "risk": 45.89429493255608,
+    "instap": 458.9429,
+    "uitstap": 464.2078,
+    "t_in": "10:15",
+    "t_uit": "15:45",
+    "reden": "einde van de dag",
+    "resultaat": 26.32,
+    "r": 0.574,
     "ctx": {
      "tijd": "10:15",
      "rvol": 1.54,
@@ -1162,7 +1231,8 @@
      "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 48% van de gevallen goed af (gemiddeld −0,03 R; alle uitbraken samen +0,01 R)."
     }
    }
-  }
+  ],
+  "open": {}
  },
  "gem_vol": {
   "AAPL": 4823831.0,
@@ -1194,77 +1264,18 @@
   "GLD": 1624451.4
  },
  "uitgesloten": {},
- "open_nu": [
-  {
-   "ticker": "SPY",
-   "qty": 3,
-   "entry": 712.5460974426269,
-   "stop": 704.8599853515625,
-   "target": 727.9183216247557,
-   "risk": 23.058336273193163,
-   "ctx": {
-    "tijd": "10:15",
-    "rvol": 1.69,
-    "or_breedte": 0.0087,
-    "boven_range": 0.0022,
-    "markt_vandaag": 0.0109,
-    "dag_tot_nu": 0.0109,
-    "gap": 0.0126,
-    "dagtrend": "zijwaarts",
-    "plek": "onderaan het bereik",
-    "terugval": false,
-    "boven_sma50": false,
-    "markt_dagtrend": "zijwaarts",
-    "indicatie": "gemiddeld",
-    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 49% van de gevallen goed af (gemiddeld −0,04 R; alle uitbraken samen +0,01 R)."
-   },
-   "t_in": "10:15",
-   "koers": 718.1500244140625
-  },
-  {
-   "ticker": "SMH",
-   "qty": 5,
-   "entry": 458.9429493255615,
-   "stop": 449.76409033905026,
-   "target": 477.3006672985839,
-   "risk": 45.89429493255608,
-   "ctx": {
-    "tijd": "10:15",
-    "rvol": 1.54,
-    "or_breedte": 0.0205,
-    "boven_range": 0.0033,
-    "markt_vandaag": 0.0109,
-    "dag_tot_nu": 0.0242,
-    "gap": 0.0362,
-    "dagtrend": "dalend",
-    "plek": "onderaan het bereik",
-    "terugval": false,
-    "boven_sma50": false,
-    "markt_dagtrend": "zijwaarts",
-    "indicatie": "gemiddeld",
-    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 48% van de gevallen goed af (gemiddeld −0,03 R; alle uitbraken samen +0,01 R)."
-   },
-   "t_in": "10:15",
-   "koers": 465.2349853515625
-  }
- ],
+ "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-17T20:31:30+00:00",
-  "ny": "2026-12-17 15:31",
+  "tijd": "2026-12-17T20:46:30+00:00",
+  "ny": "2026-12-17 15:46",
   "status": "ok",
   "log": [
-   "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   "15:45 SPY: verkocht aan het einde van de dag",
+   "15:45 SMH: verkocht aan het einde van de dag",
+   "Dag klaar: 2 trades, resultaat +38.76 dollar."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-15T18:16:30+00:00",
-   "ny": "2026-12-15 13:16",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-15T18:31:30+00:00",
    "ny": "2026-12-15 13:31",
@@ -1732,6 +1743,16 @@
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-17T20:46:30+00:00",
+   "ny": "2026-12-17 15:46",
+   "status": "ok",
+   "log": [
+    "15:45 SPY: verkocht aan het einde van de dag",
+    "15:45 SMH: verkocht aan het einde van de dag",
+    "Dag klaar: 2 trades, resultaat +38.76 dollar."
    ]
   }
  ],
