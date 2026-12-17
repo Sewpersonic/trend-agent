@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-17T15:26:24+00:00",
+ "tijd": "2026-12-17T16:26:32+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -29,17 +29,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4825.28,
+  "totalValue": 4822.86,
   "cash": {
-   "availableToTrade": 1662.23,
+   "availableToTrade": 2376.47,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3163.05,
-   "totalCost": 3186.83,
-   "realizedProfitLoss": -125.74,
-   "unrealizedProfitLoss": -23.78
+   "currentValue": 2446.39,
+   "totalCost": 2455.91,
+   "realizedProfitLoss": -142.42,
+   "unrealizedProfitLoss": -9.52
   }
  },
  "posities": [
@@ -54,13 +54,13 @@
    "quantity": 6.0,
    "quantityAvailableForTrading": 6.0,
    "quantityInPies": 0,
-   "currentPrice": 93.76,
+   "currentPrice": 93.87,
    "averagePricePaid": 94.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 567.0,
-    "currentValue": 562.56,
-    "unrealizedProfitLoss": -4.44,
+    "currentValue": 563.22,
+    "unrealizedProfitLoss": -3.78,
     "fxImpact": null
    }
   },
@@ -75,13 +75,13 @@
    "quantity": 3.5,
    "quantityAvailableForTrading": 3.5,
    "quantityInPies": 0,
-   "currentPrice": 96.55,
+   "currentPrice": 96.43,
    "averagePricePaid": 97.21142857,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 340.24,
-    "currentValue": 337.93,
-    "unrealizedProfitLoss": -2.31,
+    "currentValue": 337.51,
+    "unrealizedProfitLoss": -2.73,
     "fxImpact": null
    }
   },
@@ -96,13 +96,13 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 115.51,
+   "currentPrice": 115.44,
    "averagePricePaid": 116.6,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 583.0,
-    "currentValue": 577.55,
-    "unrealizedProfitLoss": -5.45,
+    "currentValue": 577.2,
+    "unrealizedProfitLoss": -5.8,
     "fxImpact": null
    }
   },
@@ -129,27 +129,6 @@
   },
   {
    "instrument": {
-    "ticker": "UNIAa_EQ",
-    "name": "Unilever",
-    "isin": "GB00BVZK7T90",
-    "currency": "EUR"
-   },
-   "createdAt": "2026-12-15T18:09:48.028+02:00",
-   "quantity": 12.0,
-   "quantityAvailableForTrading": 12.0,
-   "quantityInPies": 0,
-   "currentPrice": 59.61,
-   "averagePricePaid": 60.91,
-   "walletImpact": {
-    "currency": "EUR",
-    "totalCost": 730.92,
-    "currentValue": 715.32,
-    "unrealizedProfitLoss": -15.6,
-    "fxImpact": null
-   }
-  },
-  {
-   "instrument": {
     "ticker": "DIS_US_EQ",
     "name": "Walt Disney",
     "isin": "US2546871060",
@@ -159,14 +138,14 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 126.43,
+   "currentPrice": 126.33,
    "averagePricePaid": 125.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 586.55,
-    "currentValue": 590.71,
-    "unrealizedProfitLoss": 4.16,
-    "fxImpact": -0.19
+    "currentValue": 589.48,
+    "unrealizedProfitLoss": 2.93,
+    "fxImpact": -0.94
    }
   }
  ],
@@ -185,7 +164,8 @@
  "handmatig": {},
  "bewaker_wacht": [
   "OR.PA",
-  "HEIA.AS"
+  "HEIA.AS",
+  "UNA.AS"
  ],
  "plan": [],
  "geschiedenis": [
