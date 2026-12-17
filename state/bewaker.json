@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-17T16:00:30+00:00",
+ "tijd": "2026-12-17T16:15:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -14,8 +14,8 @@
    "stop": 51.9157,
    "actie": "boven de stop-loss",
    "koers_t212": 54.15,
-   "koers_yahoo": 54.2,
-   "afstand_pct": 0.044
+   "koers_yahoo": 54.12,
+   "afstand_pct": 0.043
   },
   {
    "ticker": "SAN.PA",
@@ -23,8 +23,8 @@
    "stop": 90.9521,
    "actie": "boven de stop-loss",
    "koers_t212": 96.31,
-   "koers_yahoo": 96.61,
-   "afstand_pct": 0.0622
+   "koers_yahoo": 96.33,
+   "afstand_pct": 0.0591
   },
   {
    "ticker": "HEIA.AS",
@@ -36,42 +36,70 @@
    "ticker": "UNA.AS",
    "t212": "UNIAa_EQ",
    "stop": 59.5865,
-   "actie": "boven de stop-loss",
-   "koers_t212": 59.59,
+   "actie": "verkocht (12 stuks): koers 59.56 onder de stop-loss 59.59",
+   "koers_t212": 59.54,
    "koers_yahoo": 59.56,
-   "afstand_pct": 0.0001
+   "afstand_pct": -0.0004
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
    "stop": 112.648,
    "actie": "boven de stop-loss",
-   "koers_t212": 115.61,
-   "koers_yahoo": 115.45,
-   "afstand_pct": 0.0263
+   "koers_t212": 115.48,
+   "koers_yahoo": 115.6,
+   "afstand_pct": 0.0262
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
    "stop": 121.2977,
    "actie": "boven de stop-loss",
-   "koers_t212": 126.19,
-   "koers_yahoo": 126.19,
-   "afstand_pct": 0.0403
+   "koers_t212": 126.38,
+   "koers_yahoo": 126.38,
+   "afstand_pct": 0.0419
   },
   {
    "ticker": "WKL.AS",
    "t212": "WKLa_EQ",
    "stop": 90.1542,
    "actie": "boven de stop-loss",
-   "koers_t212": 94.12,
-   "koers_yahoo": 94.2,
-   "afstand_pct": 0.0449
+   "koers_t212": 93.92,
+   "koers_yahoo": 94.14,
+   "afstand_pct": 0.0442
   }
  ],
- "verkocht": [],
+ "verkocht": [
+  {
+   "ticker": "UNA.AS",
+   "t212": "UNIAa_EQ",
+   "aantal": 12.0,
+   "koers": 59.560001373291016,
+   "stop": 59.586500833238865,
+   "antwoord": {
+    "id": 59700112138,
+    "strategy": "QUANTITY",
+    "type": "MARKET",
+    "ticker": "UNIAa_EQ",
+    "quantity": -12.0,
+    "filledQuantity": 0,
+    "status": "NEW",
+    "currency": "EUR",
+    "extendedHours": false,
+    "initiatedFrom": "API",
+    "side": "SELL",
+    "createdAt": "2026-12-17T18:15:31.354+02:00",
+    "instrument": {
+     "ticker": "UNIAa_EQ",
+     "name": "Unilever",
+     "isin": "GB00BVZK7T90",
+     "currency": "EUR"
+    }
+   }
+  }
+ ],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: UNA.AS (+0.0%)."
+  "UNA.AS: verkocht in het oefenaccount, koers 59.56 onder de stop-loss 59.59."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -678,7 +706,43 @@
    "log": [
     "OR.PA: verkocht in het oefenaccount, koers 446.45 onder de stop-loss 446.63."
    ]
+  },
+  {
+   "tijd": "2026-12-17T16:15:30+00:00",
+   "status": "ok",
+   "verkocht": [
+    {
+     "ticker": "UNA.AS",
+     "t212": "UNIAa_EQ",
+     "aantal": 12.0,
+     "koers": 59.560001373291016,
+     "stop": 59.586500833238865,
+     "antwoord": {
+      "id": 59700112138,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "UNIAa_EQ",
+      "quantity": -12.0,
+      "filledQuantity": 0,
+      "status": "NEW",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-17T18:15:31.354+02:00",
+      "instrument": {
+       "ticker": "UNIAa_EQ",
+       "name": "Unilever",
+       "isin": "GB00BVZK7T90",
+       "currency": "EUR"
+      }
+     }
+    }
+   ],
+   "log": [
+    "UNA.AS: verkocht in het oefenaccount, koers 59.56 onder de stop-loss 59.59."
+   ]
   }
  ],
- "rondes_vandaag": 33
+ "rondes_vandaag": 34
 }
