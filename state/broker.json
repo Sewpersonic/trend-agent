@@ -1,7 +1,7 @@
 {
- "tijd": "2026-12-17T21:26:25+00:00",
+ "tijd": "2026-12-18T01:38:14+00:00",
  "status": "alleen kijken",
- "reden": "Alleen gecontroleerd: geen orders geplaatst.",
+ "reden": "De kill switch staat aan: er worden geen orders geplaatst.",
  "orders": [],
  "niet_gekoppeld": [],
  "managed": [
@@ -29,17 +29,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4824.82,
+  "totalValue": 4824.24,
   "cash": {
    "availableToTrade": 2376.47,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 2448.35,
+   "currentValue": 2447.77,
    "totalCost": 2455.91,
    "realizedProfitLoss": -142.42,
-   "unrealizedProfitLoss": -7.56
+   "unrealizedProfitLoss": -8.14
   }
  },
  "posities": [
@@ -138,35 +138,27 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 126.4,
+   "currentPrice": 126.42,
    "averagePricePaid": 125.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 586.55,
-    "currentValue": 589.23,
-    "unrealizedProfitLoss": 2.68,
-    "fxImpact": -1.52
+    "currentValue": 588.65,
+    "unrealizedProfitLoss": 2.1,
+    "fxImpact": -2.18
    }
   }
  ],
  "open_orders": [],
  "schaal": 0.5,
  "koppeling": {
-  "OR.PA": "ORp_EQ",
   "BAYN.DE": "BAYNd_EQ",
   "SAN.PA": "SANp_EQ",
-  "HEIA.AS": "HEIAa_EQ",
-  "UNA.AS": "UNIAa_EQ",
   "DSFIR.AS": "DSMa_EQ",
   "DIS": "DIS_US_EQ",
   "WKL.AS": "WKLa_EQ"
  },
  "handmatig": {},
- "bewaker_wacht": [
-  "OR.PA",
-  "HEIA.AS",
-  "UNA.AS"
- ],
  "plan": [],
  "geschiedenis": [
   {
