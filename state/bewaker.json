@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-21T18:00:30+00:00",
+ "tijd": "2026-12-21T19:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -34,9 +34,9 @@
    "t212": "DIS_US_EQ",
    "stop": 121.2977,
    "actie": "boven de stop-loss",
-   "koers_t212": 130.78,
-   "koers_yahoo": 130.78,
-   "afstand_pct": 0.0782
+   "koers_t212": 130.72,
+   "koers_yahoo": 130.72,
+   "afstand_pct": 0.0777
   },
   {
    "ticker": "WKL.AS",
@@ -695,5 +695,5 @@
    ]
   }
  ],
- "rondes_vandaag": 39
+ "rondes_vandaag": 43
 }
