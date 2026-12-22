@@ -1,57 +1,57 @@
-# Investeerder 2026-12-18
+# Investeerder 2026-12-21
 
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 **Status:** OK  
-**Waarde:** €9,370.38  
+**Waarde:** €9,409.81  
 **Marktregime:** stijgend-hoog  
 **Strategieversie:** investeerder-1.0-64ce27  
 **Koersbronnen:** 69 bevestigd door 2 bronnen, 62 uit 1 bron, 0 afwijkend; wisselkoers bevestigd  
-**Sinds start:** -6.30%  
+**Sinds start:** -5.90%  
 
 ## Verdeling
 
 | Instrument | Aandeel |
 | --- | --- |
-| iShares MSCI World (IWDA.AS) | 58.6% |
-| Palo Alto Networks (PANW) | 7.2% |
+| iShares MSCI World (IWDA.AS) | 58.5% |
+| Palo Alto Networks (PANW) | 7.3% |
 | CrowdStrike (CRWD) | 6.5% |
 | Texas Instruments (TXN) | 6.0% |
-| AMD (AMD) | 5.8% |
-| ExxonMobil (XOM) | 5.6% |
+| ExxonMobil (XOM) | 5.7% |
+| AMD (AMD) | 5.7% |
 | Kas | 10.4% |
 
 ## Analyse van vandaag
 
 **Wat de bot zag**
 
-- **Markt (IWDA.AS):** koers 130,08, 4,9% boven het 200-daags gemiddelde (124,04); de afgelopen maand +2,6%. Trend: **stijgend**.
-- **Beweeglijkheid:** 25% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
-- **Breedte:** 73 van de 129 instrumenten staan boven hun 200-daags gemiddelde (57%; EU 35 van 60, US 38 van 69).
-- **Sterkste momentum nu (12 maanden, zonder laatste maand):** Micron +213%, AMD +168%, CrowdStrike +102%, Palo Alto Networks +85%, Texas Instruments +71%.
-- **BTC-USD:** 35,2% onder het 200-daags gemiddelde (blijft in kas).
-- **ETH-USD:** 29,8% onder het 200-daags gemiddelde (blijft in kas).
+- **Markt (IWDA.AS):** koers 130,62, 5,2% boven het 200-daags gemiddelde (124,13); de afgelopen maand +6,5%. Trend: **stijgend**.
+- **Beweeglijkheid:** 22% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
+- **Breedte:** 76 van de 129 instrumenten staan boven hun 200-daags gemiddelde (59%; EU 37 van 60, US 39 van 69).
+- **Sterkste momentum nu (12 maanden, zonder laatste maand):** AMD +143%, CrowdStrike +104%, Palo Alto Networks +95%, Texas Instruments +66%, DSM-Firmenich +57%.
+- **BTC-USD:** 32,6% onder het 200-daags gemiddelde (blijft in kas).
+- **ETH-USD:** 24,4% onder het 200-daags gemiddelde (blijft in kas).
 
 **Wat de bot eruit haalt**
 
 - De markt stijgt: de kern (wereld-ETF) doet zijn werk, de sterkste aandelen lopen mee.
 - De markt beweegt meer dan normaal: grotere schommelingen in de waarde zijn te verwachten; de spreiding over 60% wereld-ETF dempt dat.
-- Uit de top gevallen: XOM. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2027-01) vervangen door MU.
+- Uit de top gevallen: XOM. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2027-01) vervangen door DSFIR.AS.
 - BTC-USD, ETH-USD staat onder het 200-daags gemiddelde: bij de volgende herverdeling gaat dat deel naar kas.
 
 ## Verlies en winst per belegging
 
 | Instrument | Waarde | Ingelegd | Resultaat |
 | --- | --- | --- | --- |
-| IWDA.AS | €5.485,99 | €5.558,60 | -€72,61 (-1,3%) |
-| AMD | €538,43 | €600,00 | -€61,57 (-10,3%) |
-| XOM | €525,72 | €548,22 | -€22,50 (-4,1%) |
-| TXN | €562,08 | €548,22 | €13,86 (+2,5%) |
-| CRWD | €605,17 | €548,22 | €56,95 (+10,4%) |
-| PANW | €677,43 | €548,22 | €129,21 (+23,6%) |
+| AMD | €531,93 | €600,00 | -€68,07 (-11,3%) |
+| IWDA.AS | €5.508,76 | €5.558,60 | -€49,84 (-0,9%) |
+| XOM | €533,41 | €548,22 | -€14,81 (-2,7%) |
+| TXN | €562,23 | €548,22 | €14,01 (+2,6%) |
+| CRWD | €609,77 | €548,22 | €61,55 (+11,2%) |
+| PANW | €688,15 | €548,22 | €139,93 (+25,5%) |
 
-Totaal op de beleggingen: €43,34 (inclusief aankoopkosten).
-Daling vanaf de hoogste waarde ooit: -6,30% (top €10.000,00). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
+Totaal op de beleggingen: €82,77 (inclusief aankoopkosten).
+Daling vanaf de hoogste waarde ooit: -5,90% (top €10.000,00). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
 
 ## Vandaag gedaan
 
@@ -63,8 +63,8 @@ Daling vanaf de hoogste waarde ooit: -6,30% (top €10.000,00). De investeerder 
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 48 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -4,51% |
+| Oefentijd | ⏳ | 49 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -4,53% |
 | Daling niet veel dieper dan de ETF | ❌ | bot -13,37%, ETF -7,30% |
 
 <details><summary>Zo analyseert de investeerder (klik om te openen)</summary>

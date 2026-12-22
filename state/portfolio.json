@@ -11,7 +11,7 @@
       "opened": "2026-11-30",
       "entry_fx": 1.0,
       "risk_eur": 48.36,
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-21",
       "entry_reason": "trend OK: 3m +6.9%, 1m +4.0%, volume x1.26",
       "entry_context": {
         "rsi14": 51.1,
@@ -36,12 +36,12 @@
       "currency": "EUR",
       "qty": 7,
       "entry_price": 97.34865305328368,
-      "stop": 92.29999651227678,
+      "stop": 92.57428196498326,
       "highest_close": 98.72000122070312,
       "opened": "2026-12-10",
       "entry_fx": 1.0,
       "risk_eur": 49.14,
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-21",
       "entry_reason": "trend OK: 3m +29.0%, 1m +12.3%, volume x1.17",
       "entry_context": {
         "rsi14": 65.9,
@@ -71,7 +71,7 @@
       "opened": "2026-12-15",
       "entry_fx": 1.0,
       "risk_eur": 49.11,
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-21",
       "entry_reason": "trend OK: 3m +27.1%, 1m +12.7%, volume x0.90",
       "entry_context": {
         "rsi14": 73.3,
@@ -96,12 +96,12 @@
       "currency": "USD",
       "qty": 10,
       "entry_price": 126.30311786270141,
-      "stop": 121.29773392309299,
-      "highest_close": 129.13999938964844,
+      "stop": 123.0227213624577,
+      "highest_close": 130.72999572753906,
       "opened": "2026-12-16",
       "entry_fx": 0.9360000035705567,
       "risk_eur": 47.85,
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-21",
       "entry_reason": "trend OK: 3m +20.8%, 1m +7.2%, volume x1.31",
       "entry_context": {
         "rsi14": 53.6,
@@ -131,7 +131,7 @@
       "opened": "2026-12-16",
       "entry_fx": 1.0,
       "risk_eur": 47.95,
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-21",
       "entry_reason": "trend OK: 3m +37.9%, 1m +6.6%, volume x0.85",
       "entry_context": {
         "rsi14": 63.4,
@@ -2155,6 +2155,11 @@
       "day": "2026-12-18",
       "equity": 9724.03,
       "bench": 130.08
+    },
+    {
+      "day": "2026-12-21",
+      "equity": 9741.93,
+      "bench": 130.62
     }
   ],
   "consecutive_losses": 4,
