@@ -1,33 +1,33 @@
-# Rustige investeerder 2026-12-21
+# Rustige investeerder 2026-12-22
 
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 **Status:** OK  
-**Waarde:** €10,547.90  
+**Waarde:** €10,482.55  
 **Marktregime:** stijgend-hoog  
 **Strategieversie:** rustig-1.0-d93fef  
 **Koersbronnen:** 69 bevestigd door 2 bronnen, 64 uit 1 bron, 0 afwijkend; wisselkoers bevestigd  
-**Sinds start:** +5.48%  
+**Sinds start:** +4.83%  
 
 ## Verdeling
 
 | Instrument | Aandeel |
 | --- | --- |
-| iShares MSCI World (IWDA.AS) | 59.3% |
-| iShares Euro-staatsobligaties 1-3 jaar (IBGS.AS) | 19.0% |
+| iShares MSCI World (IWDA.AS) | 59.5% |
+| iShares Euro-staatsobligaties 1-3 jaar (IBGS.AS) | 19.1% |
 | Xetra-Gold (fysiek goud) (4GLD.DE) | 9.9% |
 | CrowdStrike (CRWD) | 5.4% |
-| AMD (AMD) | 5.4% |
+| AMD (AMD) | 5.1% |
 | Kas | 0.9% |
 
 ## Analyse van vandaag
 
 **Wat de bot zag**
 
-- **Markt (IWDA.AS):** koers 130,62, 5,2% boven het 200-daags gemiddelde (124,13); de afgelopen maand +6,5%. Trend: **stijgend**.
-- **Beweeglijkheid:** 22% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
-- **Breedte:** 76 van de 129 instrumenten staan boven hun 200-daags gemiddelde (59%; EU 37 van 60, US 39 van 69).
-- **Sterkste momentum nu (12 maanden, zonder laatste maand):** AMD +143%, CrowdStrike +104%.
+- **Markt (IWDA.AS):** koers 130,28, 4,9% boven het 200-daags gemiddelde (124,22); de afgelopen maand +2,8%. Trend: **stijgend**.
+- **Beweeglijkheid:** 21% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
+- **Breedte:** 79 van de 129 instrumenten staan boven hun 200-daags gemiddelde (61%; EU 38 van 60, US 41 van 69).
+- **Sterkste momentum nu (12 maanden, zonder laatste maand):** AMD +99%, CrowdStrike +91%.
 
 **Wat de bot eruit haalt**
 
@@ -39,14 +39,14 @@ _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 | Instrument | Waarde | Ingelegd | Resultaat |
 | --- | --- | --- | --- |
-| IBGS.AS | €2.007,14 | €2.000,00 | €7,14 (+0,4%) |
-| 4GLD.DE | €1.047,76 | €1.000,00 | €47,76 (+4,8%) |
-| AMD | €571,70 | €518,97 | €52,73 (+10,2%) |
-| CRWD | €571,28 | €500,00 | €71,28 (+14,3%) |
-| IWDA.AS | €6.257,78 | €5.895,73 | €362,04 (+6,1%) |
+| IBGS.AS | €2.006,28 | €2.000,00 | €6,28 (+0,3%) |
+| AMD | €537,91 | €518,97 | €18,95 (+3,6%) |
+| 4GLD.DE | €1.039,78 | €1.000,00 | €39,78 (+4,0%) |
+| CRWD | €564,84 | €500,00 | €64,84 (+13,0%) |
+| IWDA.AS | €6.241,49 | €5.895,73 | €345,75 (+5,9%) |
 
-Totaal op de beleggingen: €540,95 (inclusief aankoopkosten).
-Daling vanaf de hoogste waarde ooit: -0,38% (top €10.588,65). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
+Totaal op de beleggingen: €475,60 (inclusief aankoopkosten).
+Daling vanaf de hoogste waarde ooit: -1,00% (top €10.588,65). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
 
 ## Vandaag gedaan
 
@@ -58,8 +58,8 @@ Daling vanaf de hoogste waarde ooit: -0,38% (top €10.588,65). De investeerder 
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 21 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -0,64% |
+| Oefentijd | ⏳ | 22 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -1,02% |
 | Daling niet veel dieper dan de ETF | ✅ | bot -4,57%, ETF -5,32% |
 
 <details><summary>Zo analyseert de investeerder (klik om te openen)</summary>
