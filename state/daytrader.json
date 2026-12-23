@@ -1188,62 +1188,56 @@
   }
  ],
  "vandaag": {
-  "dag": "2026-12-22",
+  "dag": "2026-12-23",
   "begin": 9799.83,
   "realized": 0.0,
-  "klaar": true,
-  "prev": "2026-12-22T15:45:00",
+  "klaar": false,
+  "prev": "2026-12-23T10:00:00",
   "traded": [],
   "notities": [],
   "trades": [],
   "open": {}
  },
  "gem_vol": {
-  "AAPL": 5691752.8,
-  "MSFT": 4091317.1,
-  "NVDA": 58902520.2,
-  "AMZN": 5599492.2,
-  "GOOGL": 6307001.7,
-  "META": 3195412.2,
-  "AVGO": 5903775.9,
-  "TSLA": 8140169.2,
-  "AMD": 4669395.7,
-  "MU": 9612623.3,
-  "ORCL": 9970276.8,
-  "CRM": 983611.0,
-  "NFLX": 5113010.4,
-  "PLTR": 3240896.6,
-  "CRWD": 1992217.8,
-  "PANW": 1267957.5,
-  "ANET": 947621.7,
-  "JPM": 931627.5,
-  "V": 685465.3,
-  "LLY": 418273.8,
-  "COST": 251527.4,
-  "XOM": 1638269.7,
-  "SPY": 7472512.0,
-  "QQQ": 7756145.8,
-  "SMH": 1285897.3,
-  "XLE": 6214520.5,
-  "GLD": 1387452.9
+  "AAPL": 5795918.0,
+  "MSFT": 4131802.8,
+  "NVDA": 59716182.0,
+  "AMZN": 5475646.1,
+  "GOOGL": 6264527.8,
+  "META": 2855298.5,
+  "AVGO": 6151386.6,
+  "TSLA": 7522837.7,
+  "AMD": 5211362.4,
+  "MU": 9890715.2,
+  "ORCL": 9874060.8,
+  "CRM": 1070712.5,
+  "NFLX": 5275441.3,
+  "PLTR": 3242327.5,
+  "CRWD": 1895703.2,
+  "PANW": 1224855.4,
+  "ANET": 936339.0,
+  "JPM": 928165.8,
+  "V": 672780.0,
+  "LLY": 416825.4,
+  "COST": 259946.6,
+  "XOM": 1657593.5,
+  "SPY": 7564807.6,
+  "QQQ": 7931361.8,
+  "SMH": 1378269.8,
+  "XLE": 6940199.7,
+  "GLD": 1411424.2
  },
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-22T21:26:11+00:00",
-  "ny": "2026-12-22 16:26",
-  "status": "klaar voor vandaag",
-  "log": []
+  "tijd": "2026-12-23T15:01:30+00:00",
+  "ny": "2026-12-23 10:01",
+  "status": "alleen verkopen (kill switch aan)",
+  "log": [
+   "Niets gekocht: de bot mag nu alleen verkopen."
+  ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-18T18:46:30+00:00",
-   "ny": "2026-12-18 13:46",
-   "status": "alleen verkopen (kill switch aan)",
-   "log": [
-    "Niets gekocht: de bot mag nu alleen verkopen."
-   ]
-  },
   {
    "tijd": "2026-12-18T19:01:30+00:00",
    "ny": "2026-12-18 14:01",
@@ -1709,6 +1703,14 @@
    "ny": "2026-12-22 16:26",
    "status": "klaar voor vandaag",
    "log": []
+  },
+  {
+   "tijd": "2026-12-23T15:01:30+00:00",
+   "ny": "2026-12-23 10:01",
+   "status": "alleen verkopen (kill switch aan)",
+   "log": [
+    "Niets gekocht: de bot mag nu alleen verkopen."
+   ]
   }
  ],
  "dagcontext": {
@@ -1904,7 +1906,7 @@
  },
  "geen_context": false,
  "twelve": {
-  "dag": "2026-12-22",
+  "dag": "2026-12-23",
   "verzoeken": 0
  }
 }
