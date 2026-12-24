@@ -1,4 +1,4 @@
-# Dagoverzicht 2026-12-22
+# Dagoverzicht 2026-12-23
 
 _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
@@ -6,8 +6,8 @@ _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
 | Bot | Waarde | Vandaag | Sinds start | Tegenover wereld-ETF |
 | --- | --- | --- | --- | --- |
-| Investeerder | €9.351,65 | €-58,16 (-0,62%) | -6,48% | -4,85% (ETF -1,50% sinds 2026-10-13) |
-| Trend-agent | €9.807,60 | €65,67 (+0,67%) | -1,92% | -0,57% (ETF -1,50% sinds 2026-10-13) |
+| Investeerder | €9.424,93 | €73,28 (+0,78%) | -5,75% | -4,83% (ETF -0,79% sinds 2026-10-13) |
+| Trend-agent | €9.865,45 | €57,85 (+0,59%) | -1,35% | -0,70% (ETF -0,79% sinds 2026-10-13) |
 
 ## Vandaag gedaan
 
@@ -32,13 +32,13 @@ _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
 ## Verlies en risico
 
-- Trend-agent BAYN.DE: €34,63 (+4,7%), +6,1% boven de stop; raakt hij de stop, dan €10,67 verlies.
-- Trend-agent SAN.PA: €10,79 (+1,6%), +6,5% boven de stop; raakt hij de stop, dan €32,18 verlies.
-- Trend-agent DSFIR.AS: €3,91 (+0,3%), +4,6% boven de stop; raakt hij de stop, dan €49,11 verlies.
-- Trend-agent DIS: €53,10 (+4,6%), +6,1% boven de stop; raakt hij de stop, dan €18,89 verlies.
-- Trend-agent WKL.AS: €39,04 (+3,5%), +6,2% boven de stop; raakt hij de stop, dan €30,16 verlies.
-- Trend-agent remmen: -2,8% vanaf de top (grens -10%), 4 van 3 verliestrades op rij.
-- Investeerder: €24,62 op de beleggingen; grootste verlies AMD -€99,50 (-16,6%).
+- Trend-agent BAYN.DE: €44,43 (+6,0%), +7,4% boven de stop; raakt hij de stop, dan €10,67 verlies.
+- Trend-agent SAN.PA: €22,90 (+3,4%), +6,2% boven de stop; raakt hij de stop, dan €19,38 verlies.
+- Trend-agent DSFIR.AS: €7,91 (+0,7%), +5,0% boven de stop; raakt hij de stop, dan €49,11 verlies.
+- Trend-agent DIS: €79,76 (+6,8%), +6,2% boven de stop; raakt hij de stop, dan €5,09 winst vastgezet.
+- Trend-agent WKL.AS: €44,32 (+3,9%), +6,1% boven de stop; raakt hij de stop, dan €24,26 verlies.
+- Trend-agent remmen: -2,2% vanaf de top (grens -10%), 4 van 3 verliestrades op rij.
+- Investeerder: €97,90 op de beleggingen; grootste verlies AMD -€86,31 (-14,4%).
 
 ## Beste kansen volgens de trend-agent
 
@@ -46,35 +46,34 @@ _Wat de oefenbot met nepgeld zou doen; geen advies. Uitleg per ticker in het tre
 
 | Ticker | Instapmoment | Plan van de bot | Max verlies | Status |
 | --- | --- | --- | --- | --- |
-| Disney (DIS) | neutraal | 10 x rond 132.23 USD, stop 127.16 | €49,33 | al in bezit |
-| Thales (HO.PA) | neutraal | 3 x rond 279.44 EUR, stop 264.43 | €47,02 | niet gekocht: de kill switch staat aan |
-| Wolters Kluwer (WKL.AS) | neutraal | 12 x rond 97.37 EUR, stop 93.58 | €47,46 | al in bezit |
-| Sanofi (SAN.PA) | neutraal | 12 x rond 98.94 EUR, stop 94.94 | €49,97 | al in bezit |
-| Iberdrola (IBE.MC) | gunstig | 65 x rond 23.71 EUR, stop 22.96 | €50,66 | niet gekocht: de kill switch staat aan |
+| Disney (DIS) | neutraal | 10 x rond 135.01 USD, stop 129.76 | €51,11 | al in bezit |
+| Thales (HO.PA) | opgelopen | 3 x rond 283.34 EUR, stop 270.18 | €41,49 | niet gekocht: de kill switch staat aan |
+| Wolters Kluwer (WKL.AS) | neutraal | 13 x rond 97.81 EUR, stop 94.05 | €50,81 | al in bezit |
+| Iberdrola (IBE.MC) | gunstig | 65 x rond 23.88 EUR, stop 23.12 | €51,31 | niet gekocht: de kill switch staat aan |
+| Sanofi (SAN.PA) | neutraal | 12 x rond 100.67 EUR, stop 96.74 | €49,18 | al in bezit |
 
 ## Wat de grafieken laten zien
 
-- 9 van de 11 grafieken staan in een stijgende trend, 0 in een dalende, 2 zonder duidelijke richting.
-- Sterkste van de laatste maand: Palo Alto Networks (+43,6%); zwakste: ExxonMobil (-0,8%).
-- Afgelopen week: 10 van de 11 gestegen, gemiddeld +5,9%.
-- Op of vlak bij hun hoogste punt van 3 maanden: Disney, DSM-Firmenich, Wolters Kluwer, iShares MSCI World, Palo Alto Networks.
-- Terugval binnen een stijgende trend: Bayer.
+- 10 van de 11 grafieken staan in een stijgende trend, 0 in een dalende, 1 zonder duidelijke richting.
+- Sterkste van de laatste maand: Palo Alto Networks (+40,5%); zwakste: Texas Instruments (+0,9%).
+- Afgelopen week: 11 van de 11 gestegen, gemiddeld +5,6%.
+- Op of vlak bij hun hoogste punt van 3 maanden: Disney, DSM-Firmenich, Sanofi, Wolters Kluwer, iShares MSCI World, Palo Alto Networks.
 - Net onder het 50-daags gemiddelde gezakt (voor de trend-agent een verkoopsignaal): AMD.
 - Dit beschrijft wat er gebeurd is; het voorspelt niet wat de koersen morgen doen.
 
 | Aandeel | Trend | Week | Maand | 3 maanden | Opvallend |
 | --- | --- | --- | --- | --- | --- |
-| Bayer (BAYN.DE) | stijgend | -2,5% | +4,0% | +11,7% | 3 dagen op rij gestegen · terugval binnen een stijgende trend |
-| Disney (DIS) | stijgend | +2,7% | +12,9% | +28,3% | vlak bij de 3-maands top · 4 dagen op rij gestegen |
-| DSM-Firmenich (DSFIR.AS) | stijgend | +0,4% | +11,4% | +23,1% | vlak bij de 3-maands top · is de laatste 2 weken rustiger dan daarvoor |
-| Sanofi (SAN.PA) | stijgend | +0,2% | +16,0% | +35,3% | 50-daags gemiddelde kruiste omhoog door het 200-daagse op 16 nov · 3 dagen op rij gestegen · is de laatste 2 weken rustiger dan daarvoor |
-| Wolters Kluwer (WKL.AS) | stijgend | +2,2% | +16,0% | +44,2% | nieuwe 3-maands top · 3 dagen op rij gestegen · is de laatste 2 weken rustiger dan daarvoor |
-| AMD (AMD) | zijwaarts | +14,4% | +12,0% | -23,8% | net onder het 50-daags gemiddelde gezakt |
-| CrowdStrike (CRWD) | stijgend | +9,4% | +10,5% | +1,4% | – |
-| iShares MSCI World (IWDA.AS) | stijgend | +4,8% | +2,8% | +0,9% | vlak bij de 3-maands top · net boven het 50-daags gemiddelde gestegen |
-| Palo Alto Networks (PANW) | stijgend | +12,2% | +43,6% | +31,6% | nieuwe 3-maands top |
-| Texas Instruments (TXN) | stijgend | +12,7% | +10,7% | +8,1% | – |
-| ExxonMobil (XOM) | zijwaarts | +8,2% | -0,8% | +0,6% | 5 dagen op rij gestegen |
+| Bayer (BAYN.DE) | stijgend | +1,3% | +7,2% | +13,0% | 4 dagen op rij gestegen |
+| Disney (DIS) | stijgend | +6,9% | +13,1% | +31,4% | nieuwe 3-maands top · 5 dagen op rij gestegen |
+| DSM-Firmenich (DSFIR.AS) | stijgend | +1,5% | +11,2% | +20,3% | vlak bij de 3-maands top · is de laatste 2 weken rustiger dan daarvoor |
+| Sanofi (SAN.PA) | stijgend | +3,1% | +7,5% | +39,6% | vlak bij de 3-maands top · 50-daags gemiddelde kruiste omhoog door het 200-daagse op 16 nov · 4 dagen op rij gestegen |
+| Wolters Kluwer (WKL.AS) | stijgend | +3,5% | +13,0% | +42,0% | nieuwe 3-maands top · 4 dagen op rij gestegen · is de laatste 2 weken rustiger dan daarvoor |
+| AMD (AMD) | stijgend | +7,3% | +7,5% | -20,7% | net onder het 50-daags gemiddelde gezakt · net boven het 50-daags gemiddelde gestegen |
+| CrowdStrike (CRWD) | stijgend | +9,3% | +23,0% | -2,1% | – |
+| iShares MSCI World (IWDA.AS) | stijgend | +3,9% | +6,9% | +1,4% | vlak bij de 3-maands top · net boven het 50-daags gemiddelde gestegen · 3 dagen op rij gestegen |
+| Palo Alto Networks (PANW) | stijgend | +9,1% | +40,5% | +26,3% | vlak bij de 3-maands top · is de laatste 2 weken rustiger dan daarvoor |
+| Texas Instruments (TXN) | stijgend | +7,5% | +0,9% | +8,3% | – |
+| ExxonMobil (XOM) | zijwaarts | +8,4% | +1,5% | -0,7% | 6 dagen op rij gestegen · beweegt de laatste 2 weken veel meer dan daarvoor |
 
 ## Klaar voor echt geld?
 
@@ -84,16 +83,16 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 50 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -4,85% |
+| Oefentijd | ⏳ | 51 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -4,83% |
 | Daling niet veel dieper dan de ETF | ❌ | bot -13,37%, ETF -7,30% |
 
 **Trend-agent:** Nog niet klaar: een eis wordt niet gehaald. Blijven oefenen en kijken waarom.
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 51 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -0,57% |
+| Oefentijd | ⏳ | 52 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -0,70% |
 | Grootste daling onder 5% | ✅ | grootste daling tot nu toe -4,28% |
 | Genoeg afgesloten trades | ✅ | 20 trades |
 | Gemiddeld winst per trade | ❌ | gemiddeld -0,36 R |
@@ -110,6 +109,6 @@ _GitHub startte deze ronde 4 uur later dan gepland. De koersen zijn die van de s
 
 ## Details
 
-- Investeerder: [2026-12-22-investeerder.md](2026-12-22-investeerder.md)
-- Trend-agent: [2026-12-22.md](2026-12-22.md)
+- Investeerder: [2026-12-23-investeerder.md](2026-12-23-investeerder.md)
+- Trend-agent: [2026-12-23.md](2026-12-23.md)
 - Excel: `investeerder.xlsx` en `trend-agent.xlsx` (met tabblad Grafieken)
