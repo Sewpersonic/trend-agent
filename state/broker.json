@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-24T15:26:33+00:00",
+ "tijd": "2026-12-24T16:26:34+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -29,17 +29,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4937.1,
+  "totalValue": 4937.88,
   "cash": {
    "availableToTrade": 2376.47,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 2560.63,
+   "currentValue": 2561.41,
    "totalCost": 2455.91,
    "realizedProfitLoss": -142.42,
-   "unrealizedProfitLoss": 104.72
+   "unrealizedProfitLoss": 105.5
   }
  },
  "posities": [
@@ -138,14 +138,14 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 136.25,
+   "currentPrice": 136.35,
    "averagePricePaid": 125.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 586.55,
-    "currentValue": 635.92,
-    "unrealizedProfitLoss": 49.37,
-    "fxImpact": -0.8
+    "currentValue": 636.7,
+    "unrealizedProfitLoss": 50.15,
+    "fxImpact": -0.52
    }
   }
  ],
