@@ -1200,7 +1200,7 @@
   "begin": 9799.83,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-24T15:00:00",
+  "prev": "2026-12-24T15:15:00",
   "traded": [],
   "notities": [],
   "trades": [],
@@ -1237,8 +1237,8 @@
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-24T20:01:30+00:00",
-  "ny": "2026-12-24 15:01",
+  "tijd": "2026-12-24T20:16:30+00:00",
+  "ny": "2026-12-24 15:16",
   "status": "alleen verkopen (kill switch aan)",
   "log": [
    "Koersen niet vers (laatste blok 12:45): niets kopen deze ronde.",
@@ -1246,14 +1246,6 @@
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-22T17:46:30+00:00",
-   "ny": "2026-12-22 12:46",
-   "status": "alleen verkopen (kill switch aan)",
-   "log": [
-    "Niets gekocht: de bot mag nu alleen verkopen."
-   ]
-  },
   {
    "tijd": "2026-12-22T18:01:30+00:00",
    "ny": "2026-12-22 13:01",
@@ -1724,6 +1716,15 @@
   {
    "tijd": "2026-12-24T20:01:30+00:00",
    "ny": "2026-12-24 15:01",
+   "status": "alleen verkopen (kill switch aan)",
+   "log": [
+    "Koersen niet vers (laatste blok 12:45): niets kopen deze ronde.",
+    "Niets gekocht: de bot mag nu alleen verkopen."
+   ]
+  },
+  {
+   "tijd": "2026-12-24T20:16:30+00:00",
+   "ny": "2026-12-24 15:16",
    "status": "alleen verkopen (kill switch aan)",
    "log": [
     "Koersen niet vers (laatste blok 12:45): niets kopen deze ronde.",
