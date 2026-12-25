@@ -1,18 +1,101 @@
 {
  "trend": {
-  "day": "2026-12-23",
-  "status": "GESTOPT",
+  "day": "2026-12-24",
+  "status": "OK",
   "versie": "trend-1.1-eaf4f8",
   "waarschuwingen": [
-   "Kill switch staat aan (4 verliestrades op rij). Geen aankopen; stop-losses blijven actief."
+   "Noodrem (4 verliestrades op rij) na 5 handelsdagen vanzelf weer uit (regel die jij zelf hebt aangezet).",
+   "SAP.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "SIE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "ALV.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "DTE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "RHM.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "IFX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "MBG.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "BMW.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "BAS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "BAYN.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "MUV2.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "DBK.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "ADS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "DB1.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "ENR.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "MTX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "ISP.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "UCG.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
+   "ENEL.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht"
   ],
   "gevraagd": 129,
   "ok": 129,
   "mislukt": 0,
-  "verdacht": {},
+  "verdacht": {
+   "SAP.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "SIE.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ALV.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "DTE.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "RHM.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "IFX.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "MBG.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "BMW.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "BAS.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "BAYN.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "MUV2.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "DBK.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ADS.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "DB1.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ENR.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "MTX.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ISP.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "UCG.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ENEL.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "RACE.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "NOKIA.HE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ]
+  },
   "wisselkoers": "ok",
   "regime": "stijgend-hoog",
-  "verouderd": 0,
+  "verouderd": 21,
   "bronnen": {
    "koersen": {
     "bevestigd": 69,
@@ -24,20 +107,105 @@
    "verzoeken_tweede_bron": 69,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-24T02:44:24+00:00"
+  "vastgelegd_utc": "2026-12-25T02:41:22+00:00"
  },
  "investeerder": {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "status": "OK",
   "versie": "investeerder-1.0-64ce27",
-  "waarschuwingen": [],
+  "waarschuwingen": [
+   "SAP.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "SIE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "ALV.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "DTE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "RHM.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "IFX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "MBG.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "BMW.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "BAS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "BAYN.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "MUV2.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "DBK.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "ADS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "DB1.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "ENR.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "MTX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "ISP.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "UCG.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "ENEL.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "RACE.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen"
+  ],
   "gevraagd": 131,
   "ok": 131,
   "mislukt": 0,
-  "verdacht": {},
+  "verdacht": {
+   "SAP.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "SIE.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ALV.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "DTE.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "RHM.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "IFX.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "MBG.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "BMW.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "BAS.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "BAYN.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "MUV2.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "DBK.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ADS.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "DB1.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ENR.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "MTX.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ISP.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "UCG.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ENEL.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "RACE.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "NOKIA.HE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ]
+  },
   "wisselkoers": "ok",
   "regime": "stijgend-hoog",
-  "verouderd": 0,
+  "verouderd": 21,
   "bronnen": {
    "koersen": {
     "bevestigd": 69,
@@ -49,20 +217,108 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-24T02:44:53+00:00"
+  "vastgelegd_utc": "2026-12-25T02:42:01+00:00"
  },
  "rustig": {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "status": "OK",
   "versie": "rustig-1.0-d93fef",
-  "waarschuwingen": [],
+  "waarschuwingen": [
+   "SAP.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "SIE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "ALV.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "DTE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "RHM.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "IFX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "MBG.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "BMW.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "BAS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "BAYN.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "MUV2.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "DBK.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "ADS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "DB1.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "ENR.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "MTX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "ISP.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "UCG.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "ENEL.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
+   "RACE.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen"
+  ],
   "gevraagd": 133,
   "ok": 133,
   "mislukt": 0,
-  "verdacht": {},
+  "verdacht": {
+   "SAP.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "SIE.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ALV.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "DTE.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "RHM.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "IFX.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "MBG.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "BMW.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "BAS.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "BAYN.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "MUV2.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "DBK.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ADS.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "DB1.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ENR.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "MTX.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ISP.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "UCG.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "ENEL.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "RACE.MI": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "NOKIA.HE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ],
+   "4GLD.DE": [
+    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+   ]
+  },
   "wisselkoers": "ok",
   "regime": "stijgend-hoog",
-  "verouderd": 0,
+  "verouderd": 22,
   "bronnen": {
    "koersen": {
     "bevestigd": 69,
@@ -74,6 +330,6 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-24T02:45:12+00:00"
+  "vastgelegd_utc": "2026-12-25T02:42:27+00:00"
  }
 }

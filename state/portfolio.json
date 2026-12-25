@@ -36,12 +36,12 @@
       "currency": "EUR",
       "qty": 7,
       "entry_price": 97.34865305328368,
-      "stop": 94.72285733904157,
-      "highest_close": 100.62000274658203,
+      "stop": 95.36785725184849,
+      "highest_close": 100.80000305175781,
       "opened": "2026-12-10",
       "entry_fx": 1.0,
       "risk_eur": 49.14,
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "entry_reason": "trend OK: 3m +29.0%, 1m +12.3%, volume x1.17",
       "entry_context": {
         "rsi14": 65.9,
@@ -67,11 +67,11 @@
       "qty": 10,
       "entry_price": 117.45870152664185,
       "stop": 112.64798680496216,
-      "highest_close": 118.25,
+      "highest_close": 118.75,
       "opened": "2026-12-15",
       "entry_fx": 1.0,
       "risk_eur": 49.11,
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "entry_reason": "trend OK: 3m +27.1%, 1m +12.7%, volume x0.90",
       "entry_context": {
         "rsi14": 73.3,
@@ -96,12 +96,12 @@
       "currency": "USD",
       "qty": 10,
       "entry_price": 126.30311786270141,
-      "stop": 127.06284923794018,
-      "highest_close": 134.94000244140625,
+      "stop": 128.45596201309615,
+      "highest_close": 136.27000427246094,
       "opened": "2026-12-16",
       "entry_fx": 0.9360000035705567,
       "risk_eur": 47.85,
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "entry_reason": "trend OK: 3m +20.8%, 1m +7.2%, volume x1.31",
       "entry_context": {
         "rsi14": 53.6,
@@ -126,12 +126,12 @@
       "currency": "EUR",
       "qty": 12,
       "entry_price": 94.06700664138793,
-      "stop": 92.12857709612165,
-      "highest_close": 97.76000213623047,
+      "stop": 92.8400012425014,
+      "highest_close": 97.87999725341797,
       "opened": "2026-12-16",
       "entry_fx": 1.0,
       "risk_eur": 47.95,
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-24",
       "entry_reason": "trend OK: 3m +37.9%, 1m +6.6%, volume x0.85",
       "entry_context": {
         "rsi14": 63.4,
@@ -2170,8 +2170,13 @@
       "day": "2026-12-23",
       "equity": 9865.45,
       "bench": 131.22
+    },
+    {
+      "day": "2026-12-24",
+      "equity": 9885.47,
+      "bench": 132.06
     }
   ],
-  "consecutive_losses": 4,
-  "peak_from_index": 35
+  "consecutive_losses": 0,
+  "peak_from_index": 52
 }
