@@ -1245,20 +1245,14 @@
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-24T21:26:13+00:00",
-  "ny": "2026-12-24 16:26",
-  "status": "klaar voor vandaag",
-  "log": []
+  "tijd": "2026-12-25T15:01:30+00:00",
+  "ny": "2026-12-25 10:01",
+  "status": "beurs dicht",
+  "log": [
+   "Geen koersen van vandaag: de beurs is dicht (feestdag) of Yahoo heeft nog niets."
+  ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-22T18:46:30+00:00",
-   "ny": "2026-12-22 13:46",
-   "status": "alleen verkopen (kill switch aan)",
-   "log": [
-    "Niets gekocht: de bot mag nu alleen verkopen."
-   ]
-  },
   {
    "tijd": "2026-12-22T19:01:30+00:00",
    "ny": "2026-12-22 14:01",
@@ -1735,6 +1729,14 @@
    "ny": "2026-12-24 16:26",
    "status": "klaar voor vandaag",
    "log": []
+  },
+  {
+   "tijd": "2026-12-25T15:01:30+00:00",
+   "ny": "2026-12-25 10:01",
+   "status": "beurs dicht",
+   "log": [
+    "Geen koersen van vandaag: de beurs is dicht (feestdag) of Yahoo heeft nog niets."
+   ]
   }
  ],
  "dagcontext": {
