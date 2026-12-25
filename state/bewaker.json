@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-24T20:00:30+00:00",
+ "tijd": "2026-12-25T08:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -14,11 +14,11 @@
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
-   "stop": 94.7229,
+   "stop": 95.3679,
    "actie": "boven de stop-loss",
    "koers_t212": 100.8,
    "koers_yahoo": 100.8,
-   "afstand_pct": 0.0642
+   "afstand_pct": 0.057
   },
   {
    "ticker": "DSFIR.AS",
@@ -32,20 +32,20 @@
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
-   "stop": 127.0628,
+   "stop": 128.456,
    "actie": "boven de stop-loss",
    "koers_t212": 136.27,
    "koers_yahoo": 136.04,
-   "afstand_pct": 0.0725
+   "afstand_pct": 0.0608
   },
   {
    "ticker": "WKL.AS",
    "t212": "WKLa_EQ",
-   "stop": 92.1286,
+   "stop": 92.84,
    "actie": "boven de stop-loss",
    "koers_t212": 97.88,
    "koers_yahoo": 97.88,
-   "afstand_pct": 0.0624
+   "afstand_pct": 0.0543
   }
  ],
  "verkocht": [],
@@ -695,5 +695,5 @@
    ]
   }
  ],
- "rondes_vandaag": 47
+ "rondes_vandaag": 1
 }
