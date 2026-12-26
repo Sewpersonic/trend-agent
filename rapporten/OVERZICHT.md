@@ -1,4 +1,4 @@
-# Dagoverzicht 2026-12-24
+# Dagoverzicht 2026-12-25
 
 _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
@@ -6,8 +6,8 @@ _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
 | Bot | Waarde | Vandaag | Sinds start | Tegenover wereld-ETF |
 | --- | --- | --- | --- | --- |
-| Investeerder | €9.465,95 | €41,02 (+0,44%) | -5,34% | -5,05% (ETF -0,15% sinds 2026-10-13) |
-| Trend-agent | €9.885,47 | €20,02 (+0,20%) | -1,15% | -1,14% (ETF -0,15% sinds 2026-10-13) |
+| Investeerder | €9.473,45 | €7,50 (+0,08%) | -5,27% | -4,98% (ETF -0,15% sinds 2026-10-13) |
+| Trend-agent | €9.888,61 | €3,14 (+0,03%) | -1,11% | -1,11% (ETF -0,15% sinds 2026-10-13) |
 
 ## Vandaag gedaan
 
@@ -19,37 +19,24 @@ _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
 - De markt stijgt: de kern (wereld-ETF) doet zijn werk, de sterkste aandelen lopen mee.
 - De markt beweegt meer dan normaal: grotere schommelingen in de waarde zijn te verwachten; de spreiding over 60% wereld-ETF dempt dat.
-- Uit de top gevallen: XOM. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2027-01) vervangen door DSFIR.AS.
+- Uit de top gevallen: AMD, CRWD, PANW, TXN, XOM. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2027-01) vervangen door iets anders.
 - BTC-USD, ETH-USD staat onder het 200-daags gemiddelde: bij de volgende herverdeling gaat dat deel naar kas.
 
 **Trend-agent**
 
 - De markt stijgt breed: goede omstandigheden voor trendvolgen.
 - De markt beweegt meer dan normaal: stops worden sneller geraakt. Het risico per trade blijft gelijk, dus de posities worden vanzelf kleiner.
-- Sterk zonder ver weggelopen te zijn: IBE.MC.
-- Er waren trends, maar geen enkele paste binnen de risicoregels (zie Kansen voor de reden per ticker).
+- Maar 0 van de 129 instrumenten zijn een koopbare trend: weinig keus, de bot is daardoor vanzelf voorzichtig.
 
 ## Verlies en risico
 
 - Trend-agent BAYN.DE: €45,27 (+6,2%), +7,6% boven de stop; raakt hij de stop, dan €10,67 verlies.
 - Trend-agent SAN.PA: €24,16 (+3,5%), +5,7% boven de stop; raakt hij de stop, dan €14,87 verlies.
 - Trend-agent DSFIR.AS: €12,91 (+1,1%), +5,4% boven de stop; raakt hij de stop, dan €49,11 verlies.
-- Trend-agent DIS: €91,25 (+7,9%), +6,1% boven de stop; raakt hij de stop, dan €17,22 winst vastgezet.
+- Trend-agent DIS: €94,38 (+7,9%), +6,1% boven de stop; raakt hij de stop, dan €20,18 winst vastgezet.
 - Trend-agent WKL.AS: €45,76 (+4,0%), +5,4% boven de stop; raakt hij de stop, dan €15,72 verlies.
 - Trend-agent remmen: +0,0% vanaf de top (grens -10%), 0 van 3 verliestrades op rij.
-- Investeerder: €138,91 op de beleggingen; grootste verlies AMD -€93,72 (-15,6%).
-
-## Beste kansen volgens de trend-agent
-
-_Wat de oefenbot met nepgeld zou doen; geen advies. Uitleg per ticker in het trend-rapport._
-
-| Ticker | Instapmoment | Plan van de bot | Max verlies | Status |
-| --- | --- | --- | --- | --- |
-| Thales (HO.PA) | opgelopen | 3 x rond 283.24 EUR, stop 270.78 | €39,39 | niet gekocht: RSI 76 boven de grens 75 |
-| Disney (DIS) | neutraal | 10 x rond 136.34 USD, stop 131.13 | €50,68 | al in bezit |
-| Wolters Kluwer (WKL.AS) | neutraal | 14 x rond 97.93 EUR, stop 94.57 | €49,04 | al in bezit |
-| Iberdrola (IBE.MC) | gunstig | 68 x rond 23.91 EUR, stop 23.19 | €51,06 | niet gekocht: risicobudget of kas was op |
-| Cisco (CSCO) | opgelopen | 5 x rond 133.30 USD, stop 123.25 | €48,93 | niet gekocht: RSI 76 boven de grens 75 |
+- Investeerder: €146,42 op de beleggingen; grootste verlies AMD -€92,42 (-15,4%).
 
 ## Wat de grafieken laten zien
 
@@ -82,16 +69,16 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 52 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -5,05% |
+| Oefentijd | ⏳ | 53 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -4,98% |
 | Daling niet veel dieper dan de ETF | ❌ | bot -13,37%, ETF -7,30% |
 
 **Trend-agent:** Nog niet klaar: een eis wordt niet gehaald. Blijven oefenen en kijken waarom.
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 53 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -1,14% |
+| Oefentijd | ⏳ | 54 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -1,11% |
 | Grootste daling onder 5% | ✅ | grootste daling tot nu toe -4,28% |
 | Genoeg afgesloten trades | ✅ | 20 trades |
 | Gemiddeld winst per trade | ❌ | gemiddeld -0,36 R |
@@ -100,29 +87,29 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 
 - Investeerder: status **OK**, 131 van 131 koersen opgehaald, marktregime stijgend-hoog.
 - Koersbronnen: 69 bevestigd door twee bronnen, 62 uit één bron, 0 afwijkend. Wisselkoers: bevestigd.
-- 21 koersen waren niet bijgewerkt; die instrumenten zijn vandaag niet gekocht.
-- Niet gekocht door verdachte data: ADS.DE, ALV.DE, BAS.DE, BAYN.DE, BMW.DE, DB1.DE, DBK.DE, DTE.DE, ENEL.MI, ENR.DE, IFX.DE, ISP.MI, MBG.DE, MTX.DE, MUV2.DE, NOKIA.HE, RACE.MI, RHM.DE, SAP.DE, SIE.DE, UCG.MI.
-- SAP.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen
-- SIE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen
-- ALV.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen
-- DTE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen
-- RHM.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen
-- IFX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen
+- 129 koersen waren niet bijgewerkt; die instrumenten zijn vandaag niet gekocht.
+- Niet gekocht door verdachte data: AAPL, ABBV, ABN.AS, ABT, AD.AS, ADBE, ADS.DE, ADYEN.AS, AI.PA, AIR.PA, AKZA.AS, ALV.DE, AMAT, AMD, AMZN, ANET, ASM.AS, ASML.AS, ASRNL.AS, AVGO, BAC, BAS.DE, BAYN.DE, BESI.AS, BKNG, BMW.DE, BNP.PA, BRK-B, CAT, COST, CRM, CRWD, CS.PA, CSCO, CVX, DB1.DE, DBK.DE, DG.PA, DIS, DSFIR.AS, DTE.DE, EL.PA, ENEL.MI, ENR.DE, GE, GLD, GOOGL, GS, HD, HEIA.AS, HO.PA, HON, IBE.MC, IFX.DE, INGA.AS, INTU, ISP.MI, ISRG, ITX.MC, IWDA.AS, JNJ, JPM, KLAC, KO, KPN.AS, LIN, LLY, LMT, LRCX, MA, MBG.DE, MC.PA, MCD, META, MRK, MS, MSFT, MT.AS, MTX.DE, MU, MUV2.DE, NEE, NFLX, NKE, NN.AS, NOKIA.HE, NOW, NVDA, OR.PA, ORCL, PANW, PEP, PG, PHIA.AS, PLTR, PRX.AS, QCOM, QQQ, RACE.MI, RAND.AS, RHM.DE, RMS.PA, RTX, SAF.PA, SAN.MC, SAN.PA, SAP.DE, SHELL.AS, SIE.DE, SMH, SPY, SU.PA, T, TMO, TSLA, TTE.PA, TXN, UBER, UCG.MI, UMG.AS, UNA.AS, UNH, UNP, V, VZ, WKL.AS, WMT, XLE, XOM.
+- Alle koersen uit US lopen achter (nieuwste 24-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.
+- Alle koersen uit EU lopen achter (nieuwste 24-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.
+- AAPL: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen
+- MSFT: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen
+- NVDA: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen
+- AMZN: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen
 - Trend-agent: status **OK**, 129 van 129 koersen opgehaald, marktregime stijgend-hoog.
 - Koersbronnen: 69 bevestigd door twee bronnen, 60 uit één bron, 0 afwijkend. Wisselkoers: bevestigd.
-- 21 koersen waren niet bijgewerkt; die instrumenten zijn vandaag niet gekocht.
-- Niet gekocht door verdachte data: ADS.DE, ALV.DE, BAS.DE, BAYN.DE, BMW.DE, DB1.DE, DBK.DE, DTE.DE, ENEL.MI, ENR.DE, IFX.DE, ISP.MI, MBG.DE, MTX.DE, MUV2.DE, NOKIA.HE, RACE.MI, RHM.DE, SAP.DE, SIE.DE, UCG.MI.
-- Noodrem (4 verliestrades op rij) na 5 handelsdagen vanzelf weer uit (regel die jij zelf hebt aangezet).
-- SAP.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht
-- SIE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht
-- ALV.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht
-- DTE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht
-- RHM.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht
+- 129 koersen waren niet bijgewerkt; die instrumenten zijn vandaag niet gekocht.
+- Niet gekocht door verdachte data: AAPL, ABBV, ABN.AS, ABT, AD.AS, ADBE, ADS.DE, ADYEN.AS, AI.PA, AIR.PA, AKZA.AS, ALV.DE, AMAT, AMD, AMZN, ANET, ASM.AS, ASML.AS, ASRNL.AS, AVGO, BAC, BAS.DE, BAYN.DE, BESI.AS, BKNG, BMW.DE, BNP.PA, BRK-B, CAT, COST, CRM, CRWD, CS.PA, CSCO, CVX, DB1.DE, DBK.DE, DG.PA, DIS, DSFIR.AS, DTE.DE, EL.PA, ENEL.MI, ENR.DE, GE, GLD, GOOGL, GS, HD, HEIA.AS, HO.PA, HON, IBE.MC, IFX.DE, INGA.AS, INTU, ISP.MI, ISRG, ITX.MC, IWDA.AS, JNJ, JPM, KLAC, KO, KPN.AS, LIN, LLY, LMT, LRCX, MA, MBG.DE, MC.PA, MCD, META, MRK, MS, MSFT, MT.AS, MTX.DE, MU, MUV2.DE, NEE, NFLX, NKE, NN.AS, NOKIA.HE, NOW, NVDA, OR.PA, ORCL, PANW, PEP, PG, PHIA.AS, PLTR, PRX.AS, QCOM, QQQ, RACE.MI, RAND.AS, RHM.DE, RMS.PA, RTX, SAF.PA, SAN.MC, SAN.PA, SAP.DE, SHELL.AS, SIE.DE, SMH, SPY, SU.PA, T, TMO, TSLA, TTE.PA, TXN, UBER, UCG.MI, UMG.AS, UNA.AS, UNH, UNP, V, VZ, WKL.AS, WMT, XLE, XOM.
+- Alle koersen uit US lopen achter (nieuwste 24-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.
+- Alle koersen uit EU lopen achter (nieuwste 24-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.
+- AAPL: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht
+- MSFT: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht
+- NVDA: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht
+- AMZN: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht
 
 _GitHub startte deze ronde 4 uur later dan gepland. De koersen zijn die van de slotkoers van deze handelsdag; de vertraging verandert daar niets aan._
 
 ## Details
 
-- Investeerder: [2026-12-24-investeerder.md](2026-12-24-investeerder.md)
-- Trend-agent: [2026-12-24.md](2026-12-24.md)
+- Investeerder: [2026-12-25-investeerder.md](2026-12-25-investeerder.md)
+- Trend-agent: [2026-12-25.md](2026-12-25.md)
 - Excel: `investeerder.xlsx` en `trend-agent.xlsx` (met tabblad Grafieken)

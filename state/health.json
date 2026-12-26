@@ -1,101 +1,425 @@
 {
  "trend": {
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "status": "OK",
   "versie": "trend-1.1-eaf4f8",
   "waarschuwingen": [
-   "Noodrem (4 verliestrades op rij) na 5 handelsdagen vanzelf weer uit (regel die jij zelf hebt aangezet).",
-   "SAP.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "SIE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "ALV.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "DTE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "RHM.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "IFX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "MBG.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "BMW.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "BAS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "BAYN.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "MUV2.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "DBK.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "ADS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "DB1.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "ENR.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "MTX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "ISP.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "UCG.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht",
-   "ENEL.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet gekocht"
+   "Alle koersen uit US lopen achter (nieuwste 24-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.",
+   "Alle koersen uit EU lopen achter (nieuwste 24-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.",
+   "AAPL: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "MSFT: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "NVDA: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "AMZN: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "GOOGL: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "META: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "AVGO: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "TSLA: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "AMD: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "MU: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "ORCL: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "CRM: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "NFLX: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "PLTR: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "CRWD: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "PANW: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "ANET: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht",
+   "JPM: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht"
   ],
   "gevraagd": 129,
   "ok": 129,
   "mislukt": 0,
   "verdacht": {
+   "AAPL": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MSFT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NVDA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AMZN": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GOOGL": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "META": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AVGO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TSLA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AMD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MU": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ORCL": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CRM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NFLX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PLTR": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CRWD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PANW": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ANET": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "JPM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "V": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LLY": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "COST": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "XOM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BRK-B": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UNH": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "JNJ": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PG": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ABBV": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MRK": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PEP": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "KO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "WMT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BAC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CVX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ADBE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CSCO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "QCOM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TXN": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AMAT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LRCX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "KLAC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NOW": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "INTU": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UBER": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CAT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "RTX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LMT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HON": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UNP": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ISRG": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TMO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ABT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MCD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "DIS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "T": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "VZ": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NEE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LIN": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BKNG": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NKE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SPY": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "QQQ": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SMH": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "XLE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GLD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ASML.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ASM.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BESI.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ADYEN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "INGA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SHELL.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PRX.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AD.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HEIA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "WKL.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
    "SAP.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "SIE.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ALV.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "DTE.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "RHM.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "IFX.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
+   ],
+   "MC.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "OR.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TTE.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SU.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AIR.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BNP.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PHIA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UNA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ABN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ASRNL.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "KPN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "RAND.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UMG.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AKZA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MT.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "DSFIR.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
    ],
    "MBG.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "BMW.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "BAS.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "BAYN.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "MUV2.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "DBK.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ADS.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "DB1.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ENR.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "MTX.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
+   ],
+   "SAN.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AI.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SAF.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "EL.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "RMS.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CS.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "DG.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HO.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ITX.MC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SAN.MC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "IBE.MC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
    ],
    "ISP.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "UCG.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ENEL.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "RACE.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "NOKIA.HE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
+   ],
+   "IWDA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
    ]
   },
   "wisselkoers": "ok",
   "regime": "stijgend-hoog",
-  "verouderd": 21,
+  "verouderd": 129,
   "bronnen": {
    "koersen": {
     "bevestigd": 69,
@@ -107,105 +431,429 @@
    "verzoeken_tweede_bron": 69,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-25T02:41:22+00:00"
+  "vastgelegd_utc": "2026-12-26T02:27:48+00:00"
  },
  "investeerder": {
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "status": "OK",
   "versie": "investeerder-1.0-64ce27",
   "waarschuwingen": [
-   "SAP.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "SIE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "ALV.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "DTE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "RHM.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "IFX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "MBG.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "BMW.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "BAS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "BAYN.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "MUV2.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "DBK.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "ADS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "DB1.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "ENR.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "MTX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "ISP.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "UCG.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "ENEL.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "RACE.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen"
+   "Alle koersen uit US lopen achter (nieuwste 24-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.",
+   "Alle koersen uit EU lopen achter (nieuwste 24-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.",
+   "AAPL: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "MSFT: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "NVDA: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "AMZN: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "GOOGL: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "META: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "AVGO: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "TSLA: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "AMD: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "MU: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "ORCL: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "CRM: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "NFLX: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "PLTR: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "CRWD: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "PANW: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "ANET: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "JPM: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen"
   ],
   "gevraagd": 131,
   "ok": 131,
   "mislukt": 0,
   "verdacht": {
+   "AAPL": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MSFT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NVDA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AMZN": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GOOGL": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "META": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AVGO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TSLA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AMD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MU": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ORCL": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CRM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NFLX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PLTR": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CRWD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PANW": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ANET": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "JPM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "V": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LLY": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "COST": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "XOM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BRK-B": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UNH": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "JNJ": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PG": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ABBV": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MRK": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PEP": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "KO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "WMT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BAC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CVX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ADBE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CSCO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "QCOM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TXN": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AMAT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LRCX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "KLAC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NOW": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "INTU": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UBER": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CAT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "RTX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LMT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HON": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UNP": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ISRG": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TMO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ABT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MCD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "DIS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "T": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "VZ": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NEE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LIN": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BKNG": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NKE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SPY": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "QQQ": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SMH": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "XLE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GLD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ASML.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ASM.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BESI.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ADYEN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "INGA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SHELL.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PRX.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AD.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HEIA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "WKL.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
    "SAP.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "SIE.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ALV.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "DTE.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "RHM.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "IFX.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
+   ],
+   "MC.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "OR.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TTE.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SU.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AIR.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BNP.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PHIA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UNA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ABN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ASRNL.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "KPN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "RAND.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UMG.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AKZA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MT.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "DSFIR.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
    ],
    "MBG.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "BMW.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "BAS.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "BAYN.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "MUV2.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "DBK.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ADS.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "DB1.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ENR.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "MTX.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
+   ],
+   "SAN.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AI.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SAF.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "EL.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "RMS.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CS.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "DG.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HO.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ITX.MC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SAN.MC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "IBE.MC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
    ],
    "ISP.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "UCG.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ENEL.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "RACE.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "NOKIA.HE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
+   ],
+   "IWDA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
    ]
   },
   "wisselkoers": "ok",
   "regime": "stijgend-hoog",
-  "verouderd": 21,
+  "verouderd": 129,
   "bronnen": {
    "koersen": {
     "bevestigd": 69,
@@ -217,108 +865,435 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-25T02:42:01+00:00"
+  "vastgelegd_utc": "2026-12-26T02:28:24+00:00"
  },
  "rustig": {
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "status": "OK",
   "versie": "rustig-1.0-d93fef",
   "waarschuwingen": [
-   "SAP.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "SIE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "ALV.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "DTE.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "RHM.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "IFX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "MBG.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "BMW.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "BAS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "BAYN.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "MUV2.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "DBK.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "ADS.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "DB1.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "ENR.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "MTX.DE: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "ISP.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "UCG.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "ENEL.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen",
-   "RACE.MI: verdachte data (koers niet bijgewerkt (laatste 23-12, verwacht 24-12)), niet nieuw gekozen"
+   "Alle koersen uit US lopen achter (nieuwste 24-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.",
+   "Alle koersen uit EU lopen achter (nieuwste 24-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.",
+   "AAPL: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "MSFT: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "NVDA: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "AMZN: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "GOOGL: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "META: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "AVGO: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "TSLA: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "AMD: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "MU: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "ORCL: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "CRM: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "NFLX: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "PLTR: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "CRWD: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "PANW: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "ANET: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen",
+   "JPM: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet nieuw gekozen"
   ],
   "gevraagd": 133,
   "ok": 133,
   "mislukt": 0,
   "verdacht": {
+   "AAPL": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MSFT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NVDA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AMZN": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GOOGL": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "META": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AVGO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TSLA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AMD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MU": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ORCL": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CRM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NFLX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PLTR": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CRWD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PANW": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ANET": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "JPM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "V": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LLY": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "COST": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "XOM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BRK-B": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UNH": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "JNJ": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PG": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ABBV": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MRK": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PEP": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "KO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "WMT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BAC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CVX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ADBE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CSCO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "QCOM": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TXN": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AMAT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LRCX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "KLAC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NOW": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "INTU": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UBER": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CAT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "RTX": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LMT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HON": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UNP": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ISRG": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TMO": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ABT": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MCD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "DIS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "T": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "VZ": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NEE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "LIN": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BKNG": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NKE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SPY": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "QQQ": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SMH": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "XLE": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "GLD": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ASML.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ASM.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BESI.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ADYEN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "INGA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SHELL.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PRX.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AD.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HEIA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "WKL.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
    "SAP.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "SIE.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ALV.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "DTE.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "RHM.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "IFX.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
+   ],
+   "MC.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "OR.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "TTE.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SU.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AIR.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "BNP.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "PHIA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UNA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ABN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "NN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ASRNL.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "KPN.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "RAND.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "UMG.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AKZA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "MT.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "DSFIR.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
    ],
    "MBG.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "BMW.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "BAS.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "BAYN.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "MUV2.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "DBK.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ADS.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "DB1.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ENR.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "MTX.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
+   ],
+   "SAN.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "AI.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SAF.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "EL.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "RMS.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "CS.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "DG.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "HO.PA": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "ITX.MC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "SAN.MC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "IBE.MC": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
    ],
    "ISP.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "UCG.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "ENEL.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "RACE.MI": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ],
    "NOKIA.HE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
+   ],
+   "IWDA.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
+   ],
+   "IBGS.AS": [
+    "koers niet bijgewerkt (laatste 24-12, verwacht 25-12)"
    ],
    "4GLD.DE": [
-    "koers niet bijgewerkt (laatste 23-12, verwacht 24-12)"
+    "koers niet bijgewerkt (laatste 23-12, verwacht 25-12)"
    ]
   },
   "wisselkoers": "ok",
   "regime": "stijgend-hoog",
-  "verouderd": 22,
+  "verouderd": 131,
   "bronnen": {
    "koersen": {
     "bevestigd": 69,
@@ -330,6 +1305,6 @@
    "verzoeken_tweede_bron": 0,
    "afwijkend": []
   },
-  "vastgelegd_utc": "2026-12-25T02:42:27+00:00"
+  "vastgelegd_utc": "2026-12-26T02:28:53+00:00"
  }
 }
