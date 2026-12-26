@@ -106,7 +106,7 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 - NVDA: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht
 - AMZN: verdachte data (koers niet bijgewerkt (laatste 24-12, verwacht 25-12)), niet gekocht
 
-_GitHub startte deze ronde 4 uur later dan gepland. De koersen zijn die van de slotkoers van deze handelsdag; de vertraging verandert daar niets aan._
+_GitHub startte deze ronde 9 uur later dan gepland. De koersen zijn die van de slotkoers van deze handelsdag; de vertraging verandert daar niets aan._
 
 ## Details
 
