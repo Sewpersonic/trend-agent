@@ -28,8 +28,8 @@ _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 - **Markt (IWDA.AS):** koers 132,06, 6,3% boven het 200-daags gemiddelde (124,23); de afgelopen maand +4,2%. Trend: **stijgend**.
 - **Beweeglijkheid:** 21% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
 - **Breedte:** 82 van de 129 instrumenten staan boven hun 200-daags gemiddelde (64%; EU 39 van 60, US 43 van 69).
-- **BTC-USD:** 28,2% onder het 200-daags gemiddelde (blijft in kas).
-- **ETH-USD:** 23,4% onder het 200-daags gemiddelde (blijft in kas).
+- **BTC-USD:** 27,2% onder het 200-daags gemiddelde (blijft in kas).
+- **ETH-USD:** 22,0% onder het 200-daags gemiddelde (blijft in kas).
 
 **Wat de bot eruit haalt**
 
