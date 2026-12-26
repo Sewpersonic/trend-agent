@@ -1,23 +1,23 @@
 {
- "gemaakt": "2026-12-19T12:47:42+00:00",
- "uitbraken": 143,
+ "gemaakt": "2026-12-26T13:45:36+00:00",
+ "uitbraken": 145,
  "tabel": {
   "totaal": {
-   "n": 143,
-   "winst_pct": 0.559,
-   "gem_r": 0.067
+   "n": 145,
+   "winst_pct": 0.552,
+   "gem_r": 0.059
   },
   "kenmerken": {
    "Daggrafiek van het aandeel": {
     "geen duidelijke richting": {
-     "n": 67,
-     "winst_pct": 0.627,
-     "gem_r": 0.144
+     "n": 68,
+     "winst_pct": 0.618,
+     "gem_r": 0.126
     },
     "dalende trend": {
-     "n": 21,
-     "winst_pct": 0.571,
-     "gem_r": 0.188
+     "n": 22,
+     "winst_pct": 0.545,
+     "gem_r": 0.176
     },
     "stijgende trend": {
      "n": 55,
@@ -27,9 +27,9 @@
    },
    "Plek in het bereik van 3 maanden": {
     "midden in het bereik": {
-     "n": 90,
-     "winst_pct": 0.533,
-     "gem_r": 0.024
+     "n": 92,
+     "winst_pct": 0.522,
+     "gem_r": 0.012
     },
     "onderaan het bereik": {
      "n": 35,
@@ -49,21 +49,21 @@
      "gem_r": 0.12
     },
     "markt zonder richting": {
-     "n": 75,
-     "winst_pct": 0.507,
-     "gem_r": 0.02
+     "n": 77,
+     "winst_pct": 0.494,
+     "gem_r": 0.005
     }
    },
    "Tijdstip van kopen (New York)": {
     "10:00-10:59": {
-     "n": 85,
-     "winst_pct": 0.565,
-     "gem_r": 0.025
+     "n": 86,
+     "winst_pct": 0.558,
+     "gem_r": 0.024
     },
     "11:00-11:59": {
-     "n": 42,
-     "winst_pct": 0.476,
-     "gem_r": -0.002
+     "n": 43,
+     "winst_pct": 0.465,
+     "gem_r": -0.026
     },
     "12:00-12:30": {
      "n": 16,
@@ -73,14 +73,14 @@
    },
    "Extra handel in het eerste half uur": {
     "1,5-2,5x": {
-     "n": 58,
-     "winst_pct": 0.534,
-     "gem_r": 0.064
+     "n": 59,
+     "winst_pct": 0.525,
+     "gem_r": 0.045
     },
     "1,2-1,5x": {
-     "n": 72,
-     "winst_pct": 0.556,
-     "gem_r": 0.035
+     "n": 73,
+     "winst_pct": 0.548,
+     "gem_r": 0.033
     },
     "meer dan 2,5x": {
      "n": 13,
@@ -95,43 +95,43 @@
      "gem_r": 0.025
     },
     "normaal (1-2%)": {
-     "n": 54,
-     "winst_pct": 0.611,
-     "gem_r": 0.048
+     "n": 55,
+     "winst_pct": 0.6,
+     "gem_r": 0.028
     },
     "breed (>2%)": {
-     "n": 46,
-     "winst_pct": 0.565,
-     "gem_r": 0.129
+     "n": 47,
+     "winst_pct": 0.553,
+     "gem_r": 0.125
     }
    },
    "Opening t.o.v. gisteren": {
     "veel hoger geopend (>2%)": {
-     "n": 32,
-     "winst_pct": 0.469,
-     "gem_r": -0.106
+     "n": 33,
+     "winst_pct": 0.485,
+     "gem_r": -0.102
     },
     "rond gisteren": {
      "n": 22,
-     "winst_pct": 0.455,
-     "gem_r": 0.03
+     "winst_pct": 0.5,
+     "gem_r": 0.088
     },
     "hoger geopend": {
-     "n": 48,
-     "winst_pct": 0.583,
-     "gem_r": -0.012
+     "n": 50,
+     "winst_pct": 0.54,
+     "gem_r": -0.05
     },
     "lager geopend": {
-     "n": 41,
-     "winst_pct": 0.659,
-     "gem_r": 0.316
+     "n": 40,
+     "winst_pct": 0.65,
+     "gem_r": 0.311
     }
    },
    "Markt op het moment van kopen": {
     "licht hoger (<0,3%)": {
-     "n": 73,
-     "winst_pct": 0.507,
-     "gem_r": -0.039
+     "n": 75,
+     "winst_pct": 0.493,
+     "gem_r": -0.053
     },
     "hoger (0,3-0,8%)": {
      "n": 57,
@@ -149,21 +149,21 @@
  "toets": {
   "genoeg": true,
   "leer_dagen": 24,
-  "test_dagen": 16,
+  "test_dagen": 17,
   "vanaf": "2026-10-29",
   "per_oordeel": {
    "gemiddeld": {
-    "n": 64,
-    "gem_r": -0.028,
-    "winst_pct": 0.5
+    "n": 67,
+    "gem_r": -0.034,
+    "winst_pct": 0.493
    },
    "gunstig": {
-    "n": 5,
-    "gem_r": 0.76,
-    "winst_pct": 0.8
+    "n": 4,
+    "gem_r": 0.804,
+    "winst_pct": 0.75
    }
   },
   "werkt": false
  },
- "zin": "Toets op 16 latere dagen die de indicatie nooit zag: gunstig +0,76 R (5 uitbraken), gemiddeld −0,03 R (64 uitbraken), ongunstig –. Nog geen duidelijk verschil: gebruik de indicatie voorlopig alleen als informatie."
+ "zin": "Toets op 17 latere dagen die de indicatie nooit zag: gunstig +0,80 R (4 uitbraken), gemiddeld −0,03 R (67 uitbraken), ongunstig –. Nog geen duidelijk verschil: gebruik de indicatie voorlopig alleen als informatie."
 }
