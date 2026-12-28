@@ -1208,11 +1208,65 @@
   "begin": 9799.83,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-28T10:00:00",
-  "traded": [],
+  "prev": "2026-12-28T10:15:00",
+  "traded": [
+   "GLD",
+   "QQQ"
+  ],
   "notities": [],
   "trades": [],
-  "open": {}
+  "open": {
+   "QQQ": {
+    "ticker": "QQQ",
+    "qty": 3,
+    "entry": 677.2284596557616,
+    "stop": 672.1900024414062,
+    "target": 687.3053740844724,
+    "t_in": "2026-12-28T10:15:00",
+    "risk": 15.115371643066169,
+    "ctx": {
+     "tijd": "10:15",
+     "rvol": 1.79,
+     "or_breedte": 0.0063,
+     "boven_range": 0.0008,
+     "markt_vandaag": 0.0013,
+     "dag_tot_nu": 0.0014,
+     "gap": -0.007,
+     "dagtrend": "zijwaarts",
+     "plek": "midden in het bereik",
+     "terugval": false,
+     "boven_sma50": true,
+     "markt_dagtrend": "stijgend",
+     "indicatie": "gemiddeld",
+     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 56% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
+    }
+   },
+   "GLD": {
+    "ticker": "GLD",
+    "qty": 7,
+    "entry": 329.1544852294922,
+    "stop": 328.04998779296875,
+    "target": 331.3634801025391,
+    "t_in": "2026-12-28T10:15:00",
+    "risk": 7.731482055664117,
+    "ctx": {
+     "tijd": "10:15",
+     "rvol": 1.75,
+     "or_breedte": 0.003,
+     "boven_range": 0.0003,
+     "markt_vandaag": 0.0013,
+     "dag_tot_nu": 0.0005,
+     "gap": -0.0105,
+     "dagtrend": "dalend",
+     "plek": "midden in het bereik",
+     "terugval": false,
+     "boven_sma50": false,
+     "markt_dagtrend": "stijgend",
+     "indicatie": "gemiddeld",
+     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 55% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
+    }
+   }
+  }
  },
  "gem_vol": {
   "AAPL": 5324182.3,
@@ -1243,24 +1297,70 @@
   "GLD": 1257330.8
  },
  "uitgesloten": {},
- "open_nu": [],
+ "open_nu": [
+  {
+   "ticker": "QQQ",
+   "qty": 3,
+   "entry": 677.2284596557616,
+   "stop": 672.1900024414062,
+   "target": 687.3053740844724,
+   "risk": 15.115371643066169,
+   "ctx": {
+    "tijd": "10:15",
+    "rvol": 1.79,
+    "or_breedte": 0.0063,
+    "boven_range": 0.0008,
+    "markt_vandaag": 0.0013,
+    "dag_tot_nu": 0.0014,
+    "gap": -0.007,
+    "dagtrend": "zijwaarts",
+    "plek": "midden in het bereik",
+    "terugval": false,
+    "boven_sma50": true,
+    "markt_dagtrend": "stijgend",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 56% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
+   },
+   "t_in": "10:15",
+   "koers": 676.8900146484375
+  },
+  {
+   "ticker": "GLD",
+   "qty": 7,
+   "entry": 329.1544852294922,
+   "stop": 328.04998779296875,
+   "target": 331.3634801025391,
+   "risk": 7.731482055664117,
+   "ctx": {
+    "tijd": "10:15",
+    "rvol": 1.75,
+    "or_breedte": 0.003,
+    "boven_range": 0.0003,
+    "markt_vandaag": 0.0013,
+    "dag_tot_nu": 0.0005,
+    "gap": -0.0105,
+    "dagtrend": "dalend",
+    "plek": "midden in het bereik",
+    "terugval": false,
+    "boven_sma50": false,
+    "markt_dagtrend": "stijgend",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 55% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
+   },
+   "t_in": "10:15",
+   "koers": 328.989990234375
+  }
+ ],
  "laatste_ronde": {
-  "tijd": "2026-12-28T15:01:30+00:00",
-  "ny": "2026-12-28 10:01",
+  "tijd": "2026-12-28T15:16:30+00:00",
+  "ny": "2026-12-28 10:16",
   "status": "ok",
   "log": [
-   "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: markt staat onder de opening (26x)."
+   "10:15 QQQ: gekocht (3 stuks, uitbraak boven 676.44 met 1.8x volume). Indicatie: Gemiddeld: vergelijkbare uitbraken liepen in 56% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R).",
+   "10:15 GLD: gekocht (7 stuks, uitbraak boven 329.04 met 1.8x volume). Indicatie: Gemiddeld: vergelijkbare uitbraken liepen in 55% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-22T20:16:30+00:00",
-   "ny": "2026-12-22 15:16",
-   "status": "alleen verkopen (kill switch aan)",
-   "log": [
-    "Niets gekocht: de bot mag nu alleen verkopen."
-   ]
-  },
   {
    "tijd": "2026-12-22T20:31:30+00:00",
    "ny": "2026-12-22 15:31",
@@ -1737,6 +1837,15 @@
    "log": [
     "Bekeken: geen aandeel voldeed nu aan alle regels. Meestal: markt staat onder de opening (26x)."
    ]
+  },
+  {
+   "tijd": "2026-12-28T15:16:30+00:00",
+   "ny": "2026-12-28 10:16",
+   "status": "ok",
+   "log": [
+    "10:15 QQQ: gekocht (3 stuks, uitbraak boven 676.44 met 1.8x volume). Indicatie: Gemiddeld: vergelijkbare uitbraken liepen in 56% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R).",
+    "10:15 GLD: gekocht (7 stuks, uitbraak boven 329.04 met 1.8x volume). Indicatie: Gemiddeld: vergelijkbare uitbraken liepen in 55% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
+   ]
   }
  ],
  "dagcontext": {
@@ -1933,6 +2042,6 @@
  "geen_context": false,
  "twelve": {
   "dag": "2026-12-28",
-  "verzoeken": 0
+  "verzoeken": 2
  }
 }
