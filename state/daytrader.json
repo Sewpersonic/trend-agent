@@ -1,6 +1,6 @@
 {
  "start": 10000.0,
- "equity": 9799.83,
+ "equity": 9797.12,
  "dagen": [
   {
    "dag": "2026-10-16",
@@ -392,6 +392,14 @@
    "eind": 9799.83,
    "resultaat": 0.0,
    "trades": 0,
+   "daglimiet": false
+  },
+  {
+   "dag": "2026-12-28",
+   "begin": 9799.83,
+   "eind": 9797.12,
+   "resultaat": -2.71,
+   "trades": 2,
    "daglimiet": false
   }
  ],
@@ -1201,29 +1209,87 @@
     "indicatie": "gemiddeld",
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 48% van de gevallen goed af (gemiddeld −0,03 R; alle uitbraken samen +0,01 R)."
    }
+  },
+  {
+   "dag": "2026-12-28",
+   "ticker": "QQQ",
+   "qty": 3,
+   "instap": 677.2285,
+   "uitstap": 677.0913,
+   "t_in": "10:15",
+   "t_uit": "15:45",
+   "reden": "einde van de dag",
+   "resultaat": -0.41,
+   "r": -0.027,
+   "ctx": {
+    "tijd": "10:15",
+    "rvol": 1.79,
+    "or_breedte": 0.0063,
+    "boven_range": 0.0008,
+    "markt_vandaag": 0.0013,
+    "dag_tot_nu": 0.0014,
+    "gap": -0.007,
+    "dagtrend": "zijwaarts",
+    "plek": "midden in het bereik",
+    "terugval": false,
+    "boven_sma50": true,
+    "markt_dagtrend": "stijgend",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 56% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
+   }
+  },
+  {
+   "dag": "2026-12-28",
+   "ticker": "GLD",
+   "qty": 7,
+   "instap": 329.1545,
+   "uitstap": 328.8255,
+   "t_in": "10:15",
+   "t_uit": "15:45",
+   "reden": "einde van de dag",
+   "resultaat": -2.3,
+   "r": -0.298,
+   "ctx": {
+    "tijd": "10:15",
+    "rvol": 1.75,
+    "or_breedte": 0.003,
+    "boven_range": 0.0003,
+    "markt_vandaag": 0.0013,
+    "dag_tot_nu": 0.0005,
+    "gap": -0.0105,
+    "dagtrend": "dalend",
+    "plek": "midden in het bereik",
+    "terugval": false,
+    "boven_sma50": false,
+    "markt_dagtrend": "stijgend",
+    "indicatie": "gemiddeld",
+    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 55% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
+   }
   }
  ],
  "vandaag": {
   "dag": "2026-12-28",
   "begin": 9799.83,
-  "realized": 0.0,
-  "klaar": false,
-  "prev": "2026-12-28T15:30:00",
+  "realized": -2.7144758605955985,
+  "klaar": true,
+  "prev": "2026-12-28T15:45:00",
   "traded": [
    "GLD",
    "QQQ"
   ],
   "notities": [],
-  "trades": [],
-  "open": {
-   "QQQ": {
+  "trades": [
+   {
+    "dag": "2026-12-28",
     "ticker": "QQQ",
     "qty": 3,
-    "entry": 677.2284596557616,
-    "stop": 672.1900024414062,
-    "target": 687.3053740844724,
-    "t_in": "2026-12-28T10:15:00",
-    "risk": 15.115371643066169,
+    "instap": 677.2285,
+    "uitstap": 677.0913,
+    "t_in": "10:15",
+    "t_uit": "15:45",
+    "reden": "einde van de dag",
+    "resultaat": -0.41,
+    "r": -0.027,
     "ctx": {
      "tijd": "10:15",
      "rvol": 1.79,
@@ -1241,14 +1307,17 @@
      "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 56% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
     }
    },
-   "GLD": {
+   {
+    "dag": "2026-12-28",
     "ticker": "GLD",
     "qty": 7,
-    "entry": 329.1544852294922,
-    "stop": 328.04998779296875,
-    "target": 331.3634801025391,
-    "t_in": "2026-12-28T10:15:00",
-    "risk": 7.731482055664117,
+    "instap": 329.1545,
+    "uitstap": 328.8255,
+    "t_in": "10:15",
+    "t_uit": "15:45",
+    "reden": "einde van de dag",
+    "resultaat": -2.3,
+    "r": -0.298,
     "ctx": {
      "tijd": "10:15",
      "rvol": 1.75,
@@ -1266,7 +1335,8 @@
      "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 55% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
     }
    }
-  }
+  ],
+  "open": {}
  },
  "gem_vol": {
   "AAPL": 5324182.3,
@@ -1297,77 +1367,18 @@
   "GLD": 1257330.8
  },
  "uitgesloten": {},
- "open_nu": [
-  {
-   "ticker": "QQQ",
-   "qty": 3,
-   "entry": 677.2284596557616,
-   "stop": 672.1900024414062,
-   "target": 687.3053740844724,
-   "risk": 15.115371643066169,
-   "ctx": {
-    "tijd": "10:15",
-    "rvol": 1.79,
-    "or_breedte": 0.0063,
-    "boven_range": 0.0008,
-    "markt_vandaag": 0.0013,
-    "dag_tot_nu": 0.0014,
-    "gap": -0.007,
-    "dagtrend": "zijwaarts",
-    "plek": "midden in het bereik",
-    "terugval": false,
-    "boven_sma50": true,
-    "markt_dagtrend": "stijgend",
-    "indicatie": "gemiddeld",
-    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 56% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
-   },
-   "t_in": "10:15",
-   "koers": 678.0700073242188
-  },
-  {
-   "ticker": "GLD",
-   "qty": 7,
-   "entry": 329.1544852294922,
-   "stop": 328.04998779296875,
-   "target": 331.3634801025391,
-   "risk": 7.731482055664117,
-   "ctx": {
-    "tijd": "10:15",
-    "rvol": 1.75,
-    "or_breedte": 0.003,
-    "boven_range": 0.0003,
-    "markt_vandaag": 0.0013,
-    "dag_tot_nu": 0.0005,
-    "gap": -0.0105,
-    "dagtrend": "dalend",
-    "plek": "midden in het bereik",
-    "terugval": false,
-    "boven_sma50": false,
-    "markt_dagtrend": "stijgend",
-    "indicatie": "gemiddeld",
-    "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 55% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
-   },
-   "t_in": "10:15",
-   "koers": 328.8988037109375
-  }
- ],
+ "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-28T20:31:30+00:00",
-  "ny": "2026-12-28 15:31",
+  "tijd": "2026-12-28T20:46:30+00:00",
+  "ny": "2026-12-28 15:46",
   "status": "ok",
   "log": [
-   "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   "15:45 QQQ: verkocht aan het einde van de dag",
+   "15:45 GLD: verkocht aan het einde van de dag",
+   "Dag klaar: 2 trades, resultaat -2.71 dollar."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-23T19:31:30+00:00",
-   "ny": "2026-12-23 14:31",
-   "status": "alleen verkopen (kill switch aan)",
-   "log": [
-    "Niets gekocht: de bot mag nu alleen verkopen."
-   ]
-  },
   {
    "tijd": "2026-12-23T19:46:30+00:00",
    "ny": "2026-12-23 14:46",
@@ -1846,6 +1857,16 @@
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-28T20:46:30+00:00",
+   "ny": "2026-12-28 15:46",
+   "status": "ok",
+   "log": [
+    "15:45 QQQ: verkocht aan het einde van de dag",
+    "15:45 GLD: verkocht aan het einde van de dag",
+    "Dag klaar: 2 trades, resultaat -2.71 dollar."
    ]
   }
  ],
