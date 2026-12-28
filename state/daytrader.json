@@ -1208,7 +1208,7 @@
   "begin": 9799.83,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-28T13:45:00",
+  "prev": "2026-12-28T14:00:00",
   "traded": [
    "GLD",
    "QQQ"
@@ -1322,7 +1322,7 @@
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 56% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
    },
    "t_in": "10:15",
-   "koers": 677.8400268554688
+   "koers": 677.22998046875
   },
   {
    "ticker": "GLD",
@@ -1348,26 +1348,18 @@
     "indicatie_tekst": "Gemiddeld: vergelijkbare uitbraken liepen in 55% van de gevallen goed af (gemiddeld +0,08 R; alle uitbraken samen +0,06 R)."
    },
    "t_in": "10:15",
-   "koers": 328.43499755859375
+   "koers": 328.68499755859375
   }
  ],
  "laatste_ronde": {
-  "tijd": "2026-12-28T18:46:30+00:00",
-  "ny": "2026-12-28 13:46",
+  "tijd": "2026-12-28T19:01:30+00:00",
+  "ny": "2026-12-28 14:01",
   "status": "ok",
   "log": [
    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-23T17:46:30+00:00",
-   "ny": "2026-12-23 12:46",
-   "status": "alleen verkopen (kill switch aan)",
-   "log": [
-    "Niets gekocht: de bot mag nu alleen verkopen."
-   ]
-  },
   {
    "tijd": "2026-12-23T18:01:30+00:00",
    "ny": "2026-12-23 13:01",
@@ -1843,6 +1835,14 @@
   {
    "tijd": "2026-12-28T18:46:30+00:00",
    "ny": "2026-12-28 13:46",
+   "status": "ok",
+   "log": [
+    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-28T19:01:30+00:00",
+   "ny": "2026-12-28 14:01",
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
