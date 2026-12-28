@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-28T15:00:30+00:00",
+ "tijd": "2026-12-28T16:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,16 +7,16 @@
    "t212": "BAYNd_EQ",
    "stop": 51.9157,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.52,
-   "koers_yahoo": 55.62,
-   "afstand_pct": 0.0714
+   "koers_t212": 55.86,
+   "koers_yahoo": 55.8,
+   "afstand_pct": 0.076
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 95.3679,
    "actie": "boven de stop-loss",
-   "koers_t212": 101.15,
+   "koers_t212": 101.04,
    "koers_yahoo": 101.26,
    "afstand_pct": 0.0618
   },
@@ -25,32 +25,32 @@
    "t212": "DSMa_EQ",
    "stop": 112.648,
    "actie": "boven de stop-loss",
-   "koers_t212": 119.03,
+   "koers_t212": 118.89,
    "koers_yahoo": 119.0,
-   "afstand_pct": 0.0567
+   "afstand_pct": 0.0564
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
    "stop": 128.456,
    "actie": "boven de stop-loss",
-   "koers_t212": 135.28,
-   "koers_yahoo": 135.28,
-   "afstand_pct": 0.0531
+   "koers_t212": 135.23,
+   "koers_yahoo": 135.23,
+   "afstand_pct": 0.0527
   },
   {
    "ticker": "WKL.AS",
    "t212": "WKLa_EQ",
    "stop": 92.84,
    "actie": "boven de stop-loss",
-   "koers_t212": 97.24,
-   "koers_yahoo": 97.08,
-   "afstand_pct": 0.0474
+   "koers_t212": 97.45,
+   "koers_yahoo": 97.52,
+   "afstand_pct": 0.0504
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: WKL.AS (+4.7%)."
+  "Alles boven de stop-loss. Dichtst bij: WKL.AS (+5.0%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -695,5 +695,5 @@
    ]
   }
  ],
- "rondes_vandaag": 27
+ "rondes_vandaag": 31
 }
