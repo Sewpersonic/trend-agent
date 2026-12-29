@@ -1,56 +1,64 @@
 {
- "tijd": "2026-12-28T20:00:30+00:00",
+ "tijd": "2026-12-29T08:00:30+00:00",
  "status": "ok",
  "posities": [
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 51.9157,
-   "actie": "boven de stop-loss",
-   "koers_t212": 55.96,
-   "koers_yahoo": 55.88,
-   "afstand_pct": 0.0779
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 55.61,
+   "koers_yahoo": null
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
-   "stop": 95.3679,
-   "actie": "boven de stop-loss",
-   "koers_t212": 100.68,
-   "koers_yahoo": 100.94,
-   "afstand_pct": 0.0584
+   "stop": 95.5314,
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 100.79,
+   "koers_yahoo": null
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
    "stop": 112.648,
-   "actie": "boven de stop-loss",
-   "koers_t212": 118.75,
-   "koers_yahoo": 119.05,
-   "afstand_pct": 0.0568
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 118.16,
+   "koers_yahoo": null
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
-   "stop": 128.456,
+   "stop": 128.7981,
    "actie": "boven de stop-loss",
-   "koers_t212": 135.36,
-   "koers_yahoo": 135.36,
-   "afstand_pct": 0.0537
+   "koers_t212": 134.97,
+   "koers_yahoo": 135.29,
+   "afstand_pct": 0.0504
   },
   {
    "ticker": "WKL.AS",
    "t212": "WKLa_EQ",
    "stop": 92.84,
-   "actie": "boven de stop-loss",
-   "koers_t212": 97.14,
-   "koers_yahoo": 97.18,
-   "afstand_pct": 0.0467
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 96.68,
+   "koers_yahoo": null
+  },
+  {
+   "ticker": "TXN",
+   "t212": "TXN_US_EQ",
+   "stop": 272.7333,
+   "actie": "niet in het oefenaccount"
+  },
+  {
+   "ticker": "TSLA",
+   "t212": "TSLA_US_EQ",
+   "stop": 357.2115,
+   "actie": "niet in het oefenaccount"
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: WKL.AS (+4.7%)."
+  "Alles boven de stop-loss. Dichtst bij: DIS (+5.0%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -695,5 +703,5 @@
    ]
   }
  ],
- "rondes_vandaag": 47
+ "rondes_vandaag": 1
 }
