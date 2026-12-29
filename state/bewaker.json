@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-29T14:00:30+00:00",
+ "tijd": "2026-12-29T15:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,62 +7,68 @@
    "t212": "BAYNd_EQ",
    "stop": 51.9157,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.39,
-   "koers_yahoo": 55.46,
-   "afstand_pct": 0.0683
+   "koers_t212": 55.49,
+   "koers_yahoo": 55.5,
+   "afstand_pct": 0.069
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 95.5314,
    "actie": "boven de stop-loss",
-   "koers_t212": 100.64,
-   "koers_yahoo": 100.76,
-   "afstand_pct": 0.0547
+   "koers_t212": 100.83,
+   "koers_yahoo": 100.74,
+   "afstand_pct": 0.0555
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
    "stop": 112.648,
    "actie": "boven de stop-loss",
-   "koers_t212": 118.77,
-   "koers_yahoo": 118.65,
-   "afstand_pct": 0.0543
+   "koers_t212": 118.73,
+   "koers_yahoo": 118.9,
+   "afstand_pct": 0.0555
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
    "stop": 128.7981,
    "actie": "boven de stop-loss",
-   "koers_t212": 135.15,
-   "koers_yahoo": 135.29,
-   "afstand_pct": 0.0504
+   "koers_t212": 135.62,
+   "koers_yahoo": 135.62,
+   "afstand_pct": 0.053
   },
   {
    "ticker": "WKL.AS",
    "t212": "WKLa_EQ",
    "stop": 92.84,
    "actie": "boven de stop-loss",
-   "koers_t212": 97.56,
-   "koers_yahoo": 97.6,
-   "afstand_pct": 0.0513
+   "koers_t212": 97.43,
+   "koers_yahoo": 97.28,
+   "afstand_pct": 0.0494
   },
   {
    "ticker": "TXN",
    "t212": "TXN_US_EQ",
    "stop": 272.7333,
-   "actie": "niet in het oefenaccount"
+   "actie": "boven de stop-loss",
+   "koers_t212": 293.77,
+   "koers_yahoo": 293.77,
+   "afstand_pct": 0.0771
   },
   {
    "ticker": "TSLA",
    "t212": "TSLA_US_EQ",
    "stop": 357.2115,
-   "actie": "niet in het oefenaccount"
+   "actie": "boven de stop-loss",
+   "koers_t212": 388.65,
+   "koers_yahoo": 388.84,
+   "afstand_pct": 0.0885
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: DIS (+5.0%)."
+  "Alles boven de stop-loss. Dichtst bij: WKL.AS (+4.9%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -707,5 +713,5 @@
    ]
   }
  ],
- "rondes_vandaag": 23
+ "rondes_vandaag": 27
 }
