@@ -1,65 +1,8 @@
 {
- "tijd": "2026-12-29T04:22:17+00:00",
- "status": "ok",
- "reden": "",
- "orders": [
-  {
-   "ticker": "TXN_US_EQ",
-   "yahoo": "TXN",
-   "actie": "koop",
-   "quantity": 1.0,
-   "waarde_eur": 276.79,
-   "uitkomst": "geplaatst",
-   "antwoord": {
-    "id": 60250898353,
-    "strategy": "QUANTITY",
-    "type": "MARKET",
-    "ticker": "TXN_US_EQ",
-    "quantity": 1.0,
-    "filledQuantity": 0,
-    "status": "NEW",
-    "currency": "EUR",
-    "extendedHours": false,
-    "initiatedFrom": "API",
-    "side": "BUY",
-    "createdAt": "2026-12-29T06:22:19.502+02:00",
-    "instrument": {
-     "ticker": "TXN_US_EQ",
-     "name": "Texas Instruments",
-     "isin": "US8825081040",
-     "currency": "USD"
-    }
-   }
-  },
-  {
-   "ticker": "TSLA_US_EQ",
-   "yahoo": "TSLA",
-   "actie": "koop",
-   "quantity": 0.5,
-   "waarde_eur": 180.89,
-   "uitkomst": "geplaatst",
-   "antwoord": {
-    "id": 60250898355,
-    "strategy": "QUANTITY",
-    "type": "MARKET",
-    "ticker": "TSLA_US_EQ",
-    "quantity": 0.5,
-    "filledQuantity": 0,
-    "status": "NEW",
-    "currency": "EUR",
-    "extendedHours": false,
-    "initiatedFrom": "API",
-    "side": "BUY",
-    "createdAt": "2026-12-29T06:22:19.702+02:00",
-    "instrument": {
-     "ticker": "TSLA_US_EQ",
-     "name": "Tesla",
-     "isin": "US88160R1014",
-     "currency": "USD"
-    }
-   }
-  }
- ],
+ "tijd": "2026-12-29T07:26:38+00:00",
+ "status": "alleen kijken",
+ "reden": "Alleen gecontroleerd: geen orders geplaatst.",
+ "orders": [],
  "niet_gekoppeld": [],
  "managed": [
   "ABBV_US_EQ",
@@ -88,17 +31,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4929.69,
+  "totalValue": 4929.85,
   "cash": {
-   "availableToTrade": 2376.47,
-   "reservedForOrders": 0,
+   "availableToTrade": 1895.9,
+   "reservedForOrders": 480.56,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 2553.22,
+   "currentValue": 2553.39,
    "totalCost": 2455.91,
    "realizedProfitLoss": -142.42,
-   "unrealizedProfitLoss": 97.31
+   "unrealizedProfitLoss": 97.48
   }
  },
  "posities": [
@@ -109,7 +52,7 @@
     "isin": "NL0000395903",
     "currency": "EUR"
    },
-   "createdAt": "2026-12-17T10:00:19.583+02:00",
+   "createdAt": "2026-12-17T10:00:19.000+02:00",
    "quantity": 6.0,
    "quantityAvailableForTrading": 6.0,
    "quantityInPies": 0,
@@ -151,7 +94,7 @@
     "isin": "CH1216478797",
     "currency": "EUR"
    },
-   "createdAt": "2026-12-16T11:58:59.091+02:00",
+   "createdAt": "2026-12-16T11:58:59.000+02:00",
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
@@ -193,22 +136,33 @@
     "isin": "US2546871060",
     "currency": "USD"
    },
-   "createdAt": "2026-12-17T16:31:34.144+02:00",
+   "createdAt": "2026-12-17T16:31:34.000+02:00",
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 134.93,
+   "currentPrice": 134.97,
    "averagePricePaid": 125.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 586.55,
-    "currentValue": 632.53,
-    "unrealizedProfitLoss": 45.98,
-    "fxImpact": 1.77
+    "currentValue": 632.7,
+    "unrealizedProfitLoss": 46.15,
+    "fxImpact": 1.76
    }
   }
  ],
- "open_orders": [],
+ "open_orders": [
+  {
+   "ticker": "TXN_US_EQ",
+   "quantity": 1.0,
+   "status": "NEW"
+  },
+  {
+   "ticker": "TSLA_US_EQ",
+   "quantity": 0.5,
+   "status": "NEW"
+  }
+ ],
  "schaal": 0.5,
  "koppeling": {
   "BAYN.DE": "BAYNd_EQ",
@@ -220,21 +174,10 @@
   "TSLA": "TSLA_US_EQ"
  },
  "handmatig": {},
- "plan": [
-  {
-   "ticker": "TXN_US_EQ",
-   "yahoo": "TXN",
-   "actie": "koop",
-   "quantity": 1.0,
-   "waarde_eur": 276.79
-  },
-  {
-   "ticker": "TSLA_US_EQ",
-   "yahoo": "TSLA",
-   "actie": "koop",
-   "quantity": 0.5,
-   "waarde_eur": 180.89
-  }
+ "plan": [],
+ "wacht_op": [
+  "TXN_US_EQ",
+  "TSLA_US_EQ"
  ],
  "geschiedenis": [
   {
