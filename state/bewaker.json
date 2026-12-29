@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-29T15:00:30+00:00",
+ "tijd": "2026-12-29T16:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,9 +7,9 @@
    "t212": "BAYNd_EQ",
    "stop": 51.9157,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.49,
-   "koers_yahoo": 55.5,
-   "afstand_pct": 0.069
+   "koers_t212": 55.51,
+   "koers_yahoo": 55.44,
+   "afstand_pct": 0.0692
   },
   {
    "ticker": "SAN.PA",
@@ -17,7 +17,7 @@
    "stop": 95.5314,
    "actie": "boven de stop-loss",
    "koers_t212": 100.83,
-   "koers_yahoo": 100.74,
+   "koers_yahoo": 100.56,
    "afstand_pct": 0.0555
   },
   {
@@ -25,50 +25,50 @@
    "t212": "DSMa_EQ",
    "stop": 112.648,
    "actie": "boven de stop-loss",
-   "koers_t212": 118.73,
-   "koers_yahoo": 118.9,
-   "afstand_pct": 0.0555
+   "koers_t212": 119.17,
+   "koers_yahoo": 119.05,
+   "afstand_pct": 0.0579
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
    "stop": 128.7981,
    "actie": "boven de stop-loss",
-   "koers_t212": 135.62,
-   "koers_yahoo": 135.62,
-   "afstand_pct": 0.053
+   "koers_t212": 134.94,
+   "koers_yahoo": 134.945,
+   "afstand_pct": 0.0477
   },
   {
    "ticker": "WKL.AS",
    "t212": "WKLa_EQ",
    "stop": 92.84,
    "actie": "boven de stop-loss",
-   "koers_t212": 97.43,
-   "koers_yahoo": 97.28,
-   "afstand_pct": 0.0494
+   "koers_t212": 97.65,
+   "koers_yahoo": 97.46,
+   "afstand_pct": 0.0518
   },
   {
    "ticker": "TXN",
    "t212": "TXN_US_EQ",
    "stop": 272.7333,
    "actie": "boven de stop-loss",
-   "koers_t212": 293.77,
-   "koers_yahoo": 293.77,
-   "afstand_pct": 0.0771
+   "koers_t212": 294.1,
+   "koers_yahoo": 294.1,
+   "afstand_pct": 0.0783
   },
   {
    "ticker": "TSLA",
    "t212": "TSLA_US_EQ",
    "stop": 357.2115,
    "actie": "boven de stop-loss",
-   "koers_t212": 388.65,
-   "koers_yahoo": 388.84,
-   "afstand_pct": 0.0885
+   "koers_t212": 386.68,
+   "koers_yahoo": 386.68,
+   "afstand_pct": 0.0825
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: WKL.AS (+4.9%)."
+  "Alles boven de stop-loss. Dichtst bij: DIS (+4.8%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -713,5 +713,5 @@
    ]
   }
  ],
- "rondes_vandaag": 27
+ "rondes_vandaag": 31
 }
