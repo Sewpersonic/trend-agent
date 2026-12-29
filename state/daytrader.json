@@ -1272,7 +1272,7 @@
   "begin": 9797.12,
   "realized": 0.0,
   "klaar": false,
-  "prev": "2026-12-29T15:00:00",
+  "prev": "2026-12-29T15:15:00",
   "traded": [],
   "notities": [],
   "trades": [],
@@ -1310,23 +1310,14 @@
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-29T20:01:30+00:00",
-  "ny": "2026-12-29 15:01",
+  "tijd": "2026-12-29T20:16:30+00:00",
+  "ny": "2026-12-29 15:16",
   "status": "ok",
   "log": [
    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
   ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-24T19:01:30+00:00",
-   "ny": "2026-12-24 14:01",
-   "status": "alleen verkopen (kill switch aan)",
-   "log": [
-    "Koersen niet vers (laatste blok 12:45): niets kopen deze ronde.",
-    "Niets gekocht: de bot mag nu alleen verkopen."
-   ]
-  },
   {
    "tijd": "2026-12-24T19:16:30+00:00",
    "ny": "2026-12-24 14:16",
@@ -1800,6 +1791,14 @@
   {
    "tijd": "2026-12-29T20:01:30+00:00",
    "ny": "2026-12-29 15:01",
+   "status": "ok",
+   "log": [
+    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
+   ]
+  },
+  {
+   "tijd": "2026-12-29T20:16:30+00:00",
+   "ny": "2026-12-29 15:16",
    "status": "ok",
    "log": [
     "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
