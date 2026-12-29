@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-29T14:26:34+00:00",
+ "tijd": "2026-12-29T15:26:25+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -31,20 +31,41 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4927.05,
+  "totalValue": 4928.69,
   "cash": {
-   "availableToTrade": 1895.9,
-   "reservedForOrders": 480.56,
+   "availableToTrade": 1919.6,
+   "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 2550.59,
-   "totalCost": 2455.91,
+   "currentValue": 3009.09,
+   "totalCost": 2912.1,
    "realizedProfitLoss": -142.42,
-   "unrealizedProfitLoss": 94.68
+   "unrealizedProfitLoss": 96.99
   }
  },
  "posities": [
+  {
+   "instrument": {
+    "ticker": "TSLA_US_EQ",
+    "name": "Tesla",
+    "isin": "US88160R1014",
+    "currency": "USD"
+   },
+   "createdAt": "2026-12-29T16:30:00.587+02:00",
+   "quantity": 0.5,
+   "quantityAvailableForTrading": 0.5,
+   "quantityInPies": 0,
+   "currentPrice": 386.4,
+   "averagePricePaid": 385.7,
+   "walletImpact": {
+    "currency": "EUR",
+    "totalCost": 180.59,
+    "currentValue": 181.01,
+    "unrealizedProfitLoss": 0.42,
+    "fxImpact": 0.09
+   }
+  },
   {
    "instrument": {
     "ticker": "WKLa_EQ",
@@ -56,14 +77,35 @@
    "quantity": 6.0,
    "quantityAvailableForTrading": 6.0,
    "quantityInPies": 0,
-   "currentPrice": 97.47,
+   "currentPrice": 97.32,
    "averagePricePaid": 94.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 567.0,
-    "currentValue": 584.82,
-    "unrealizedProfitLoss": 17.82,
+    "currentValue": 583.92,
+    "unrealizedProfitLoss": 16.92,
     "fxImpact": null
+   }
+  },
+  {
+   "instrument": {
+    "ticker": "TXN_US_EQ",
+    "name": "Texas Instruments",
+    "isin": "US8825081040",
+    "currency": "USD"
+   },
+   "createdAt": "2026-12-29T16:30:00.345+02:00",
+   "quantity": 1.0,
+   "quantityAvailableForTrading": 1.0,
+   "quantityInPies": 0,
+   "currentPrice": 293.6,
+   "averagePricePaid": 294.31,
+   "walletImpact": {
+    "currency": "EUR",
+    "totalCost": 275.6,
+    "currentValue": 275.08,
+    "unrealizedProfitLoss": -0.52,
+    "fxImpact": 0.15
    }
   },
   {
@@ -77,13 +119,13 @@
    "quantity": 3.5,
    "quantityAvailableForTrading": 3.5,
    "quantityInPies": 0,
-   "currentPrice": 100.51,
+   "currentPrice": 100.55,
    "averagePricePaid": 97.21142857,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 340.24,
-    "currentValue": 351.79,
-    "unrealizedProfitLoss": 11.55,
+    "currentValue": 351.93,
+    "unrealizedProfitLoss": 11.69,
     "fxImpact": null
    }
   },
@@ -98,13 +140,13 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 118.98,
+   "currentPrice": 119.08,
    "averagePricePaid": 116.6,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 583.0,
-    "currentValue": 594.9,
-    "unrealizedProfitLoss": 11.9,
+    "currentValue": 595.4,
+    "unrealizedProfitLoss": 12.4,
     "fxImpact": null
    }
   },
@@ -119,13 +161,13 @@
    "quantity": 7.0,
    "quantityAvailableForTrading": 7.0,
    "quantityInPies": 0,
-   "currentPrice": 55.23,
+   "currentPrice": 55.41,
    "averagePricePaid": 54.16,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 379.12,
-    "currentValue": 386.61,
-    "unrealizedProfitLoss": 7.49,
+    "currentValue": 387.87,
+    "unrealizedProfitLoss": 8.75,
     "fxImpact": null
    }
   },
@@ -140,29 +182,18 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 135.08,
+   "currentPrice": 135.31,
    "averagePricePaid": 125.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 586.55,
-    "currentValue": 632.47,
-    "unrealizedProfitLoss": 45.92,
-    "fxImpact": 1.06
+    "currentValue": 633.87,
+    "unrealizedProfitLoss": 47.32,
+    "fxImpact": 1.36
    }
   }
  ],
- "open_orders": [
-  {
-   "ticker": "TXN_US_EQ",
-   "quantity": 1.0,
-   "status": "NEW"
-  },
-  {
-   "ticker": "TSLA_US_EQ",
-   "quantity": 0.5,
-   "status": "NEW"
-  }
- ],
+ "open_orders": [],
  "schaal": 0.5,
  "koppeling": {
   "BAYN.DE": "BAYNd_EQ",
@@ -175,10 +206,6 @@
  },
  "handmatig": {},
  "plan": [],
- "wacht_op": [
-  "TXN_US_EQ",
-  "TSLA_US_EQ"
- ],
  "geschiedenis": [
   {
    "tijd": "2026-10-15T16:30:57+00:00",
