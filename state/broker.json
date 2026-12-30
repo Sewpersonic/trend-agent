@@ -1,7 +1,7 @@
 {
- "tijd": "2026-12-30T02:49:41+00:00",
- "status": "ok",
- "reden": "",
+ "tijd": "2026-12-30T07:26:15+00:00",
+ "status": "alleen kijken",
+ "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
  "niet_gekoppeld": [],
  "managed": [
@@ -31,17 +31,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4936.07,
+  "totalValue": 4936.41,
   "cash": {
    "availableToTrade": 1919.6,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3016.47,
+   "currentValue": 3016.81,
    "totalCost": 2912.1,
    "realizedProfitLoss": -142.42,
-   "unrealizedProfitLoss": 104.37
+   "unrealizedProfitLoss": 104.71
   }
  },
  "posities": [
@@ -56,14 +56,14 @@
    "quantity": 0.5,
    "quantityAvailableForTrading": 0.5,
    "quantityInPies": 0,
-   "currentPrice": 384.55,
+   "currentPrice": 385.01,
    "averagePricePaid": 385.7,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 180.59,
-    "currentValue": 180.91,
-    "unrealizedProfitLoss": 0.32,
-    "fxImpact": 0.86
+    "currentValue": 181.15,
+    "unrealizedProfitLoss": 0.56,
+    "fxImpact": 0.88
    }
   },
   {
@@ -98,14 +98,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 293.6,
+   "currentPrice": 294.41,
    "averagePricePaid": 294.31,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 275.6,
-    "currentValue": 276.25,
-    "unrealizedProfitLoss": 0.65,
-    "fxImpact": 1.32
+    "currentValue": 277.04,
+    "unrealizedProfitLoss": 1.44,
+    "fxImpact": 1.35
    }
   },
   {
@@ -182,14 +182,14 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 135.5,
+   "currentPrice": 135.34,
    "averagePricePaid": 125.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 586.55,
-    "currentValue": 637.46,
-    "unrealizedProfitLoss": 50.91,
-    "fxImpact": 3.86
+    "currentValue": 636.77,
+    "unrealizedProfitLoss": 50.22,
+    "fxImpact": 3.92
    }
   }
  ],
