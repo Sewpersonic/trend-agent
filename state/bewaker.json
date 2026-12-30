@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-30T10:00:30+00:00",
+ "tijd": "2026-12-30T11:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -7,34 +7,34 @@
    "t212": "BAYNd_EQ",
    "stop": 51.9157,
    "actie": "boven de stop-loss",
-   "koers_t212": 55.94,
-   "koers_yahoo": 56.0,
-   "afstand_pct": 0.0787
+   "koers_t212": 55.83,
+   "koers_yahoo": 55.82,
+   "afstand_pct": 0.0754
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
    "stop": 96.5043,
    "actie": "boven de stop-loss",
-   "koers_t212": 100.81,
-   "koers_yahoo": 100.94,
-   "afstand_pct": 0.046
+   "koers_t212": 100.83,
+   "koers_yahoo": 100.8,
+   "afstand_pct": 0.0448
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
    "stop": 112.9036,
    "actie": "boven de stop-loss",
-   "koers_t212": 119.98,
-   "koers_yahoo": 119.9,
-   "afstand_pct": 0.0627
+   "koers_t212": 119.72,
+   "koers_yahoo": 119.85,
+   "afstand_pct": 0.0615
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
    "stop": 128.8796,
    "actie": "boven de stop-loss",
-   "koers_t212": 135.19,
+   "koers_t212": 135.18,
    "koers_yahoo": 135.5,
    "afstand_pct": 0.0514
   },
@@ -43,32 +43,32 @@
    "t212": "WKLa_EQ",
    "stop": 92.8486,
    "actie": "boven de stop-loss",
-   "koers_t212": 98.09,
-   "koers_yahoo": 98.12,
-   "afstand_pct": 0.0568
+   "koers_t212": 97.82,
+   "koers_yahoo": 97.92,
+   "afstand_pct": 0.0546
   },
   {
    "ticker": "TXN",
    "t212": "TXN_US_EQ",
    "stop": 272.7333,
    "actie": "boven de stop-loss",
-   "koers_t212": 293.82,
+   "koers_t212": 294.0,
    "koers_yahoo": 292.0,
-   "afstand_pct": 0.0773
+   "afstand_pct": 0.078
   },
   {
    "ticker": "TSLA",
    "t212": "TSLA_US_EQ",
    "stop": 357.2115,
    "actie": "boven de stop-loss",
-   "koers_t212": 385.23,
+   "koers_t212": 385.06,
    "koers_yahoo": 384.08,
-   "afstand_pct": 0.0784
+   "afstand_pct": 0.078
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: SAN.PA (+4.6%)."
+  "Alles boven de stop-loss. Dichtst bij: SAN.PA (+4.5%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -713,5 +713,5 @@
    ]
   }
  ],
- "rondes_vandaag": 9
+ "rondes_vandaag": 13
 }
