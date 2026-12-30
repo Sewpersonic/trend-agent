@@ -1,101 +1,98 @@
-# Trend-agent rapport 2026-12-28
+# Trend-agent rapport 2026-12-29
 
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies; resultaten uit het verleden zeggen niets over de toekomst._
 
 **Status:** OK  
-**Waarde:** €9,871.38  
+**Waarde:** €9,874.65  
 **Kas:** €3,845.25  
 **Marktregime:** stijgend-hoog  
 **Strategieversie:** trend-1.1-eaf4f8  
 **Koersbronnen:** 69 bevestigd door 2 bronnen, 60 uit 1 bron, 0 afwijkend; wisselkoers bevestigd  
-**Sinds start:** -1.29%  
+**Sinds start:** -1.25%  
 
 ## Analyse van vandaag
 
 **Wat de bot zag**
 
-- **Markt (IWDA.AS):** koers 132,33, 6,3% boven het 200-daags gemiddelde (124,43); de afgelopen maand +8,2%. Trend: **stijgend**.
-- **Beweeglijkheid:** 18% op jaarbasis, tegen normaal 11% het afgelopen jaar: **hoog**.
-- **Breedte:** 82 van de 129 instrumenten staan boven hun 200-daags gemiddelde (64%; EU 39 van 60, US 43 van 69).
+- **Markt (IWDA.AS):** koers 132,64, 6,5% boven het 200-daags gemiddelde (124,53); de afgelopen maand +5,4%. Trend: **stijgend**.
+- **Beweeglijkheid:** 18% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
+- **Breedte:** 84 van de 129 instrumenten staan boven hun 200-daags gemiddelde (65%; EU 41 van 60, US 43 van 69).
 - **Bekeken:** 129 instrumenten.
-- **Afgevallen** (een instrument kan op meer regels afvallen): geen stijgende trend (koers niet boven 50- en 200-daags gemiddelde): 73; niet gestegen over 1 of 3 maanden: 70; te weinig handel: 2.
-- **Door de zeef:** 45. Koopbare trends: **45**.
+- **Afgevallen** (een instrument kan op meer regels afvallen): geen stijgende trend (koers niet boven 50- en 200-daags gemiddelde): 70; niet gestegen over 1 of 3 maanden: 70; te weinig handel: 2.
+- **Door de zeef:** 46. Koopbare trends: **46**.
 
 **Wat de bot eruit haalt**
 
 - De markt stijgt breed: goede omstandigheden voor trendvolgen.
 - De markt beweegt meer dan normaal: stops worden sneller geraakt. Het risico per trade blijft gelijk, dus de posities worden vanzelf kleiner.
-- Sterk zonder ver weggelopen te zijn: IBE.MC.
-- Gekocht vandaag: TXN, TSLA.
+- 3 van de 5 sterkste staan al ver boven hun gemiddelde (HO.PA, KPN.AS, CSCO): de trend is sterk, maar instappen op zo'n moment kost vaker een terugval.
+- Er waren trends, maar geen enkele paste binnen de risicoregels (zie Kansen voor de reden per ticker).
 
 ## Vandaag gedaan
 
-- SAN.PA: stop omhoog van 95.37 naar 95.53
-- DIS: stop omhoog van 128.46 naar 128.80
+- SAN.PA: stop omhoog van 95.53 naar 96.50
+- DSFIR.AS: stop omhoog van 112.65 naar 112.90
+- DIS: stop omhoog van 128.80 naar 128.88
+- WKL.AS: stop omhoog van 92.84 naar 92.85
 - HO.PA: overgeslagen (RSI 78 boven 75)
-- IBE.MC: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- CSCO: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - KPN.AS: overgeslagen (RSI 76 boven 75)
+- CSCO: overgeslagen (RSI 76 boven 75)
+- IBE.MC: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - ENEL.MI: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- MCD: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - BRK-B: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- UMG.AS: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - ASRNL.AS: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - ALV.DE: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- MCD: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- UMG.AS: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - V: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- PHIA.AS: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- AKZA.AS: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- OR.PA: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- PANW: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - MUV2.DE: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- CS.PA: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- AKZA.AS: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - MA: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - PG: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- CS.PA: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- UNA.AS: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- OR.PA: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- PANW: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - NN.AS: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- DB1.DE: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- RACE.MI: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- ITX.MC: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- UNA.AS: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - LMT: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- RTX: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- GE: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- DB1.DE: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- ITX.MC: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - VZ: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- ANET: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - SHELL.AS: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- AMZN: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- AIR.PA: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- PLTR: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- RTX: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- ABBV: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- RACE.MI: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- ANET: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- GE: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - UCG.MI: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- AIR.PA: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- AMZN: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- PLTR: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - TMO: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- META: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- TTE.PA: overgeslagen (patroonfilter: geen terugval in de laatste week)
+- CVX: overgeslagen (patroonfilter: geen terugval in de laatste week)
 - CRWD: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- BUY 2 x TXN @ 295.34 (trend OK: 3m +6.6%, 1m +9.3%, volume x0.92)
+- XLE: overgeslagen (Amerikaanse ETF; niet te koop bij Trading 212)
 - ISRG: overgeslagen (patroonfilter: geen terugval in de laatste week)
-- BUY 1 x TSLA @ 386.02 (trend OK: 3m +7.9%, 1m +1.5%, volume x0.95)
-
-## Waarom
-
-- **BUY TXN**: trend OK: 3m +6.6%, 1m +9.3%, volume x0.92. Omstandigheden: RSI 54, MACD-histogram +0.84%, ATR 3.8% per dag, +8.2% boven SMA200, markt stijgend-hoog
-- **BUY TSLA**: trend OK: 3m +7.9%, 1m +1.5%, volume x0.95. Omstandigheden: RSI 52, MACD-histogram +0.56%, ATR 3.7% per dag, +1.8% boven SMA200, markt stijgend-hoog
 
 ## Verlies en risico
 
 | Ticker | Instap | Koers nu | Resultaat | Stop | Afstand tot stop | Als de stop geraakt wordt |
 | --- | --- | --- | --- | --- | --- | --- |
-| BAYN.DE | 52.61 EUR | 55.96 | €46,95 (+6,4%) | 51.92 | +7,8% | -€10,67 verlies |
-| SAN.PA | 97.35 EUR | 100.94 | €25,14 (+3,7%) | 95.53 | +5,7% | -€13,72 verlies |
-| DSFIR.AS | 117.46 EUR | 118.75 | €12,91 (+1,1%) | 112.65 | +5,4% | -€49,11 verlies |
-| DIS | 126.30 USD | 135.30 | €85,83 (+7,1%) | 128.80 | +5,1% | €23,90 winst vastgezet |
-| WKL.AS | 94.07 EUR | 97.14 | €36,88 (+3,3%) | 92.84 | +4,6% | -€15,72 verlies |
-| TXN | 295.34 USD | 295.19 | -€0,28 (-0,1%) | 272.73 | +8,2% | -€43,37 verlies |
-| TSLA | 386.02 USD | 385.83 | -€0,18 (-0,1%) | 357.21 | +8,0% | -€28,00 verlies |
+| BAYN.DE | 52.61 EUR | 55.44 | €39,67 (+5,4%) | 51.92 | +6,8% | -€10,67 verlies |
+| SAN.PA | 97.35 EUR | 100.86 | €24,58 (+3,6%) | 96.50 | +4,5% | -€6,91 verlies |
+| DSFIR.AS | 117.46 EUR | 119.15 | €16,91 (+1,4%) | 112.90 | +5,5% | -€46,55 verlies |
+| DIS | 126.30 USD | 135.50 | €92,59 (+7,3%) | 128.88 | +5,1% | €29,30 winst vastgezet |
+| WKL.AS | 94.07 EUR | 97.50 | €41,20 (+3,6%) | 92.85 | +5,0% | -€15,62 verlies |
+| TXN | 295.34 USD | 292.01 | -€4,13 (-1,1%) | 272.73 | +7,1% | -€41,41 verlies |
+| TSLA | 386.02 USD | 384.24 | -€0,29 (-0,5%) | 357.21 | +7,6% | -€26,72 verlies |
 
-Raken alle stops tegelijk, dan is het verlies hooguit ongeveer €160,59 (bij een koersgat 's ochtends kan het meer zijn).
+Raken alle stops tegelijk, dan is het verlies hooguit ongeveer €147,88 (bij een koersgat 's ochtends kan het meer zijn).
 
 **Remmen** (bij overschrijden gaat de kill switch aan en koopt de bot niets meer):
 
-- Daling vanaf de top: -0,17% (grens -10%; top was €9.888,61)
-- Vandaag: -0,17% (grens -2%)
+- Daling vanaf de top: -0,14% (grens -10%; top was €9.888,61)
+- Vandaag: +0,03% (grens -2%)
 - Verliestrades op rij: 0 van 3
 
 ## Kansen: wat de bot vandaag het sterkst vond
@@ -104,38 +101,38 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 
 ### 1. Thales (HO.PA): instapmoment **opgelopen**
 
-- **Waarom sterk:** Thales steeg +26,9% in 3 maanden en +23,0% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,3x het normale volume; beweegt gemiddeld 2,1% per dag.
-- **Instapmoment:** de koers staat +7,3% van het 20-daags gemiddelde (3,6x de normale dagbeweging) en RSI is 78; na zo'n sprint volgt vaak eerst een terugval.
+- **Waarom sterk:** Thales steeg +28,3% in 3 maanden en +20,4% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,2x het normale volume; beweegt gemiddeld 2,0% per dag.
+- **Instapmoment:** de koers staat +6,8% van het 20-daags gemiddelde (3,4x de normale dagbeweging) en RSI is 78; na zo'n sprint volgt vaak eerst een terugval.
 - **Status:** niet gekocht: RSI 78 boven de grens 75.
-- **Plan van de bot:** koop 4 stuks rond 286.44 EUR (inzet €1.145,77), stop-loss 274.61 EUR (-4,1%). Maximaal verlies als de stop wordt geraakt: ongeveer €49,34. Ter oriëntatie: 2x het risico winst ligt bij 310.11 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+- **Plan van de bot:** koop 4 stuks rond 286.94 EUR (inzet €1.147,77), stop-loss 275.49 EUR (-4,0%). Maximaal verlies als de stop wordt geraakt: ongeveer €47,83. Ter oriëntatie: 2x het risico winst ligt bij 309.86 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
 
-### 2. Disney (DIS): instapmoment **neutraal**
+### 2. Wolters Kluwer (WKL.AS): instapmoment **neutraal**
 
-- **Waarom sterk:** Disney steeg +29,1% in 3 maanden en +8,6% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,2x het normale volume; beweegt gemiddeld 1,8% per dag.
-- **Instapmoment:** de koers staat +4,3% van het 20-daags gemiddelde, RSI 69.
-- **Status:** al in bezit.
-- **Plan van de bot:** koop 10 stuks rond 135.37 USD (inzet €1.268,67), stop-loss 130.39 USD (-3,7%). Maximaal verlies als de stop wordt geraakt: ongeveer €48,68. Ter oriëntatie: 2x het risico winst ligt bij 145.33 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
-
-### 3. Wolters Kluwer (WKL.AS): instapmoment **neutraal**
-
-- **Waarom sterk:** Wolters Kluwer steeg +42,9% in 3 maanden en +10,1% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 0,9x het normale volume; beweegt gemiddeld 1,8% per dag.
+- **Waarom sterk:** Wolters Kluwer steeg +44,0% in 3 maanden en +10,0% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 0,9x het normale volume; beweegt gemiddeld 1,7% per dag.
 - **Instapmoment:** de koers staat +3,4% van het 20-daags gemiddelde, RSI 68.
 - **Status:** al in bezit.
-- **Plan van de bot:** koop 14 stuks rond 97.19 EUR (inzet €1.360,64), stop-loss 93.79 EUR (-3,5%). Maximaal verlies als de stop wordt geraakt: ongeveer €49,56. Ter oriëntatie: 2x het risico winst ligt bij 103.98 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+- **Plan van de bot:** koop 14 stuks rond 97.55 EUR (inzet €1.365,68), stop-loss 94.19 EUR (-3,4%). Maximaal verlies als de stop wordt geraakt: ongeveer €48,96. Ter oriëntatie: 2x het risico winst ligt bij 104.26 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
 
-### 4. Iberdrola (IBE.MC): instapmoment **gunstig**
+### 3. Disney (DIS): instapmoment **neutraal**
 
-- **Waarom sterk:** Iberdrola steeg +16,7% in 3 maanden en +3,8% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,2x het normale volume; beweegt gemiddeld 1,4% per dag.
-- **Instapmoment:** de trend is sterk maar de koers is niet ver weggelopen (+2,0% van het 20-daags gemiddelde, RSI 64).
-- **Status:** niet gekocht: risicobudget of kas was op.
-- **Plan van de bot:** koop 71 stuks rond 23.92 EUR (inzet €1.698,46), stop-loss 23.23 EUR (-2,9%). Maximaal verlies als de stop wordt geraakt: ongeveer €50,79. Ter oriëntatie: 2x het risico winst ligt bij 25.30 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+- **Waarom sterk:** Disney steeg +29,5% in 3 maanden en +7,3% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,1x het normale volume; beweegt gemiddeld 1,8% per dag.
+- **Instapmoment:** de koers staat +4,0% van het 20-daags gemiddelde, RSI 69.
+- **Status:** al in bezit.
+- **Plan van de bot:** koop 10 stuks rond 135.57 USD (inzet €1.275,42), stop-loss 130.64 USD (-3,6%). Maximaal verlies als de stop wordt geraakt: ongeveer €48,35. Ter oriëntatie: 2x het risico winst ligt bij 145.42 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
 
-### 5. Cisco (CSCO): instapmoment **neutraal**
+### 4. KPN (KPN.AS): instapmoment **opgelopen**
 
-- **Waarom sterk:** Cisco steeg +24,3% in 3 maanden en +40,3% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,4x het normale volume; beweegt gemiddeld 3,6% per dag.
-- **Instapmoment:** de koers staat +9,6% van het 20-daags gemiddelde, RSI 74.
-- **Status:** niet gekocht: risicobudget of kas was op.
-- **Plan van de bot:** koop 5 stuks rond 132.27 USD (inzet €619,80), stop-loss 122.73 USD (-7,2%). Maximaal verlies als de stop wordt geraakt: ongeveer €46,69. Ter oriëntatie: 2x het risico winst ligt bij 151.34 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+- **Waarom sterk:** KPN steeg +22,4% in 3 maanden en +10,4% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 0,9x het normale volume; beweegt gemiddeld 1,5% per dag.
+- **Instapmoment:** de koers staat +4,3% van het 20-daags gemiddelde (2,9x de normale dagbeweging) en RSI is 76; na zo'n sprint volgt vaak eerst een terugval.
+- **Status:** niet gekocht: RSI 76 boven de grens 75.
+- **Plan van de bot:** koop 349 stuks rond 4.85 EUR (inzet €1.691,05), stop-loss 4.70 EUR (-2,9%). Maximaal verlies als de stop wordt geraakt: ongeveer €51,31. Ter oriëntatie: 2x het risico winst ligt bij 5.13 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
+
+### 5. Cisco (CSCO): instapmoment **opgelopen**
+
+- **Waarom sterk:** Cisco steeg +26,7% in 3 maanden en +39,1% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,3x het normale volume; beweegt gemiddeld 3,2% per dag.
+- **Instapmoment:** de koers staat +10,6% van het 20-daags gemiddelde (3,3x de normale dagbeweging) en RSI is 76; na zo'n sprint volgt vaak eerst een terugval.
+- **Status:** niet gekocht: RSI 76 boven de grens 75.
+- **Plan van de bot:** koop 5 stuks rond 135.02 USD (inzet €635,12), stop-loss 126.27 USD (-6,5%). Maximaal verlies als de stop wordt geraakt: ongeveer €43,17. Ter oriëntatie: 2x het risico winst ligt bij 152.52 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
 
 
 ## Wat de bot tot nu toe geleerd heeft
@@ -149,8 +146,8 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 55 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -1,48% |
+| Oefentijd | ⏳ | 56 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -1,68% |
 | Grootste daling onder 5% | ✅ | grootste daling tot nu toe -4,28% |
 | Genoeg afgesloten trades | ✅ | 20 trades |
 | Gemiddeld winst per trade | ❌ | gemiddeld -0,36 R |
@@ -178,10 +175,10 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 | Ticker | Aantal | Instap | Stop | Sinds |
 | --- | --- | --- | --- | --- |
 | BAYN.DE | 14 | 52.61 EUR | 51.92 | 2026-11-30 |
-| SAN.PA | 7 | 97.35 EUR | 95.53 | 2026-12-10 |
-| DSFIR.AS | 10 | 117.46 EUR | 112.65 | 2026-12-15 |
-| DIS | 10 | 126.30 USD | 128.80 | 2026-12-16 |
-| WKL.AS | 12 | 94.07 EUR | 92.84 | 2026-12-16 |
+| SAN.PA | 7 | 97.35 EUR | 96.50 | 2026-12-10 |
+| DSFIR.AS | 10 | 117.46 EUR | 112.90 | 2026-12-15 |
+| DIS | 10 | 126.30 USD | 128.88 | 2026-12-16 |
+| WKL.AS | 12 | 94.07 EUR | 92.85 | 2026-12-16 |
 | TXN | 2 | 295.34 USD | 272.73 | 2026-12-28 |
 | TSLA | 1 | 386.02 USD | 357.21 | 2026-12-28 |
 
@@ -189,16 +186,16 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 
 | # | Ticker | Score | 3 mnd | 1 mnd |
 | --- | --- | --- | --- | --- |
-| 1 | HO.PA | 0.189 | +26.9% | +23.0% |
-| 2 | DIS | 0.164 | +29.1% | +8.6% |
-| 3 | WKL.AS | 0.157 | +42.9% | +10.1% |
-| 4 | IBE.MC | 0.143 | +16.7% | +3.8% |
-| 5 | CSCO | 0.142 | +24.3% | +40.3% |
-| 6 | KPN.AS | 0.137 | +21.1% | +10.3% |
-| 7 | ENEL.MI | 0.136 | +15.9% | +7.4% |
-| 8 | SAN.PA | 0.133 | +41.2% | +2.1% |
-| 9 | DSFIR.AS | 0.118 | +21.1% | +10.6% |
-| 10 | BRK-B | 0.117 | +17.1% | +1.7% |
+| 1 | HO.PA | 0.174 | +28.3% | +20.4% |
+| 2 | WKL.AS | 0.161 | +44.0% | +10.0% |
+| 3 | DIS | 0.154 | +29.5% | +7.3% |
+| 4 | KPN.AS | 0.145 | +22.4% | +10.4% |
+| 5 | CSCO | 0.141 | +26.7% | +39.1% |
+| 6 | SAN.PA | 0.128 | +38.8% | +3.3% |
+| 7 | DSFIR.AS | 0.118 | +22.1% | +11.4% |
+| 8 | IBE.MC | 0.117 | +15.7% | +2.8% |
+| 9 | ENEL.MI | 0.117 | +14.6% | +4.7% |
+| 10 | MCD | 0.116 | +24.9% | +3.4% |
 
 ## Afgesloten trades
 

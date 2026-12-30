@@ -1,36 +1,36 @@
-# Investeerder 2026-12-28
+# Investeerder 2026-12-29
 
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 **Status:** OK  
-**Waarde:** €9,494.64  
+**Waarde:** €9,529.59  
 **Marktregime:** stijgend-hoog  
 **Strategieversie:** investeerder-1.0-64ce27  
 **Koersbronnen:** 69 bevestigd door 2 bronnen, 62 uit 1 bron, 0 afwijkend; wisselkoers bevestigd  
-**Sinds start:** -5.05%  
+**Sinds start:** -4.70%  
 
 ## Verdeling
 
 | Instrument | Aandeel |
 | --- | --- |
-| iShares MSCI World (IWDA.AS) | 58.8% |
-| Palo Alto Networks (PANW) | 7.4% |
-| CrowdStrike (CRWD) | 6.5% |
-| Texas Instruments (TXN) | 5.9% |
-| ExxonMobil (XOM) | 5.8% |
-| AMD (AMD) | 5.4% |
-| Kas | 10.3% |
+| iShares MSCI World (IWDA.AS) | 58.7% |
+| Palo Alto Networks (PANW) | 7.5% |
+| CrowdStrike (CRWD) | 6.6% |
+| ExxonMobil (XOM) | 5.9% |
+| Texas Instruments (TXN) | 5.8% |
+| AMD (AMD) | 5.3% |
+| Kas | 10.2% |
 
 ## Analyse van vandaag
 
 **Wat de bot zag**
 
-- **Markt (IWDA.AS):** koers 132,33, 6,3% boven het 200-daags gemiddelde (124,43); de afgelopen maand +8,2%. Trend: **stijgend**.
-- **Beweeglijkheid:** 18% op jaarbasis, tegen normaal 11% het afgelopen jaar: **hoog**.
-- **Breedte:** 82 van de 129 instrumenten staan boven hun 200-daags gemiddelde (64%; EU 39 van 60, US 43 van 69).
-- **Sterkste momentum nu (12 maanden, zonder laatste maand):** Palo Alto Networks +90%, AMD +89%, CrowdStrike +75%, DSM-Firmenich +62%, Texas Instruments +56%.
-- **BTC-USD:** 27,9% onder het 200-daags gemiddelde (blijft in kas).
-- **ETH-USD:** 22,5% onder het 200-daags gemiddelde (blijft in kas).
+- **Markt (IWDA.AS):** koers 132,64, 6,5% boven het 200-daags gemiddelde (124,53); de afgelopen maand +5,4%. Trend: **stijgend**.
+- **Beweeglijkheid:** 18% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
+- **Breedte:** 84 van de 129 instrumenten staan boven hun 200-daags gemiddelde (65%; EU 41 van 60, US 43 van 69).
+- **Sterkste momentum nu (12 maanden, zonder laatste maand):** AMD +97%, Palo Alto Networks +95%, CrowdStrike +81%, Texas Instruments +63%, DSM-Firmenich +61%.
+- **BTC-USD:** 28,3% onder het 200-daags gemiddelde (blijft in kas).
+- **ETH-USD:** 22,7% onder het 200-daags gemiddelde (blijft in kas).
 
 **Wat de bot eruit haalt**
 
@@ -43,15 +43,15 @@ _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 | Instrument | Waarde | Ingelegd | Resultaat |
 | --- | --- | --- | --- |
-| AMD | €511,05 | €600,00 | -€88,95 (-14,8%) |
-| XOM | €553,35 | €548,22 | €5,13 (+0,9%) |
-| TXN | €556,14 | €548,22 | €7,92 (+1,4%) |
-| IWDA.AS | €5.580,88 | €5.558,60 | €22,28 (+0,4%) |
-| CRWD | €618,55 | €548,22 | €70,33 (+12,8%) |
-| PANW | €699,13 | €548,22 | €150,91 (+27,5%) |
+| AMD | €505,29 | €600,00 | -€94,71 (-15,8%) |
+| TXN | €552,14 | €548,22 | €3,92 (+0,7%) |
+| XOM | €560,31 | €548,22 | €12,09 (+2,2%) |
+| IWDA.AS | €5.593,95 | €5.558,60 | €35,35 (+0,6%) |
+| CRWD | €630,01 | €548,22 | €81,79 (+14,9%) |
+| PANW | €712,33 | €548,22 | €164,11 (+29,9%) |
 
-Totaal op de beleggingen: €167,62 (inclusief aankoopkosten).
-Daling vanaf de hoogste waarde ooit: -5,05% (top €10.000,00). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
+Totaal op de beleggingen: €202,55 (inclusief aankoopkosten).
+Daling vanaf de hoogste waarde ooit: -4,70% (top €10.000,00). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
 
 ## Vandaag gedaan
 
@@ -63,8 +63,8 @@ Daling vanaf de hoogste waarde ooit: -5,05% (top €10.000,00). De investeerder 
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 54 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -4,97% |
+| Oefentijd | ⏳ | 55 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -4,85% |
 | Daling niet veel dieper dan de ETF | ❌ | bot -13,37%, ETF -7,30% |
 
 <details><summary>Zo analyseert de investeerder (klik om te openen)</summary>
