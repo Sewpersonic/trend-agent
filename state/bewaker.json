@@ -1,74 +1,70 @@
 {
- "tijd": "2026-12-29T20:00:30+00:00",
+ "tijd": "2026-12-30T08:00:30+00:00",
  "status": "ok",
  "posities": [
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
    "stop": 51.9157,
-   "actie": "boven de stop-loss",
-   "koers_t212": 55.38,
-   "koers_yahoo": 55.44,
-   "afstand_pct": 0.0679
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 55.85,
+   "koers_yahoo": null
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
-   "stop": 95.5314,
-   "actie": "boven de stop-loss",
-   "koers_t212": 100.5,
-   "koers_yahoo": 100.86,
-   "afstand_pct": 0.0558
+   "stop": 96.5043,
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 101.56,
+   "koers_yahoo": null
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
-   "stop": 112.648,
-   "actie": "boven de stop-loss",
-   "koers_t212": 119.2,
-   "koers_yahoo": 119.15,
-   "afstand_pct": 0.0582
+   "stop": 112.9036,
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 119.66,
+   "koers_yahoo": null
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
-   "stop": 128.7981,
+   "stop": 128.8796,
    "actie": "boven de stop-loss",
-   "koers_t212": 135.51,
-   "koers_yahoo": 135.51,
-   "afstand_pct": 0.0521
+   "koers_t212": 135.2,
+   "koers_yahoo": 135.5,
+   "afstand_pct": 0.0514
   },
   {
    "ticker": "WKL.AS",
    "t212": "WKLa_EQ",
-   "stop": 92.84,
-   "actie": "boven de stop-loss",
-   "koers_t212": 97.74,
-   "koers_yahoo": 97.5,
-   "afstand_pct": 0.0528
+   "stop": 92.8486,
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 98.25,
+   "koers_yahoo": null
   },
   {
    "ticker": "TXN",
    "t212": "TXN_US_EQ",
    "stop": 272.7333,
    "actie": "boven de stop-loss",
-   "koers_t212": 291.07,
-   "koers_yahoo": 291.07,
-   "afstand_pct": 0.0672
+   "koers_t212": 294.41,
+   "koers_yahoo": 292.0,
+   "afstand_pct": 0.0795
   },
   {
    "ticker": "TSLA",
    "t212": "TSLA_US_EQ",
    "stop": 357.2115,
    "actie": "boven de stop-loss",
-   "koers_t212": 383.52,
-   "koers_yahoo": 383.525,
-   "afstand_pct": 0.0737
+   "koers_t212": 384.81,
+   "koers_yahoo": 384.08,
+   "afstand_pct": 0.0773
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: DIS (+5.2%)."
+  "Alles boven de stop-loss. Dichtst bij: DIS (+5.1%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -713,5 +709,5 @@
    ]
   }
  ],
- "rondes_vandaag": 47
+ "rondes_vandaag": 1
 }
