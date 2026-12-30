@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-30T14:00:30+00:00",
+ "tijd": "2026-12-30T15:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -16,59 +16,59 @@
    "t212": "SANp_EQ",
    "stop": 96.5043,
    "actie": "boven de stop-loss",
-   "koers_t212": 100.98,
-   "koers_yahoo": 100.96,
-   "afstand_pct": 0.0464
+   "koers_t212": 100.72,
+   "koers_yahoo": 101.04,
+   "afstand_pct": 0.047
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
    "stop": 112.9036,
    "actie": "boven de stop-loss",
-   "koers_t212": 119.53,
-   "koers_yahoo": 119.45,
-   "afstand_pct": 0.0587
+   "koers_t212": 119.54,
+   "koers_yahoo": 119.55,
+   "afstand_pct": 0.0589
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
    "stop": 128.8796,
    "actie": "boven de stop-loss",
-   "koers_t212": 135.07,
-   "koers_yahoo": 135.5,
-   "afstand_pct": 0.0514
+   "koers_t212": 135.43,
+   "koers_yahoo": 135.4353,
+   "afstand_pct": 0.0509
   },
   {
    "ticker": "WKL.AS",
    "t212": "WKLa_EQ",
    "stop": 92.8486,
    "actie": "boven de stop-loss",
-   "koers_t212": 97.77,
-   "koers_yahoo": 97.7,
-   "afstand_pct": 0.053
+   "koers_t212": 97.93,
+   "koers_yahoo": 98.04,
+   "afstand_pct": 0.0559
   },
   {
    "ticker": "TXN",
    "t212": "TXN_US_EQ",
    "stop": 272.7333,
    "actie": "boven de stop-loss",
-   "koers_t212": 295.0,
-   "koers_yahoo": 292.0,
-   "afstand_pct": 0.0816
+   "koers_t212": 290.7,
+   "koers_yahoo": 290.7,
+   "afstand_pct": 0.0659
   },
   {
    "ticker": "TSLA",
    "t212": "TSLA_US_EQ",
    "stop": 357.2115,
    "actie": "boven de stop-loss",
-   "koers_t212": 387.02,
-   "koers_yahoo": 384.08,
-   "afstand_pct": 0.0834
+   "koers_t212": 387.01,
+   "koers_yahoo": 387.08,
+   "afstand_pct": 0.0836
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: SAN.PA (+4.6%)."
+  "Alles boven de stop-loss. Dichtst bij: SAN.PA (+4.7%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -713,5 +713,5 @@
    ]
   }
  ],
- "rondes_vandaag": 23
+ "rondes_vandaag": 27
 }
