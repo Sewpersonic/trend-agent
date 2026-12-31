@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-31T19:00:30+00:00",
+ "tijd": "2026-12-31T20:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -34,9 +34,9 @@
    "t212": "DIS_US_EQ",
    "stop": 128.9663,
    "actie": "boven de stop-loss",
-   "koers_t212": 132.35,
-   "koers_yahoo": 132.35,
-   "afstand_pct": 0.0262
+   "koers_t212": 132.65,
+   "koers_yahoo": 132.65,
+   "afstand_pct": 0.0286
   },
   {
    "ticker": "WKL.AS",
@@ -52,27 +52,27 @@
    "t212": "TSLA_US_EQ",
    "stop": 357.2115,
    "actie": "boven de stop-loss",
-   "koers_t212": 386.77,
-   "koers_yahoo": 386.77,
-   "afstand_pct": 0.0827
+   "koers_t212": 389.37,
+   "koers_yahoo": 389.37,
+   "afstand_pct": 0.09
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 169.2512,
    "actie": "boven de stop-loss",
-   "koers_t212": 172.37,
-   "koers_yahoo": 172.37,
-   "afstand_pct": 0.0184
+   "koers_t212": 172.32,
+   "koers_yahoo": 172.32,
+   "afstand_pct": 0.0181
   },
   {
    "ticker": "AMZN",
    "t212": "AMZN_US_EQ",
    "stop": 260.5645,
    "actie": "boven de stop-loss",
-   "koers_t212": 268.49,
-   "koers_yahoo": 268.49,
-   "afstand_pct": 0.0304
+   "koers_t212": 270.01,
+   "koers_yahoo": 270.01,
+   "afstand_pct": 0.0363
   }
  ],
  "verkocht": [],
@@ -722,5 +722,5 @@
    ]
   }
  ],
- "rondes_vandaag": 43
+ "rondes_vandaag": 47
 }
