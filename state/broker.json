@@ -1,12 +1,98 @@
 {
- "tijd": "2026-12-30T21:26:24+00:00",
- "status": "alleen kijken",
- "reden": "Alleen gecontroleerd: geen orders geplaatst.",
- "orders": [],
+ "tijd": "2026-12-31T02:46:53+00:00",
+ "status": "ok",
+ "reden": "",
+ "orders": [
+  {
+   "ticker": "TXN_US_EQ",
+   "yahoo": "TXN_US_EQ",
+   "actie": "verkoop",
+   "quantity": -1.0,
+   "waarde_eur": 0.0,
+   "uitkomst": "geplaatst",
+   "antwoord": {
+    "id": 60300481604,
+    "strategy": "QUANTITY",
+    "type": "MARKET",
+    "ticker": "TXN_US_EQ",
+    "quantity": -1.0,
+    "filledQuantity": 0,
+    "status": "NEW",
+    "currency": "EUR",
+    "extendedHours": false,
+    "initiatedFrom": "API",
+    "side": "SELL",
+    "createdAt": "2026-12-31T04:46:55.240+02:00",
+    "instrument": {
+     "ticker": "TXN_US_EQ",
+     "name": "Texas Instruments",
+     "isin": "US8825081040",
+     "currency": "USD"
+    }
+   }
+  },
+  {
+   "ticker": "PG_US_EQ",
+   "yahoo": "PG",
+   "actie": "koop",
+   "quantity": 5.5,
+   "waarde_eur": 902.79,
+   "uitkomst": "geplaatst",
+   "antwoord": {
+    "id": 60300481606,
+    "strategy": "QUANTITY",
+    "type": "MARKET",
+    "ticker": "PG_US_EQ",
+    "quantity": 5.5,
+    "filledQuantity": 0,
+    "status": "NEW",
+    "currency": "EUR",
+    "extendedHours": false,
+    "initiatedFrom": "API",
+    "side": "BUY",
+    "createdAt": "2026-12-31T04:46:55.446+02:00",
+    "instrument": {
+     "ticker": "PG_US_EQ",
+     "name": "Procter & Gamble",
+     "isin": "US7427181091",
+     "currency": "USD"
+    }
+   }
+  },
+  {
+   "ticker": "AMZN_US_EQ",
+   "yahoo": "AMZN",
+   "actie": "koop",
+   "quantity": 2.0,
+   "waarde_eur": 513.33,
+   "uitkomst": "geplaatst",
+   "antwoord": {
+    "id": 60300481608,
+    "strategy": "QUANTITY",
+    "type": "MARKET",
+    "ticker": "AMZN_US_EQ",
+    "quantity": 2.0,
+    "filledQuantity": 0,
+    "status": "NEW",
+    "currency": "EUR",
+    "extendedHours": false,
+    "initiatedFrom": "API",
+    "side": "BUY",
+    "createdAt": "2026-12-31T04:46:55.634+02:00",
+    "instrument": {
+     "ticker": "AMZN_US_EQ",
+     "name": "Amazon",
+     "isin": "US0231351067",
+     "currency": "USD"
+    }
+   }
+  }
+ ],
  "niet_gekoppeld": [],
  "managed": [
   "ABBV_US_EQ",
   "AIp_EQ",
+  "AMZN_US_EQ",
   "BAYNd_EQ",
   "BRK_B_US_EQ",
   "CVX_US_EQ",
@@ -31,17 +117,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4935.53,
+  "totalValue": 4935.04,
   "cash": {
    "availableToTrade": 1919.6,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3015.93,
+   "currentValue": 3015.44,
    "totalCost": 2912.1,
    "realizedProfitLoss": -142.42,
-   "unrealizedProfitLoss": 103.83
+   "unrealizedProfitLoss": 103.34
   }
  },
  "posities": [
@@ -56,14 +142,14 @@
    "quantity": 0.5,
    "quantityAvailableForTrading": 0.5,
    "quantityInPies": 0,
-   "currentPrice": 387.41,
+   "currentPrice": 387.85,
    "averagePricePaid": 385.7,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 180.59,
-    "currentValue": 182.77,
-    "unrealizedProfitLoss": 2.18,
-    "fxImpact": 1.37
+    "currentValue": 183.01,
+    "unrealizedProfitLoss": 2.42,
+    "fxImpact": 1.41
    }
   },
   {
@@ -98,14 +184,14 @@
    "quantity": 1.0,
    "quantityAvailableForTrading": 1.0,
    "quantityInPies": 0,
-   "currentPrice": 287.08,
+   "currentPrice": 287.04,
    "averagePricePaid": 294.31,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 275.6,
-    "currentValue": 270.87,
-    "unrealizedProfitLoss": -4.73,
-    "fxImpact": 2.09
+    "currentValue": 270.88,
+    "unrealizedProfitLoss": -4.72,
+    "fxImpact": 2.14
    }
   },
   {
@@ -182,14 +268,14 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 134.83,
+   "currentPrice": 134.65,
    "averagePricePaid": 125.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 586.55,
-    "currentValue": 636.09,
-    "unrealizedProfitLoss": 49.54,
-    "fxImpact": 5.52
+    "currentValue": 635.35,
+    "unrealizedProfitLoss": 48.8,
+    "fxImpact": 5.63
    }
   }
  ],
@@ -201,11 +287,34 @@
   "DSFIR.AS": "DSMa_EQ",
   "DIS": "DIS_US_EQ",
   "WKL.AS": "WKLa_EQ",
-  "TXN": "TXN_US_EQ",
-  "TSLA": "TSLA_US_EQ"
+  "TSLA": "TSLA_US_EQ",
+  "PG": "PG_US_EQ",
+  "AMZN": "AMZN_US_EQ"
  },
  "handmatig": {},
- "plan": [],
+ "plan": [
+  {
+   "ticker": "TXN_US_EQ",
+   "yahoo": "TXN_US_EQ",
+   "actie": "verkoop",
+   "quantity": -1.0,
+   "waarde_eur": 0.0
+  },
+  {
+   "ticker": "PG_US_EQ",
+   "yahoo": "PG",
+   "actie": "koop",
+   "quantity": 5.5,
+   "waarde_eur": 902.79
+  },
+  {
+   "ticker": "AMZN_US_EQ",
+   "yahoo": "AMZN",
+   "actie": "koop",
+   "quantity": 2.0,
+   "waarde_eur": 513.33
+  }
+ ],
  "geschiedenis": [
   {
    "tijd": "2026-10-15T16:30:57+00:00",
@@ -631,6 +740,37 @@
      "quantity": 0.5,
      "actie": "koop",
      "waarde_eur": 180.89,
+     "uitkomst": "geplaatst",
+     "reden": null
+    }
+   ]
+  },
+  {
+   "tijd": "2026-12-31T02:46:53+00:00",
+   "status": "ok",
+   "reden": "",
+   "orders": [
+    {
+     "ticker": "TXN_US_EQ",
+     "quantity": -1.0,
+     "actie": "verkoop",
+     "waarde_eur": 0.0,
+     "uitkomst": "geplaatst",
+     "reden": null
+    },
+    {
+     "ticker": "PG_US_EQ",
+     "quantity": 5.5,
+     "actie": "koop",
+     "waarde_eur": 902.79,
+     "uitkomst": "geplaatst",
+     "reden": null
+    },
+    {
+     "ticker": "AMZN_US_EQ",
+     "quantity": 2.0,
+     "actie": "koop",
+     "waarde_eur": 513.33,
      "uitkomst": "geplaatst",
      "reden": null
     }
