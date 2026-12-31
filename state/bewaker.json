@@ -1,74 +1,74 @@
 {
- "tijd": "2026-12-30T20:00:30+00:00",
+ "tijd": "2026-12-31T08:00:30+00:00",
  "status": "ok",
  "posities": [
   {
    "ticker": "BAYN.DE",
    "t212": "BAYNd_EQ",
-   "stop": 51.9157,
+   "stop": 51.9414,
    "actie": "boven de stop-loss",
    "koers_t212": 55.74,
    "koers_yahoo": 55.74,
-   "afstand_pct": 0.0737
+   "afstand_pct": 0.0731
   },
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
-   "stop": 96.5043,
-   "actie": "boven de stop-loss",
-   "koers_t212": 100.56,
-   "koers_yahoo": 100.48,
-   "afstand_pct": 0.042
+   "stop": 96.8386,
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 100.28,
+   "koers_yahoo": null
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
-   "stop": 112.9036,
-   "actie": "boven de stop-loss",
-   "koers_t212": 119.5,
-   "koers_yahoo": 119.8,
-   "afstand_pct": 0.0611
+   "stop": 113.9821,
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 118.84,
+   "koers_yahoo": null
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
-   "stop": 128.8796,
+   "stop": 128.9663,
    "actie": "boven de stop-loss",
-   "koers_t212": 134.68,
-   "koers_yahoo": 134.6517,
-   "afstand_pct": 0.045
+   "koers_t212": 134.25,
+   "koers_yahoo": 134.82,
+   "afstand_pct": 0.0454
   },
   {
    "ticker": "WKL.AS",
    "t212": "WKLa_EQ",
-   "stop": 92.8486,
-   "actie": "boven de stop-loss",
-   "koers_t212": 97.76,
-   "koers_yahoo": 97.7,
-   "afstand_pct": 0.0529
-  },
-  {
-   "ticker": "TXN",
-   "t212": "TXN_US_EQ",
-   "stop": 272.7333,
-   "actie": "boven de stop-loss",
-   "koers_t212": 285.51,
-   "koers_yahoo": 285.51,
-   "afstand_pct": 0.0468
+   "stop": 92.9386,
+   "actie": "geen tweede koers: niets gedaan",
+   "koers_t212": 97.5,
+   "koers_yahoo": null
   },
   {
    "ticker": "TSLA",
    "t212": "TSLA_US_EQ",
    "stop": 357.2115,
    "actie": "boven de stop-loss",
-   "koers_t212": 384.74,
-   "koers_yahoo": 384.745,
-   "afstand_pct": 0.0771
+   "koers_t212": 385.81,
+   "koers_yahoo": 387.41,
+   "afstand_pct": 0.0845
+  },
+  {
+   "ticker": "PG",
+   "t212": "PG_US_EQ",
+   "stop": 169.2512,
+   "actie": "niet in het oefenaccount"
+  },
+  {
+   "ticker": "AMZN",
+   "t212": "AMZN_US_EQ",
+   "stop": 260.5645,
+   "actie": "niet in het oefenaccount"
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: SAN.PA (+4.2%)."
+  "Alles boven de stop-loss. Dichtst bij: DIS (+4.5%)."
  ],
  "twelve_vandaag": 0,
  "geschiedenis": [
@@ -713,5 +713,5 @@
    ]
   }
  ],
- "rondes_vandaag": 47
+ "rondes_vandaag": 1
 }
