@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-31T14:26:18+00:00",
+ "tijd": "2026-12-31T15:26:40+00:00",
  "status": "alleen kijken",
  "reden": "Alleen gecontroleerd: geen orders geplaatst.",
  "orders": [],
@@ -32,17 +32,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4935.39,
+  "totalValue": 4916.39,
   "cash": {
-   "availableToTrade": 433.89,
-   "reservedForOrders": 1485.7,
+   "availableToTrade": 768.71,
+   "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 3015.8,
-   "totalCost": 2912.1,
-   "realizedProfitLoss": -142.42,
-   "unrealizedProfitLoss": 103.7
+   "currentValue": 4147.68,
+   "totalCost": 4054.6,
+   "realizedProfitLoss": -148.28,
+   "unrealizedProfitLoss": 93.08
   }
  },
  "posities": [
@@ -57,14 +57,14 @@
    "quantity": 0.5,
    "quantityAvailableForTrading": 0.5,
    "quantityInPies": 0,
-   "currentPrice": 386.53,
+   "currentPrice": 385.82,
    "averagePricePaid": 385.7,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 180.59,
-    "currentValue": 182.76,
-    "unrealizedProfitLoss": 2.17,
-    "fxImpact": 1.78
+    "currentValue": 182.47,
+    "unrealizedProfitLoss": 1.88,
+    "fxImpact": 1.82
    }
   },
   {
@@ -86,27 +86,6 @@
     "currentValue": 586.8,
     "unrealizedProfitLoss": 19.8,
     "fxImpact": null
-   }
-  },
-  {
-   "instrument": {
-    "ticker": "TXN_US_EQ",
-    "name": "Texas Instruments",
-    "isin": "US8825081040",
-    "currency": "USD"
-   },
-   "createdAt": "2026-12-29T16:30:00.345+02:00",
-   "quantity": 1.0,
-   "quantityAvailableForTrading": 0,
-   "quantityInPies": 0,
-   "currentPrice": 284.77,
-   "averagePricePaid": 294.31,
-   "walletImpact": {
-    "currency": "EUR",
-    "totalCost": 275.6,
-    "currentValue": 269.29,
-    "unrealizedProfitLoss": -6.31,
-    "fxImpact": 2.71
    }
   },
   {
@@ -153,6 +132,27 @@
   },
   {
    "instrument": {
+    "ticker": "PG_US_EQ",
+    "name": "Procter & Gamble",
+    "isin": "US7427181091",
+    "currency": "USD"
+   },
+   "createdAt": "2026-12-31T16:30:01.490+02:00",
+   "quantity": 5.5,
+   "quantityAvailableForTrading": 5.5,
+   "quantityInPies": 0,
+   "currentPrice": 172.62,
+   "averagePricePaid": 173.73090909,
+   "walletImpact": {
+    "currency": "EUR",
+    "totalCost": 903.89,
+    "currentValue": 898.01,
+    "unrealizedProfitLoss": -5.88,
+    "fxImpact": -0.1
+   }
+  },
+  {
+   "instrument": {
     "ticker": "BAYNd_EQ",
     "name": "Bayer",
     "isin": "DE000BAY0017",
@@ -183,34 +183,39 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 134.36,
+   "currentPrice": 133.1,
    "averagePricePaid": 125.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 586.55,
-    "currentValue": 635.29,
-    "unrealizedProfitLoss": 48.74,
-    "fxImpact": 6.85
+    "currentValue": 629.47,
+    "unrealizedProfitLoss": 42.92,
+    "fxImpact": 6.98
+   }
+  },
+  {
+   "instrument": {
+    "ticker": "AMZN_US_EQ",
+    "name": "Amazon",
+    "isin": "US0231351067",
+    "currency": "USD"
+   },
+   "createdAt": "2026-12-31T16:30:00.217+02:00",
+   "quantity": 2.0,
+   "quantityAvailableForTrading": 2.0,
+   "quantityInPies": 0,
+   "currentPrice": 269.21,
+   "averagePricePaid": 271.8,
+   "walletImpact": {
+    "currency": "EUR",
+    "totalCost": 514.21,
+    "currentValue": 509.27,
+    "unrealizedProfitLoss": -4.94,
+    "fxImpact": -0.04
    }
   }
  ],
- "open_orders": [
-  {
-   "ticker": "AMZN_US_EQ",
-   "quantity": 2.0,
-   "status": "NEW"
-  },
-  {
-   "ticker": "PG_US_EQ",
-   "quantity": 5.5,
-   "status": "NEW"
-  },
-  {
-   "ticker": "TXN_US_EQ",
-   "quantity": -1.0,
-   "status": "NEW"
-  }
- ],
+ "open_orders": [],
  "schaal": 0.5,
  "koppeling": {
   "BAYN.DE": "BAYNd_EQ",
@@ -224,11 +229,6 @@
  },
  "handmatig": {},
  "plan": [],
- "wacht_op": [
-  "PG_US_EQ",
-  "AMZN_US_EQ",
-  "TXN_US_EQ"
- ],
  "geschiedenis": [
   {
    "tijd": "2026-10-15T16:30:57+00:00",
