@@ -1334,20 +1334,14 @@
  "uitgesloten": {},
  "open_nu": [],
  "laatste_ronde": {
-  "tijd": "2026-12-31T21:26:22+00:00",
-  "ny": "2026-12-31 16:26",
-  "status": "klaar voor vandaag",
-  "log": []
+  "tijd": "2027-01-01T15:01:30+00:00",
+  "ny": "2027-01-01 10:01",
+  "status": "beurs dicht",
+  "log": [
+   "Geen koersen van vandaag: de beurs is dicht (feestdag) of Yahoo heeft nog niets."
+  ]
  },
  "rondes": [
-  {
-   "tijd": "2026-12-29T19:01:30+00:00",
-   "ny": "2026-12-29 14:01",
-   "status": "ok",
-   "log": [
-    "Na 11:00 (New York) koopt hij niets meer; wat open staat volgt hij tot 15:45."
-   ]
-  },
   {
    "tijd": "2026-12-29T19:16:30+00:00",
    "ny": "2026-12-29 14:16",
@@ -1811,6 +1805,14 @@
    "ny": "2026-12-31 16:26",
    "status": "klaar voor vandaag",
    "log": []
+  },
+  {
+   "tijd": "2027-01-01T15:01:30+00:00",
+   "ny": "2027-01-01 10:01",
+   "status": "beurs dicht",
+   "log": [
+    "Geen koersen van vandaag: de beurs is dicht (feestdag) of Yahoo heeft nog niets."
+   ]
   }
  ],
  "dagcontext": {
