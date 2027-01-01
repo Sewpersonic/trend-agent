@@ -1,5 +1,5 @@
 {
- "tijd": "2026-12-31T20:00:30+00:00",
+ "tijd": "2027-01-01T08:00:30+00:00",
  "status": "ok",
  "posities": [
   {
@@ -14,72 +14,72 @@
   {
    "ticker": "SAN.PA",
    "t212": "SANp_EQ",
-   "stop": 96.8386,
+   "stop": 97.0207,
    "actie": "boven de stop-loss",
    "koers_t212": 100.78,
    "koers_yahoo": 100.78,
-   "afstand_pct": 0.0407
+   "afstand_pct": 0.0387
   },
   {
    "ticker": "DSFIR.AS",
    "t212": "DSMa_EQ",
-   "stop": 113.9821,
+   "stop": 114.2929,
    "actie": "boven de stop-loss",
    "koers_t212": 119.75,
    "koers_yahoo": 119.75,
-   "afstand_pct": 0.0506
+   "afstand_pct": 0.0477
   },
   {
    "ticker": "DIS",
    "t212": "DIS_US_EQ",
    "stop": 128.9663,
    "actie": "boven de stop-loss",
-   "koers_t212": 132.65,
-   "koers_yahoo": 132.65,
-   "afstand_pct": 0.0286
+   "koers_t212": 132.9,
+   "koers_yahoo": 133.07,
+   "afstand_pct": 0.0318
   },
   {
    "ticker": "WKL.AS",
    "t212": "WKLa_EQ",
-   "stop": 92.9386,
+   "stop": 93.1829,
    "actie": "boven de stop-loss",
    "koers_t212": 97.8,
    "koers_yahoo": 97.8,
-   "afstand_pct": 0.0523
+   "afstand_pct": 0.0495
   },
   {
    "ticker": "TSLA",
    "t212": "TSLA_US_EQ",
    "stop": 357.2115,
    "actie": "boven de stop-loss",
-   "koers_t212": 389.37,
-   "koers_yahoo": 389.37,
-   "afstand_pct": 0.09
+   "koers_t212": 389.57,
+   "koers_yahoo": 389.78,
+   "afstand_pct": 0.0912
   },
   {
    "ticker": "PG",
    "t212": "PG_US_EQ",
    "stop": 169.2512,
    "actie": "boven de stop-loss",
-   "koers_t212": 172.32,
-   "koers_yahoo": 172.32,
-   "afstand_pct": 0.0181
+   "koers_t212": 172.48,
+   "koers_yahoo": 172.56,
+   "afstand_pct": 0.0195
   },
   {
    "ticker": "AMZN",
    "t212": "AMZN_US_EQ",
    "stop": 260.5645,
    "actie": "boven de stop-loss",
-   "koers_t212": 270.01,
-   "koers_yahoo": 270.01,
-   "afstand_pct": 0.0363
+   "koers_t212": 269.62,
+   "koers_yahoo": 269.89,
+   "afstand_pct": 0.0358
   }
  ],
  "verkocht": [],
  "log": [
-  "Alles boven de stop-loss. Dichtst bij: PG (+1.8%)."
+  "Alles boven de stop-loss. Dichtst bij: PG (+1.9%)."
  ],
- "twelve_vandaag": 1,
+ "twelve_vandaag": 0,
  "geschiedenis": [
   {
    "tijd": "2026-11-02T20:30:30+00:00",
@@ -722,5 +722,5 @@
    ]
   }
  ],
- "rondes_vandaag": 47
+ "rondes_vandaag": 1
 }
