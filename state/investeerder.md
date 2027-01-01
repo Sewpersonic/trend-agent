@@ -1,36 +1,36 @@
-# Investeerder 2026-12-30
+# Investeerder 2026-12-31
 
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 **Status:** OK  
-**Waarde:** €9,562.61  
+**Waarde:** €9,506.03  
 **Marktregime:** stijgend-hoog  
 **Strategieversie:** investeerder-1.0-64ce27  
 **Koersbronnen:** 69 bevestigd door 2 bronnen, 62 uit 1 bron, 0 afwijkend; wisselkoers bevestigd  
-**Sinds start:** -4.37%  
+**Sinds start:** -4.94%  
 
 ## Verdeling
 
 | Instrument | Aandeel |
 | --- | --- |
 | iShares MSCI World (IWDA.AS) | 58.5% |
-| Palo Alto Networks (PANW) | 7.7% |
+| Palo Alto Networks (PANW) | 7.6% |
 | CrowdStrike (CRWD) | 6.8% |
-| ExxonMobil (XOM) | 5.8% |
+| ExxonMobil (XOM) | 5.9% |
 | Texas Instruments (TXN) | 5.7% |
-| AMD (AMD) | 5.3% |
-| Kas | 10.2% |
+| AMD (AMD) | 5.2% |
+| Kas | 10.3% |
 
 ## Analyse van vandaag
 
 **Wat de bot zag**
 
-- **Markt (IWDA.AS):** koers 132,60, 6,4% boven het 200-daags gemiddelde (124,63); de afgelopen maand +4,2%. Trend: **stijgend**.
-- **Beweeglijkheid:** 18% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
-- **Breedte:** 82 van de 129 instrumenten staan boven hun 200-daags gemiddelde (64%; EU 41 van 60, US 41 van 69).
-- **Sterkste momentum nu (12 maanden, zonder laatste maand):** Palo Alto Networks +116%, AMD +98%, CrowdStrike +98%, Texas Instruments +65%, DSM-Firmenich +62%.
-- **BTC-USD:** 29,5% onder het 200-daags gemiddelde (blijft in kas).
-- **ETH-USD:** 24,5% onder het 200-daags gemiddelde (blijft in kas).
+- **Markt (IWDA.AS):** koers 131,85, 5,7% boven het 200-daags gemiddelde (124,74); de afgelopen maand +2,5%. Trend: **stijgend**.
+- **Beweeglijkheid:** 17% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
+- **Breedte:** 81 van de 129 instrumenten staan boven hun 200-daags gemiddelde (63%; EU 40 van 60, US 41 van 69).
+- **Sterkste momentum nu (12 maanden, zonder laatste maand):** AMD +115%, Palo Alto Networks +113%, CrowdStrike +96%, Texas Instruments +72%, DSM-Firmenich +66%.
+- **BTC-USD:** 26,7% onder het 200-daags gemiddelde (blijft in kas).
+- **ETH-USD:** 21,6% onder het 200-daags gemiddelde (blijft in kas).
 
 **Wat de bot eruit haalt**
 
@@ -43,15 +43,15 @@ _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 | Instrument | Waarde | Ingelegd | Resultaat |
 | --- | --- | --- | --- |
-| AMD | €502,65 | €600,00 | -€97,35 (-16,2%) |
-| TXN | €544,44 | €548,22 | -€3,78 (-0,7%) |
-| XOM | €558,42 | €548,22 | €10,20 (+1,9%) |
-| IWDA.AS | €5.592,27 | €5.558,60 | €33,67 (+0,6%) |
-| CRWD | €653,42 | €548,22 | €105,21 (+19,2%) |
-| PANW | €735,85 | €548,22 | €187,63 (+34,2%) |
+| AMD | €495,63 | €600,00 | -€104,37 (-17,4%) |
+| TXN | €537,96 | €548,22 | -€10,26 (-1,9%) |
+| IWDA.AS | €5.560,64 | €5.558,60 | €2,04 (+0,0%) |
+| XOM | €565,14 | €548,22 | €16,92 (+3,1%) |
+| CRWD | €647,45 | €548,22 | €99,23 (+18,1%) |
+| PANW | €723,65 | €548,22 | €175,43 (+32,0%) |
 
-Totaal op de beleggingen: €235,58 (inclusief aankoopkosten).
-Daling vanaf de hoogste waarde ooit: -4,37% (top €10.000,00). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
+Totaal op de beleggingen: €178,99 (inclusief aankoopkosten).
+Daling vanaf de hoogste waarde ooit: -4,94% (top €10.000,00). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
 
 ## Vandaag gedaan
 
@@ -63,9 +63,33 @@ Daling vanaf de hoogste waarde ooit: -4,37% (top €10.000,00). De investeerder 
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 56 van 63 handelsdagen (ongeveer 3 maanden) |
+| Oefentijd | ⏳ | 57 van 63 handelsdagen (ongeveer 3 maanden) |
 | Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -4,49% |
 | Daling niet veel dieper dan de ETF | ❌ | bot -13,37%, ETF -7,30% |
+
+## Waarschuwingen
+
+- SAP.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- SIE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- ALV.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- DTE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- RHM.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- IFX.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- MBG.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- BMW.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- BAS.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- BAYN.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- MUV2.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- DBK.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- ADS.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- DB1.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- ENR.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- MTX.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- ISP.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- UCG.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- ENEL.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- RACE.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- NOKIA.HE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
 
 <details><summary>Zo analyseert de investeerder (klik om te openen)</summary>
 

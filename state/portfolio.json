@@ -36,12 +36,12 @@
       "currency": "EUR",
       "qty": 7,
       "entry_price": 97.34865305328368,
-      "stop": 96.83857236589704,
+      "stop": 97.02071489606585,
       "highest_close": 100.94000244140625,
       "opened": "2026-12-10",
       "entry_fx": 1.0,
       "risk_eur": 49.14,
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "entry_reason": "trend OK: 3m +29.0%, 1m +12.3%, volume x1.17",
       "entry_context": {
         "rsi14": 65.9,
@@ -66,12 +66,12 @@
       "currency": "EUR",
       "qty": 10,
       "entry_price": 117.45870152664185,
-      "stop": 113.98214067731585,
+      "stop": 114.29285594395229,
       "highest_close": 119.80000305175781,
       "opened": "2026-12-15",
       "entry_fx": 1.0,
       "risk_eur": 49.11,
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "entry_reason": "trend OK: 3m +27.1%, 1m +12.7%, volume x0.90",
       "entry_context": {
         "rsi14": 73.3,
@@ -101,7 +101,7 @@
       "opened": "2026-12-16",
       "entry_fx": 0.9360000035705567,
       "risk_eur": 47.85,
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "entry_reason": "trend OK: 3m +20.8%, 1m +7.2%, volume x1.31",
       "entry_context": {
         "rsi14": 53.6,
@@ -126,12 +126,12 @@
       "currency": "EUR",
       "qty": 12,
       "entry_price": 94.06700664138793,
-      "stop": 92.93857247488839,
+      "stop": 93.18285805838448,
       "highest_close": 97.87999725341797,
       "opened": "2026-12-16",
       "entry_fx": 1.0,
       "risk_eur": 47.95,
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "entry_reason": "trend OK: 3m +37.9%, 1m +6.6%, volume x0.85",
       "entry_context": {
         "rsi14": 63.4,
@@ -157,11 +157,11 @@
       "qty": 1,
       "entry_price": 386.02290156555176,
       "stop": 357.21146968078614,
-      "highest_close": 387.5400085449219,
+      "highest_close": 389.989990234375,
       "opened": "2026-12-28",
       "entry_fx": 0.9371999750187499,
       "risk_eur": 28.0,
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "entry_reason": "trend OK: 3m +7.9%, 1m +1.5%, volume x0.95",
       "entry_context": {
         "rsi14": 51.5,
@@ -191,7 +191,7 @@
       "opened": "2026-12-30",
       "entry_fx": 0.9437000214420824,
       "risk_eur": 49.64,
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "entry_reason": "trend OK: 3m +20.5%, 1m +0.5%, volume x0.89",
       "entry_context": {
         "rsi14": 53.7,
@@ -221,7 +221,7 @@
       "opened": "2026-12-30",
       "entry_fx": 0.9437000214420824,
       "risk_eur": 44.08,
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "entry_reason": "trend OK: 3m +9.1%, 1m +5.1%, volume x0.86",
       "entry_context": {
         "rsi14": 60.4,
@@ -2465,6 +2465,11 @@
       "day": "2026-12-30",
       "equity": 9874.91,
       "bench": 132.6
+    },
+    {
+      "day": "2026-12-31",
+      "equity": 9843.83,
+      "bench": 131.85
     }
   ],
   "consecutive_losses": 1,

@@ -1,33 +1,33 @@
-# Rustige investeerder 2026-12-30
+# Rustige investeerder 2026-12-31
 
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 **Status:** OK  
-**Waarde:** €10,634.96  
+**Waarde:** €10,586.74  
 **Marktregime:** stijgend-hoog  
 **Strategieversie:** rustig-1.0-d93fef  
 **Koersbronnen:** 69 bevestigd door 2 bronnen, 64 uit 1 bron, 0 afwijkend; wisselkoers bevestigd  
-**Sinds start:** +6.35%  
+**Sinds start:** +5.87%  
 
 ## Verdeling
 
 | Instrument | Aandeel |
 | --- | --- |
 | iShares MSCI World (IWDA.AS) | 59.7% |
-| iShares Euro-staatsobligaties 1-3 jaar (IBGS.AS) | 18.9% |
+| iShares Euro-staatsobligaties 1-3 jaar (IBGS.AS) | 19.0% |
 | Xetra-Gold (fysiek goud) (4GLD.DE) | 9.7% |
-| CrowdStrike (CRWD) | 5.8% |
-| AMD (AMD) | 5.1% |
+| CrowdStrike (CRWD) | 5.7% |
+| AMD (AMD) | 5.0% |
 | Kas | 0.9% |
 
 ## Analyse van vandaag
 
 **Wat de bot zag**
 
-- **Markt (IWDA.AS):** koers 132,60, 6,4% boven het 200-daags gemiddelde (124,63); de afgelopen maand +4,2%. Trend: **stijgend**.
-- **Beweeglijkheid:** 18% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
-- **Breedte:** 82 van de 129 instrumenten staan boven hun 200-daags gemiddelde (64%; EU 41 van 60, US 41 van 69).
-- **Sterkste momentum nu (12 maanden, zonder laatste maand):** Palo Alto Networks +116%, AMD +98%.
+- **Markt (IWDA.AS):** koers 131,85, 5,7% boven het 200-daags gemiddelde (124,74); de afgelopen maand +2,5%. Trend: **stijgend**.
+- **Beweeglijkheid:** 17% op jaarbasis, tegen normaal 10% het afgelopen jaar: **hoog**.
+- **Breedte:** 81 van de 129 instrumenten staan boven hun 200-daags gemiddelde (63%; EU 40 van 60, US 41 van 69).
+- **Sterkste momentum nu (12 maanden, zonder laatste maand):** AMD +115%, Palo Alto Networks +113%.
 
 **Wat de bot eruit haalt**
 
@@ -39,14 +39,14 @@ _Oefenportefeuille met nepgeld. Geen beleggingsadvies._
 
 | Instrument | Waarde | Ingelegd | Resultaat |
 | --- | --- | --- | --- |
-| IBGS.AS | €2.008,28 | €2.000,00 | €8,28 (+0,4%) |
-| AMD | €540,23 | €518,97 | €21,26 (+4,1%) |
+| IBGS.AS | €2.009,14 | €2.000,00 | €9,14 (+0,5%) |
+| AMD | €532,68 | €518,97 | €13,72 (+2,6%) |
 | 4GLD.DE | €1.029,39 | €1.000,00 | €29,39 (+2,9%) |
-| CRWD | €612,18 | €500,00 | €112,18 (+22,4%) |
-| IWDA.AS | €6.352,63 | €5.895,73 | €456,90 (+7,8%) |
+| CRWD | €606,59 | €500,00 | €106,59 (+21,3%) |
+| IWDA.AS | €6.316,70 | €5.895,73 | €420,97 (+7,1%) |
 
-Totaal op de beleggingen: €628,01 (inclusief aankoopkosten).
-Daling vanaf de hoogste waarde ooit: +0,00% (top €10.634,96). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
+Totaal op de beleggingen: €579,81 (inclusief aankoopkosten).
+Daling vanaf de hoogste waarde ooit: -0,45% (top €10.634,96). De investeerder heeft geen stop-loss: hij houdt een spreiding vast en herverdeelt maandelijks.
 
 ## Vandaag gedaan
 
@@ -58,9 +58,34 @@ Daling vanaf de hoogste waarde ooit: +0,00% (top €10.634,96). De investeerder 
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 28 van 63 handelsdagen (ongeveer 3 maanden) |
-| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -1,38% |
+| Oefentijd | ⏳ | 29 van 63 handelsdagen (ongeveer 3 maanden) |
+| Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -1,25% |
 | Daling niet veel dieper dan de ETF | ✅ | bot -4,57%, ETF -5,32% |
+
+## Waarschuwingen
+
+- SAP.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- SIE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- ALV.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- DTE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- RHM.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- IFX.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- MBG.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- BMW.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- BAS.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- BAYN.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- MUV2.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- DBK.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- ADS.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- DB1.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- ENR.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- MTX.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- ISP.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- UCG.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- ENEL.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- RACE.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- NOKIA.HE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- 4GLD.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
 
 <details><summary>Zo analyseert de investeerder (klik om te openen)</summary>
 

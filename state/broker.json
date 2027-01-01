@@ -1,7 +1,7 @@
 {
- "tijd": "2026-12-31T21:26:26+00:00",
- "status": "alleen kijken",
- "reden": "Alleen gecontroleerd: geen orders geplaatst.",
+ "tijd": "2027-01-01T02:52:04+00:00",
+ "status": "ok",
+ "reden": "",
  "orders": [],
  "niet_gekoppeld": [],
  "managed": [
@@ -32,17 +32,17 @@
  ],
  "account": {
   "currency": "EUR",
-  "totalValue": 4921.76,
+  "totalValue": 4921.97,
   "cash": {
    "availableToTrade": 768.71,
    "reservedForOrders": 0,
    "inPies": 0
   },
   "investments": {
-   "currentValue": 4153.05,
+   "currentValue": 4153.26,
    "totalCost": 4054.6,
    "realizedProfitLoss": -148.28,
-   "unrealizedProfitLoss": 98.45
+   "unrealizedProfitLoss": 98.66
   }
  },
  "posities": [
@@ -57,14 +57,14 @@
    "quantity": 0.5,
    "quantityAvailableForTrading": 0.5,
    "quantityInPies": 0,
-   "currentPrice": 390.6,
+   "currentPrice": 389.57,
    "averagePricePaid": 385.7,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 180.59,
-    "currentValue": 185.29,
-    "unrealizedProfitLoss": 4.7,
-    "fxImpact": 2.38
+    "currentValue": 184.63,
+    "unrealizedProfitLoss": 4.04,
+    "fxImpact": 2.21
    }
   },
   {
@@ -141,14 +141,14 @@
    "quantity": 5.5,
    "quantityAvailableForTrading": 5.5,
    "quantityInPies": 0,
-   "currentPrice": 172.23,
+   "currentPrice": 172.48,
    "averagePricePaid": 173.73090909,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 903.89,
-    "currentValue": 898.7,
-    "unrealizedProfitLoss": -5.19,
-    "fxImpact": 2.64
+    "currentValue": 899.18,
+    "unrealizedProfitLoss": -4.71,
+    "fxImpact": 1.81
    }
   },
   {
@@ -183,14 +183,14 @@
    "quantity": 5.0,
    "quantityAvailableForTrading": 5.0,
    "quantityInPies": 0,
-   "currentPrice": 132.64,
+   "currentPrice": 132.9,
    "averagePricePaid": 125.5,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 586.55,
-    "currentValue": 629.2,
-    "unrealizedProfitLoss": 42.65,
-    "fxImpact": 8.78
+    "currentValue": 629.86,
+    "unrealizedProfitLoss": 43.31,
+    "fxImpact": 8.24
    }
   },
   {
@@ -204,14 +204,14 @@
    "quantity": 2.0,
    "quantityAvailableForTrading": 2.0,
    "quantityInPies": 0,
-   "currentPrice": 269.52,
+   "currentPrice": 269.62,
    "averagePricePaid": 271.8,
    "walletImpact": {
     "currency": "EUR",
     "totalCost": 514.21,
-    "currentValue": 511.4,
-    "unrealizedProfitLoss": -2.81,
-    "fxImpact": 1.52
+    "currentValue": 511.13,
+    "unrealizedProfitLoss": -3.08,
+    "fxImpact": 1.05
    }
   }
  ],
