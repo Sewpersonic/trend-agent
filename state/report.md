@@ -1,4 +1,4 @@
-# Trend-agent rapport 2026-12-31
+# Trend-agent rapport 2027-01-01
 
 _Oefenportefeuille met nepgeld. Geen beleggingsadvies; resultaten uit het verleden zeggen niets over de toekomst._
 
@@ -19,46 +19,160 @@ _Oefenportefeuille met nepgeld. Geen beleggingsadvies; resultaten uit het verled
 - **Breedte:** 81 van de 129 instrumenten staan boven hun 200-daags gemiddelde (63%; EU 40 van 60, US 41 van 69).
 - **Bekeken:** 129 instrumenten.
 - **Afgevallen** (een instrument kan op meer regels afvallen): geen stijgende trend (koers niet boven 50- en 200-daags gemiddelde): 76; niet gestegen over 1 of 3 maanden: 72; te weinig handel: 2.
-- **Door de zeef:** 46, waarvan 7 met verdachte data (niet koopbaar). Koopbare trends: **39**.
+- **Door de zeef:** 46, waarvan 46 met verdachte data (niet koopbaar). Koopbare trends: **0**.
 
 **Wat de bot eruit haalt**
 
 - De markt stijgt breed: goede omstandigheden voor trendvolgen.
 - De markt beweegt meer dan normaal: stops worden sneller geraakt. Het risico per trade blijft gelijk, dus de posities worden vanzelf kleiner.
-- De sterkste trends zijn vooral Europese instrumenten.
-- Sterk zonder ver weggelopen te zijn: DIS.
+- Maar 0 van de 129 instrumenten zijn een koopbare trend: weinig keus, de bot is daardoor vanzelf voorzichtig.
 - Alle plekken zijn bezet, dus de bot koopt niets bij, hoe sterk een trend ook is.
 
 ## Vandaag gedaan
 
-- SAN.PA: stop omhoog van 96.84 naar 97.02
-- DSFIR.AS: stop omhoog van 113.98 naar 114.29
-- WKL.AS: stop omhoog van 92.94 naar 93.18
+- Niets
 
 ## Waarschuwingen
 
-- SAP.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- SIE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- ALV.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- DTE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- RHM.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- IFX.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- MBG.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- BMW.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- BAS.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- BAYN.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- MUV2.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- DBK.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- ADS.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- DB1.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- ENR.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- MTX.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- ISP.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- UCG.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- ENEL.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- RACE.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- NOKIA.HE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- BAYN.DE: koers niet bevestigd, positie vandaag niet aangepast (dag 1 van max. 3; stop blijft 51.94)
+- Alle koersen uit US lopen achter (nieuwste 31-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.
+- Alle koersen uit EU lopen achter (nieuwste 31-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.
+- AAPL: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- MSFT: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- NVDA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- AMZN: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- GOOGL: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- META: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- AVGO: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- TSLA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- AMD: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- MU: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ORCL: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- CRM: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- NFLX: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- PLTR: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- CRWD: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- PANW: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ANET: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- JPM: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- V: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- LLY: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- COST: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- XOM: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- BRK-B: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- UNH: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- JNJ: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- PG: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- HD: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- MA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ABBV: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- MRK: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- PEP: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- KO: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- WMT: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- BAC: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- CVX: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ADBE: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- CSCO: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- QCOM: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- TXN: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- AMAT: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- LRCX: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- KLAC: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- NOW: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- INTU: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- UBER: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- GS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- MS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- CAT: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- GE: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- RTX: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- LMT: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- HON: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- UNP: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ISRG: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- TMO: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ABT: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- MCD: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- DIS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- T: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- VZ: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- NEE: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- LIN: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- BKNG: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- NKE: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- SPY: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- QQQ: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- SMH: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- XLE: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- GLD: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ASML.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ASM.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- BESI.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ADYEN.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- INGA.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- SHELL.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- PRX.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- AD.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- HEIA.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- WKL.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- SAP.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- SIE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- ALV.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- DTE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- RHM.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- IFX.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- MC.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- OR.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- TTE.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- SU.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- AIR.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- BNP.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- PHIA.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- UNA.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ABN.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- NN.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ASRNL.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- KPN.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- RAND.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- UMG.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- AKZA.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- MT.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- DSFIR.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- MBG.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- BMW.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- BAS.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- BAYN.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- MUV2.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- DBK.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- ADS.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- DB1.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- ENR.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- MTX.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- SAN.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- AI.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- SAF.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- EL.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- RMS.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- CS.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- DG.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- HO.PA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ITX.MC: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- SAN.MC: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- IBE.MC: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- ISP.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- UCG.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- ENEL.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- RACE.MI: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- NOKIA.HE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 01-01)), niet gekocht
+- IWDA.AS: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- BAYN.DE: koers niet bevestigd, positie vandaag niet aangepast (dag 2 van max. 3; stop blijft 51.94)
+- SAN.PA: koers niet bevestigd, positie vandaag niet aangepast (dag 1 van max. 3; stop blijft 97.02)
+- DSFIR.AS: koers niet bevestigd, positie vandaag niet aangepast (dag 1 van max. 3; stop blijft 114.29)
+- DIS: koers niet bevestigd, positie vandaag niet aangepast (dag 1 van max. 3; stop blijft 128.97)
+- WKL.AS: koers niet bevestigd, positie vandaag niet aangepast (dag 1 van max. 3; stop blijft 93.18)
+- TSLA: koers niet bevestigd, positie vandaag niet aangepast (dag 1 van max. 3; stop blijft 357.21)
+- PG: koers niet bevestigd, positie vandaag niet aangepast (dag 1 van max. 3; stop blijft 169.25)
+- AMZN: koers niet bevestigd, positie vandaag niet aangepast (dag 1 van max. 3; stop blijft 260.56)
 
 ## Verlies en risico
 
@@ -78,48 +192,8 @@ Raken alle stops tegelijk, dan is het verlies hooguit ongeveer €177,44 (bij ee
 **Remmen** (bij overschrijden gaat de kill switch aan en koopt de bot niets meer):
 
 - Daling vanaf de top: -0,45% (grens -10%; top was €9.888,61)
-- Vandaag: -0,31% (grens -2%)
+- Vandaag: +0,00% (grens -2%)
 - Verliestrades op rij: 1 van 3
-
-## Kansen: wat de bot vandaag het sterkst vond
-
-_Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Geen advies voor echt geld; het instapmoment is een ongeteste vuistregel en wordt door de bot niet gebruikt._
-
-### 1. Thales (HO.PA): instapmoment **opgelopen**
-
-- **Waarom sterk:** Thales steeg +30,2% in 3 maanden en +21,0% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 1,2x het normale volume; beweegt gemiddeld 1,7% per dag.
-- **Instapmoment:** de koers staat +6,1% van het 20-daags gemiddelde (3,5x de normale dagbeweging) en RSI is 79; na zo'n sprint volgt vaak eerst een terugval.
-- **Status:** niet gekocht: RSI 79 boven de grens 75.
-- **Plan van de bot:** koop 4 stuks rond 288.84 EUR (inzet €1.155,38), stop-loss 278.99 EUR (-3,4%). Maximaal verlies als de stop wordt geraakt: ongeveer €41,43. Ter oriëntatie: 2x het risico winst ligt bij 308.56 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
-
-### 2. Wolters Kluwer (WKL.AS): instapmoment **neutraal**
-
-- **Waarom sterk:** Wolters Kluwer steeg +44,2% in 3 maanden en +11,3% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 0,9x het normale volume; beweegt gemiddeld 1,6% per dag.
-- **Instapmoment:** de koers staat +3,0% van het 20-daags gemiddelde, RSI 69.
-- **Status:** al in bezit.
-- **Plan van de bot:** koop 15 stuks rond 97.85 EUR (inzet €1.467,73), stop-loss 94.72 EUR (-3,2%). Maximaal verlies als de stop wordt geraakt: ongeveer €48,97. Ter oriëntatie: 2x het risico winst ligt bij 104.11 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
-
-### 3. KPN (KPN.AS): instapmoment **opgelopen**
-
-- **Waarom sterk:** KPN steeg +23,1% in 3 maanden en +11,2% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD positief (de stijging versnelt); handel 0,9x het normale volume; beweegt gemiddeld 1,4% per dag.
-- **Instapmoment:** de koers staat +3,6% van het 20-daags gemiddelde (2,6x de normale dagbeweging) en RSI is 76; na zo'n sprint volgt vaak eerst een terugval.
-- **Status:** niet gekocht: RSI 76 boven de grens 75.
-- **Plan van de bot:** koop 370 stuks rond 4.85 EUR (inzet €1.794,66), stop-loss 4.72 EUR (-2,7%). Maximaal verlies als de stop wordt geraakt: ongeveer €51,16. Ter oriëntatie: 2x het risico winst ligt bij 5.12 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
-
-### 4. Disney (DIS): instapmoment **gunstig**
-
-- **Waarom sterk:** Disney steeg +32,4% in 3 maanden en +2,4% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD negatief (de stijging vertraagt); handel 1,1x het normale volume; beweegt gemiddeld 1,9% per dag.
-- **Instapmoment:** de trend is sterk maar de koers is niet ver weggelopen (+1,6% van het 20-daags gemiddelde, RSI 61).
-- **Status:** al in bezit.
-- **Plan van de bot:** koop 10 stuks rond 133.19 USD (inzet €1.256,81), stop-loss 128.10 USD (-3,8%). Maximaal verlies als de stop wordt geraakt: ongeveer €49,96. Ter oriëntatie: 2x het risico winst ligt bij 143.35 USD; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
-
-### 5. Sanofi (SAN.PA): instapmoment **neutraal**
-
-- **Waarom sterk:** Sanofi steeg +42,3% in 3 maanden en +0,3% in 1 maand; koers boven het 50-daags en dat boven het 200-daags gemiddelde; MACD negatief (de stijging vertraagt); handel 0,7x het normale volume; beweegt gemiddeld 1,3% per dag.
-- **Instapmoment:** de koers staat +2,5% van het 20-daags gemiddelde, RSI 69.
-- **Status:** al in bezit.
-- **Plan van de bot:** koop 18 stuks rond 100.83 EUR (inzet €1.814,95), stop-loss 98.22 EUR (-2,6%). Maximaal verlies als de stop wordt geraakt: ongeveer €49,03. Ter oriëntatie: 2x het risico winst ligt bij 106.06 EUR; de bot verkoopt daar niet vanzelf, hij laat de stop meeschuiven.
-
 
 ## Wat de bot tot nu toe geleerd heeft
 
@@ -132,7 +206,7 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 58 van 63 handelsdagen (ongeveer 3 maanden) |
+| Oefentijd | ⏳ | 59 van 63 handelsdagen (ongeveer 3 maanden) |
 | Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -1,39% |
 | Grootste daling onder 5% | ✅ | grootste daling tot nu toe -4,28% |
 | Genoeg afgesloten trades | ✅ | 21 trades |
@@ -173,16 +247,7 @@ _Dit is wat de oefenbot met zijn nepgeld volgens zijn eigen regels zou doen. Gee
 
 | # | Ticker | Score | 3 mnd | 1 mnd |
 | --- | --- | --- | --- | --- |
-| 1 | HO.PA | 0.183 | +30.2% | +21.0% |
-| 2 | WKL.AS | 0.165 | +44.2% | +11.3% |
-| 3 | KPN.AS | 0.153 | +23.1% | +11.2% |
-| 4 | DIS | 0.152 | +32.4% | +2.4% |
-| 5 | SAN.PA | 0.137 | +42.3% | +0.3% |
-| 6 | MCD | 0.127 | +25.3% | +6.2% |
-| 7 | UMG.AS | 0.126 | +33.4% | +8.0% |
-| 8 | CSCO | 0.125 | +24.0% | +32.1% |
-| 9 | DSFIR.AS | 0.124 | +24.5% | +9.8% |
-| 10 | BRK-B | 0.115 | +17.3% | +2.3% |
+| - | geen kandidaten | | | |
 
 ## Afgesloten trades
 

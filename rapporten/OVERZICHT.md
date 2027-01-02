@@ -1,4 +1,4 @@
-# Dagoverzicht 2026-12-31
+# Dagoverzicht 2027-01-01
 
 _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
@@ -6,8 +6,8 @@ _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
 | Bot | Waarde | Vandaag | Sinds start | Tegenover wereld-ETF |
 | --- | --- | --- | --- | --- |
-| Investeerder | €9.506,03 | €-56,58 (-0,59%) | -4,94% | -4,49% (ETF -0,31% sinds 2026-10-13) |
-| Trend-agent | €9.843,83 | €-31,08 (-0,31%) | -1,56% | -1,39% (ETF -0,31% sinds 2026-10-13) |
+| Investeerder | €9.506,03 | €0,00 (+0,00%) | -4,94% | -4,49% (ETF -0,31% sinds 2026-10-13) |
+| Trend-agent | €9.843,83 | €0,00 (+0,00%) | -1,56% | -1,39% (ETF -0,31% sinds 2026-10-13) |
 
 ## Vandaag gedaan
 
@@ -19,15 +19,14 @@ _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 
 - De markt stijgt: de kern (wereld-ETF) doet zijn werk, de sterkste aandelen lopen mee.
 - De markt beweegt meer dan normaal: grotere schommelingen in de waarde zijn te verwachten; de spreiding over 60% wereld-ETF dempt dat.
-- Uit de top gevallen: XOM. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2027-01) vervangen door DSFIR.AS.
+- Uit de top gevallen: AMD, CRWD, PANW, TXN, XOM. Blijft dat zo, dan worden ze bij de volgende herverdeling (eerste handelsdag van 2027-02) vervangen door iets anders.
 - BTC-USD, ETH-USD staat onder het 200-daags gemiddelde: bij de volgende herverdeling gaat dat deel naar kas.
 
 **Trend-agent**
 
 - De markt stijgt breed: goede omstandigheden voor trendvolgen.
 - De markt beweegt meer dan normaal: stops worden sneller geraakt. Het risico per trade blijft gelijk, dus de posities worden vanzelf kleiner.
-- De sterkste trends zijn vooral Europese instrumenten.
-- Sterk zonder ver weggelopen te zijn: DIS.
+- Maar 0 van de 129 instrumenten zijn een koopbare trend: weinig keus, de bot is daardoor vanzelf voorzichtig.
 - Alle plekken zijn bezet, dus de bot koopt niets bij, hoe sterk een trend ook is.
 
 ## Verlies en risico
@@ -42,18 +41,6 @@ _Twee oefenbots met elk €10.000 nepgeld. Geen beleggingsadvies._
 - Trend-agent AMZN: -€7,44 (-0,7%), +3,6% boven de stop; raakt hij de stop, dan €44,13 verlies.
 - Trend-agent remmen: -0,4% vanaf de top (grens -10%), 1 van 3 verliestrades op rij.
 - Investeerder: €178,99 op de beleggingen; grootste verlies AMD -€104,37 (-17,4%).
-
-## Beste kansen volgens de trend-agent
-
-_Wat de oefenbot met nepgeld zou doen; geen advies. Uitleg per ticker in het trend-rapport._
-
-| Ticker | Instapmoment | Plan van de bot | Max verlies | Status |
-| --- | --- | --- | --- | --- |
-| Thales (HO.PA) | opgelopen | 4 x rond 288.84 EUR, stop 278.99 | €41,43 | niet gekocht: RSI 79 boven de grens 75 |
-| Wolters Kluwer (WKL.AS) | neutraal | 15 x rond 97.85 EUR, stop 94.72 | €48,97 | al in bezit |
-| KPN (KPN.AS) | opgelopen | 370 x rond 4.85 EUR, stop 4.72 | €51,16 | niet gekocht: RSI 76 boven de grens 75 |
-| Disney (DIS) | gunstig | 10 x rond 133.19 USD, stop 128.10 | €49,96 | al in bezit |
-| Sanofi (SAN.PA) | neutraal | 18 x rond 100.83 EUR, stop 98.22 | €49,03 | al in bezit |
 
 ## Wat de grafieken laten zien
 
@@ -89,7 +76,7 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 57 van 63 handelsdagen (ongeveer 3 maanden) |
+| Oefentijd | ⏳ | 58 van 63 handelsdagen (ongeveer 3 maanden) |
 | Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -4,49% |
 | Daling niet veel dieper dan de ETF | ❌ | bot -13,37%, ETF -7,30% |
 
@@ -97,7 +84,7 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 
 | Eis | Stand | Nu |
 | --- | --- | --- |
-| Oefentijd | ⏳ | 58 van 63 handelsdagen (ongeveer 3 maanden) |
+| Oefentijd | ⏳ | 59 van 63 handelsdagen (ongeveer 3 maanden) |
 | Minstens zo goed als de wereld-ETF | ⏳ | verschil tot nu toe -1,39% |
 | Grootste daling onder 5% | ✅ | grootste daling tot nu toe -4,28% |
 | Genoeg afgesloten trades | ✅ | 21 trades |
@@ -107,29 +94,29 @@ _Eerst bewijzen, dan pas een oefenaccount bij een echte broker, dan een klein be
 
 - Investeerder: status **OK**, 131 van 131 koersen opgehaald, marktregime stijgend-hoog.
 - Koersbronnen: 69 bevestigd door twee bronnen, 62 uit één bron, 0 afwijkend. Wisselkoers: bevestigd.
-- 21 koersen waren niet bijgewerkt; die instrumenten zijn vandaag niet gekocht.
-- Niet gekocht door verdachte data: ADS.DE, ALV.DE, BAS.DE, BAYN.DE, BMW.DE, DB1.DE, DBK.DE, DTE.DE, ENEL.MI, ENR.DE, IFX.DE, ISP.MI, MBG.DE, MTX.DE, MUV2.DE, NOKIA.HE, RACE.MI, RHM.DE, SAP.DE, SIE.DE, UCG.MI.
-- SAP.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
-- SIE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
-- ALV.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
-- DTE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
-- RHM.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
-- IFX.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet nieuw gekozen
+- 129 koersen waren niet bijgewerkt; die instrumenten zijn vandaag niet gekocht.
+- Niet gekocht door verdachte data: AAPL, ABBV, ABN.AS, ABT, AD.AS, ADBE, ADS.DE, ADYEN.AS, AI.PA, AIR.PA, AKZA.AS, ALV.DE, AMAT, AMD, AMZN, ANET, ASM.AS, ASML.AS, ASRNL.AS, AVGO, BAC, BAS.DE, BAYN.DE, BESI.AS, BKNG, BMW.DE, BNP.PA, BRK-B, CAT, COST, CRM, CRWD, CS.PA, CSCO, CVX, DB1.DE, DBK.DE, DG.PA, DIS, DSFIR.AS, DTE.DE, EL.PA, ENEL.MI, ENR.DE, GE, GLD, GOOGL, GS, HD, HEIA.AS, HO.PA, HON, IBE.MC, IFX.DE, INGA.AS, INTU, ISP.MI, ISRG, ITX.MC, IWDA.AS, JNJ, JPM, KLAC, KO, KPN.AS, LIN, LLY, LMT, LRCX, MA, MBG.DE, MC.PA, MCD, META, MRK, MS, MSFT, MT.AS, MTX.DE, MU, MUV2.DE, NEE, NFLX, NKE, NN.AS, NOKIA.HE, NOW, NVDA, OR.PA, ORCL, PANW, PEP, PG, PHIA.AS, PLTR, PRX.AS, QCOM, QQQ, RACE.MI, RAND.AS, RHM.DE, RMS.PA, RTX, SAF.PA, SAN.MC, SAN.PA, SAP.DE, SHELL.AS, SIE.DE, SMH, SPY, SU.PA, T, TMO, TSLA, TTE.PA, TXN, UBER, UCG.MI, UMG.AS, UNA.AS, UNH, UNP, V, VZ, WKL.AS, WMT, XLE, XOM.
+- Alle koersen uit US lopen achter (nieuwste 31-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.
+- Alle koersen uit EU lopen achter (nieuwste 31-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.
+- AAPL: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet nieuw gekozen
+- MSFT: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet nieuw gekozen
+- NVDA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet nieuw gekozen
+- AMZN: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet nieuw gekozen
 - Trend-agent: status **OK**, 129 van 129 koersen opgehaald, marktregime stijgend-hoog.
 - Koersbronnen: 69 bevestigd door twee bronnen, 60 uit één bron, 0 afwijkend. Wisselkoers: bevestigd.
-- 21 koersen waren niet bijgewerkt; die instrumenten zijn vandaag niet gekocht.
-- Niet gekocht door verdachte data: ADS.DE, ALV.DE, BAS.DE, BAYN.DE, BMW.DE, DB1.DE, DBK.DE, DTE.DE, ENEL.MI, ENR.DE, IFX.DE, ISP.MI, MBG.DE, MTX.DE, MUV2.DE, NOKIA.HE, RACE.MI, RHM.DE, SAP.DE, SIE.DE, UCG.MI.
-- SAP.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- SIE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- ALV.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- DTE.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- RHM.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
-- IFX.DE: verdachte data (koers niet bijgewerkt (laatste 30-12, verwacht 31-12)), niet gekocht
+- 129 koersen waren niet bijgewerkt; die instrumenten zijn vandaag niet gekocht.
+- Niet gekocht door verdachte data: AAPL, ABBV, ABN.AS, ABT, AD.AS, ADBE, ADS.DE, ADYEN.AS, AI.PA, AIR.PA, AKZA.AS, ALV.DE, AMAT, AMD, AMZN, ANET, ASM.AS, ASML.AS, ASRNL.AS, AVGO, BAC, BAS.DE, BAYN.DE, BESI.AS, BKNG, BMW.DE, BNP.PA, BRK-B, CAT, COST, CRM, CRWD, CS.PA, CSCO, CVX, DB1.DE, DBK.DE, DG.PA, DIS, DSFIR.AS, DTE.DE, EL.PA, ENEL.MI, ENR.DE, GE, GLD, GOOGL, GS, HD, HEIA.AS, HO.PA, HON, IBE.MC, IFX.DE, INGA.AS, INTU, ISP.MI, ISRG, ITX.MC, IWDA.AS, JNJ, JPM, KLAC, KO, KPN.AS, LIN, LLY, LMT, LRCX, MA, MBG.DE, MC.PA, MCD, META, MRK, MS, MSFT, MT.AS, MTX.DE, MU, MUV2.DE, NEE, NFLX, NKE, NN.AS, NOKIA.HE, NOW, NVDA, OR.PA, ORCL, PANW, PEP, PG, PHIA.AS, PLTR, PRX.AS, QCOM, QQQ, RACE.MI, RAND.AS, RHM.DE, RMS.PA, RTX, SAF.PA, SAN.MC, SAN.PA, SAP.DE, SHELL.AS, SIE.DE, SMH, SPY, SU.PA, T, TMO, TSLA, TTE.PA, TXN, UBER, UCG.MI, UMG.AS, UNA.AS, UNH, UNP, V, VZ, WKL.AS, WMT, XLE, XOM.
+- Alle koersen uit US lopen achter (nieuwste 31-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.
+- Alle koersen uit EU lopen achter (nieuwste 31-12): mogelijk een beursvakantie of een storing bij de bron. Daar vandaag niets gekocht.
+- AAPL: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- MSFT: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- NVDA: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
+- AMZN: verdachte data (koers niet bijgewerkt (laatste 31-12, verwacht 01-01)), niet gekocht
 
 _GitHub startte deze ronde 5 uur later dan gepland. De koersen zijn die van de slotkoers van deze handelsdag; de vertraging verandert daar niets aan._
 
 ## Details
 
-- Investeerder: [2026-12-31-investeerder.md](2026-12-31-investeerder.md)
-- Trend-agent: [2026-12-31.md](2026-12-31.md)
+- Investeerder: [2027-01-01-investeerder.md](2027-01-01-investeerder.md)
+- Trend-agent: [2027-01-01.md](2027-01-01.md)
 - Excel: `investeerder.xlsx` en `trend-agent.xlsx` (met tabblad Grafieken)

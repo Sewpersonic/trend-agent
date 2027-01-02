@@ -1,7 +1,7 @@
 {
- "tijd": "2027-01-01T21:26:17+00:00",
- "status": "alleen kijken",
- "reden": "Alleen gecontroleerd: geen orders geplaatst.",
+ "tijd": "2027-01-02T02:50:17+00:00",
+ "status": "ok",
+ "reden": "",
  "orders": [],
  "niet_gekoppeld": [],
  "managed": [
